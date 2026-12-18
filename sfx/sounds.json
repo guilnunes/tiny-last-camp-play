@@ -21,6 +21,7 @@
    "origin": "Snakes",
    "license": "CC0",
    "from": "22LR Single WAV.wav",
+   "original": "originals/shot-pistol-7de66f13.wav",
    "sent": "2026-12-18"
   },
   "reload-pistol": {
@@ -31,6 +32,7 @@
    "origin": "Snake",
    "license": "CC0",
    "from": "308 Magazine Full WAV.wav",
+   "original": "originals/reload-pistol-b1f03840.wav",
    "sent": "2026-12-18"
   },
   "shot-shotgun": {
@@ -41,6 +43,7 @@
    "origin": "Feesound",
    "license": "CC0",
    "from": "shotgun_fireFREESOUND_CC0.mp3",
+   "original": "originals/shot-shotgun-7731c1bc.mp3",
    "sent": "2026-12-18"
   }
  }
