@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T01:41:43.628Z",
+ "updated": "2026-12-18T01:42:26.763Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -21,6 +21,16 @@
    "origin": "Snakes",
    "license": "CC0",
    "from": "22LR Single WAV.wav",
+   "sent": "2026-12-18"
+  },
+  "reload-pistol": {
+   "name": "Pistol reload",
+   "file": "reload-pistol-b1f03840.mp3",
+   "gain": 0.342,
+   "seconds": 1.874,
+   "origin": "Snake",
+   "license": "CC0",
+   "from": "308 Magazine Full WAV.wav",
    "sent": "2026-12-18"
   }
  }
