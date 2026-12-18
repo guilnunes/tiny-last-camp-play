@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T01:42:26.763Z",
+ "updated": "2026-12-18T01:44:04.782Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -31,6 +31,16 @@
    "origin": "Snake",
    "license": "CC0",
    "from": "308 Magazine Full WAV.wav",
+   "sent": "2026-12-18"
+  },
+  "shot-shotgun": {
+   "name": "Shotgun shot",
+   "file": "shot-shotgun-7731c1bc.mp3",
+   "gain": 0.184,
+   "seconds": 0.897,
+   "origin": "Feesound",
+   "license": "CC0",
+   "from": "shotgun_fireFREESOUND_CC0.mp3",
    "sent": "2026-12-18"
   }
  }
