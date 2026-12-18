@@ -110,7 +110,7 @@
   "pistol": {
    "name": "Pistol",
    "time": 0.5,
-   "dmg": 1,
+   "dmg": 2,
    "range": 8.75,
    "clip": 10,
    "reload": 0.6,
@@ -119,7 +119,7 @@
   "magnum": {
    "name": ".357 Magnum",
    "time": 0.7,
-   "dmg": 6,
+   "dmg": 9,
    "range": 8.75,
    "clip": 6,
    "reload": 2,
@@ -130,8 +130,8 @@
   "shotgun": {
    "name": "Shotgun",
    "time": 0.9,
-   "dmg": 2,
-   "near": 10,
+   "dmg": 4,
+   "near": 12,
    "range": 8.75,
    "cone": 0.45,
    "clip": 6,
@@ -142,9 +142,9 @@
   "rifle": {
    "name": "Assault rifle",
    "time": 0.16,
-   "dmg": 3,
+   "dmg": 9,
    "range": 9.4,
-   "clip": 30,
+   "clip": 15,
    "reload": 2.4,
    "from": 4,
    "len": 0.75
@@ -175,5 +175,5 @@
    "len": 1
   }
  },
- "updated": "2026-12-18T20:46:59.676Z"
+ "updated": "2026-12-18T21:13:10.823Z"
 }
