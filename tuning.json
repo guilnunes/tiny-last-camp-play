@@ -28,7 +28,8 @@
   "loot": {
    "near": 5,
    "far": 10,
-   "weapon": 0.5
+   "weapon": 0.5,
+   "refill": 60
   },
   "heal": 40,
   "maxHealthGain": 15,
@@ -120,7 +121,9 @@
    "range": 8.75,
    "clip": 10,
    "reload": 0.6,
-   "len": 0.35
+   "len": 0.35,
+   "pierce": 1,
+   "pierceAll": 0
   },
   "magnum": {
    "name": ".357 Magnum",
@@ -131,7 +134,8 @@
    "reload": 2,
    "pierce": 3,
    "from": 3,
-   "len": 0.45
+   "len": 0.45,
+   "pierceAll": 0
   },
   "shotgun": {
    "name": "Shotgun",
@@ -143,7 +147,9 @@
    "clip": 6,
    "reload": 3,
    "from": 2,
-   "len": 0.7
+   "len": 0.7,
+   "pierce": 1,
+   "pierceAll": 0
   },
   "rifle": {
    "name": "Assault rifle",
@@ -153,7 +159,9 @@
    "clip": 15,
    "reload": 2.4,
    "from": 4,
-   "len": 0.75
+   "len": 0.75,
+   "pierce": 1,
+   "pierceAll": 0
   },
   "launcher": {
    "name": "Grenade launcher",
@@ -174,9 +182,10 @@
    "clip": 1,
    "reload": 1.8,
    "still": 0.25,
-   "pierce": "all",
+   "pierce": 3,
    "from": 6,
-   "len": 1
+   "len": 1,
+   "pierceAll": 1
   }
  },
  "updated": "2026-12-18T23:25:39.044Z"
