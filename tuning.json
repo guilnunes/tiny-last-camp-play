@@ -1,7 +1,7 @@
 {
  "version": 1,
  "T": {
-  "calm": 40,
+  "calm": 60,
   "firstCalm": 25,
   "rush": 6,
   "time": {
@@ -58,7 +58,7 @@
    },
    "wall": 400,
    "hp": 3,
-   "grow": 2,
+   "grow": 3,
    "count": 20,
    "more": 5,
    "dmg": 8,
@@ -70,8 +70,8 @@
    "revived": 40,
    "horde": [
     1,
-    2,
-    3
+    3,
+    4
    ]
   },
   "jumpDown": {
@@ -181,5 +181,5 @@
    "len": 1
   }
  },
- "updated": "2026-12-18T22:39:08.756Z"
+ "updated": "2026-12-18T23:25:39.044Z"
 }
