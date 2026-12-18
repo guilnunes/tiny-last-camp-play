@@ -162,8 +162,6 @@
    "blast": 3,
    "range": 10,
    "clip": 5,
-   "reload": 1,
-   "once": 0,
    "from": 8,
    "len": 0.8,
    "aim": 0.3
