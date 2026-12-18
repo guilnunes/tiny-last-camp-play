@@ -22,7 +22,7 @@
    "barrier": 10,
    "spikes": 8,
    "upgrade": 15,
-   "upgradeGrow": 1.6,
+   "upgradeGrow": 2,
    "maxHealthFood": 3
   },
   "loot": {
