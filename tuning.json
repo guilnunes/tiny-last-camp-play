@@ -7,10 +7,10 @@
   "time": {
    "near": 2,
    "far": 4,
-   "repair": 3,
-   "board": 5,
-   "barrier": 6,
-   "spikes": 4,
+   "repair": 2,
+   "board": 3,
+   "barrier": 5,
+   "spikes": 3,
    "eat": 4,
    "remove": 2,
    "spin": 2,
@@ -18,9 +18,9 @@
   },
   "cost": {
    "repair": 2,
-   "board": 5,
+   "board": 3,
    "barrier": 10,
-   "spikes": 8,
+   "spikes": 5,
    "upgrade": 15,
    "upgradeGrow": 2,
    "maxHealthFood": 3
@@ -34,12 +34,12 @@
   "maxHealthGain": 15,
   "exposed": 2,
   "barr": {
-   "board": 56,
-   "barrier": 80,
-   "spikes": 20
+   "board": 80,
+   "barrier": 120,
+   "spikes": 60
   },
   "spikes": {
-   "zombie": 3,
+   "zombie": 6,
    "survivor": 10,
    "slow": 0.5
   },
@@ -47,7 +47,7 @@
    "scrap": 10,
    "food": 1,
    "hp": 100,
-   "speed": 4.3
+   "speed": 5
   },
   "zombie": {
    "flank": {
@@ -58,9 +58,9 @@
    },
    "wall": 400,
    "hp": 3,
-   "grow": 1.1,
-   "count": 6,
-   "more": 3,
+   "grow": 3,
+   "count": 20,
+   "more": 20,
    "dmg": 8,
    "every": 0.9,
    "speed": 2.3,
@@ -71,13 +71,13 @@
    "horde": [
     1,
     2,
-    4
+    3
    ]
   },
   "jumpDown": {
-   "dmg": 15,
+   "dmg": 5,
    "time": 0.5,
-   "reach": 0.75,
+   "reach": 1,
    "ahead": 1.4
   },
   "hop": {
@@ -142,7 +142,7 @@
   "rifle": {
    "name": "Assault rifle",
    "time": 0.16,
-   "dmg": 1.8,
+   "dmg": 3,
    "range": 9.4,
    "clip": 30,
    "reload": 2.4,
@@ -151,13 +151,13 @@
   },
   "launcher": {
    "name": "Grenade launcher",
-   "time": 1.1,
-   "dmg": 14,
-   "blast": 2.6,
+   "time": 2,
+   "dmg": 20,
+   "blast": 3,
    "range": 10,
    "clip": 5,
-   "reload": 0,
-   "once": 1,
+   "reload": 1,
+   "once": 0,
    "from": 8,
    "len": 0.8,
    "aim": 0.3
@@ -165,8 +165,8 @@
   "hunter": {
    "name": "Hunting rifle",
    "time": 0.2,
-   "dmg": 11,
-   "range": 15,
+   "dmg": 20,
+   "range": 18,
    "clip": 1,
    "reload": 1.8,
    "still": 0.25,
@@ -174,5 +174,6 @@
    "from": 6,
    "len": 1
   }
- }
+ },
+ "updated": "2026-12-18T20:46:59.676Z"
 }
