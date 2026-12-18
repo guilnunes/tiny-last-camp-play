@@ -54,6 +54,7 @@
    "origin": "Snake",
    "license": "CC0",
    "from": "556 Single WAV.wav",
+   "original": "originals/shot-rifle-490fae5e.wav",
    "sent": "2026-12-18"
   },
   "boom": {
@@ -64,6 +65,7 @@
    "origin": "Sprite Pilot explosion pack",
    "license": "CC0",
    "from": "grenade.wav",
+   "original": "originals/boom-fafcb5bb.wav",
    "sent": "2026-12-18"
   }
  }
