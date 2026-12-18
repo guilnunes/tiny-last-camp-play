@@ -36,7 +36,7 @@
   "barr": {
    "board": 56,
    "barrier": 80,
-   "spikes": 10
+   "spikes": 20
   },
   "spikes": {
    "zombie": 3,
@@ -159,7 +159,8 @@
    "reload": 0,
    "once": 1,
    "from": 8,
-   "len": 0.8
+   "len": 0.8,
+   "aim": 0.3
   },
   "hunter": {
    "name": "Hunting rifle",
