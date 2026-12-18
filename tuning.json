@@ -104,6 +104,12 @@
    "jump": 3.4,
    "fast": 1.2,
    "hp": 0.7
+  },
+  "night": {
+   "range": 0.7,
+   "light": 0.45,
+   "lamp": 4.5,
+   "tower": 7
   }
  },
  "WEAPONS": {
