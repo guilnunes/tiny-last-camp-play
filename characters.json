@@ -108,6 +108,7 @@
   "fred": {
    "name": "Fred",
    "role": "The athlete",
+   "story": "",
    "body": "athletic",
    "color": "#3d7fe0",
    "coopOnly": false,
@@ -119,10 +120,13 @@
    },
    "perk": {
     "name": "Run and gun",
-    "text": "Keeps firing while sprinting."
+    "text": "Keeps firing while sprinting.",
+    "full": "Fred keeps shooting while he sprints, so he can run and fight at the same time. He still cannot sprint while carrying the grenade launcher.",
+    "icon": "runAndGun"
    },
    "trait": "runAndGun",
    "portrait": "portrait.png",
+   "art": "art.webp",
    "model": "fred.glb",
    "steps": {
     "5.1": "done",
@@ -135,6 +139,7 @@
   "guile": {
    "name": "Guile",
    "role": "The homeless",
+   "story": "",
    "body": "very thin with a pot belly",
    "color": "#f08a24",
    "coopOnly": false,
@@ -146,10 +151,13 @@
    },
    "perk": {
     "name": "Scrounger",
-    "text": "Opens crates twice as fast."
+    "text": "Opens crates twice as fast.",
+    "full": "Guile searches crates {scroungerX} times as fast as anyone else, so he finds scrap, food and weapons sooner.",
+    "icon": "scrounger"
    },
    "trait": "scrounger",
    "portrait": "portrait.png",
+   "art": "art.webp",
    "model": "guile.glb",
    "steps": {
     "5.1": "done",
@@ -162,6 +170,7 @@
   "sheila": {
    "name": "Sheila",
    "role": "The burglar",
+   "story": "",
    "body": "agile and fit",
    "color": "#4fb84a",
    "coopOnly": true,
@@ -173,10 +182,13 @@
    },
    "perk": {
     "name": "Stealth",
-    "text": "Hides behind small cover, so zombies lose track of her. Co-op only."
+    "text": "Hides behind small cover, so zombies lose track of her. Co-op only.",
+    "full": "Standing still next to a barrel, pallet, sandbag or crate, Sheila crouches. After {hide} seconds she is hidden: zombies lose track of her and go after the others, and she holds her fire. Moving gives her away; eating, searching and reloading do not. Co-op only.",
+    "icon": "stealth"
    },
    "trait": "stealth",
    "portrait": "portrait.png",
+   "art": "art.webp",
    "model": "sheila.glb",
    "steps": {
     "5.1": "done",
