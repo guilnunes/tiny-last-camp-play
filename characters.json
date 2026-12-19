@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-19T19:58:14.328Z",
- "about": "The playable survivors. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
+ "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
    "name": "Health",
@@ -137,9 +137,31 @@
    },
    "voice": [
     {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[playful] Zumbi não pega quem treina perna! [chuckles]",
      "file": "voice/fred-1.mp3",
-     "text": "Zumbi não pega quem treina perna.",
      "gain": 1
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[excited] Bora! [laughs] Eu aqueço, vocês atiram."
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[confident] Corre e atira. [short pause] O resto é detalhe."
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[exhales sharply] [energetic] Tô no ritmo!"
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[confident] [shouts] Ninguém me segura!"
     }
    ]
   },
@@ -175,9 +197,31 @@
    },
    "voice": [
     {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[sniffs] [mischievously] Isso é lixo? [wheezy laugh] Então é meu.",
      "file": "voice/guile-1.mp3",
-     "text": "Isso é lixo? Então é meu.",
      "gain": 1
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[raspy] Quem procura acha. [snorts] Eu acho mais rápido."
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[clears throat] [amused] Já sobrevivi a coisa pior. Tipo segunda-feira."
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[mutters] Hehe... [sniffs] cheiro de caixote."
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[sly] Saco vazio... [wheezy laugh] futuro cheio."
     }
    ]
   },
@@ -213,9 +257,31 @@
    },
    "voice": [
     {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[whispers] [teasing] Eles nem vão saber que eu tava aqui.",
      "file": "voice/sheila-1.mp3",
-     "text": "Eles nem vão saber que eu tava aqui.",
      "gain": 1
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[shushes] [whispers] Ninguém me viu."
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[smug] Entrei sem bater. [light laugh]"
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[calm] Silêncio é a melhor arma."
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[softly] [smug] Pode trancar a porta. Não faz diferença."
     }
    ]
   }
