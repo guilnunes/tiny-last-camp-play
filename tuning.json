@@ -125,7 +125,9 @@
   },
   "traits": {
    "hide": 4,
-   "cover": 1.3
+   "cover": 1.3,
+   "scrounger": 0.5,
+   "wander": 0.35
   }
  },
  "WEAPONS": {

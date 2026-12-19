@@ -142,7 +142,7 @@
     "health": 1,
     "speed": 1,
     "stamina": 1,
-    "crateTime": 0.5
+    "crateTime": 1
    },
    "perk": {
     "name": "Scrounger",
