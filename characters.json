@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T23:09:53.926Z",
+ "updated": "2026-12-19T23:16:39.183Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -282,22 +282,30 @@
     {
      "id": "s2",
      "cat": "signature",
-     "text": "[shushes] [whispers] Ninguém me viu."
+     "text": "[shushes] [whispers] Ninguém me viu.",
+     "file": "voice/sheila-s2-9e09251c.mp3",
+     "gain": 1
     },
     {
      "id": "s3",
      "cat": "signature",
-     "text": "[smug] Entrei sem bater. [light laugh]"
+     "text": "[smug] Entrei sem bater. [light laugh]",
+     "file": "voice/sheila-s3-596cd6eb.mp3",
+     "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
-     "text": "[calm] Silêncio é a melhor arma."
+     "text": "[calm] Silêncio é a melhor arma.",
+     "file": "voice/sheila-s4-3ac44df5.mp3",
+     "gain": 1
     },
     {
      "id": "s5",
      "cat": "signature",
-     "text": "[softly] [smug] Pode trancar a porta. Não faz diferença."
+     "text": "[softly] [smug] Pode trancar a porta. Não faz diferença.",
+     "file": "voice/sheila-s5-00bdf215.mp3",
+     "gain": 1
     }
    ]
   }
