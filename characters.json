@@ -121,9 +121,15 @@
     "name": "Run and gun",
     "text": "Keeps firing while sprinting."
    },
-   "portrait": null,
-   "model": null,
-   "steps": {}
+   "portrait": "portrait.png",
+   "model": "fred.glb",
+   "steps": {
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done"
+   }
   },
   "guile": {
    "name": "Guile",
@@ -141,9 +147,15 @@
     "name": "Scrounger",
     "text": "Opens crates twice as fast."
    },
-   "portrait": null,
-   "model": null,
-   "steps": {}
+   "portrait": "portrait.png",
+   "model": "guile.glb",
+   "steps": {
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done"
+   }
   },
   "sheila": {
    "name": "Sheila",
@@ -161,9 +173,15 @@
     "name": "Stealth",
     "text": "Hides behind small cover, so zombies lose track of her. Co-op only."
    },
-   "portrait": null,
-   "model": null,
-   "steps": {}
+   "portrait": "portrait.png",
+   "model": "sheila.glb",
+   "steps": {
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done"
+   }
   }
  }
 }
