@@ -183,7 +183,7 @@
    "perk": {
     "name": "Stealth",
     "text": "Hides behind small cover, so zombies lose track of her. Co-op only.",
-    "full": "Standing still next to a barrel, pallet, sandbag or crate, Sheila crouches. After {hide} seconds she is hidden: zombies lose track of her and go after the others, and she holds her fire. Moving gives her away; eating, searching and reloading do not.",
+    "full": "Standing still by small cover, Sheila hides after {hide} seconds: zombies chase the others and she holds her fire. Moving breaks it.",
     "icon": "stealth"
    },
    "trait": "stealth",
