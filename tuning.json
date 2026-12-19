@@ -106,6 +106,17 @@
    "fast": 1.2,
    "hp": 0.7
   },
+  "tunneler": {
+   "from": 6,
+   "share": 0.05,
+   "more": 0.02,
+   "max": 0.2,
+   "hp": 4,
+   "fast": 1,
+   "rise": 1.2,
+   "deep": 1.6,
+   "away": 5
+  },
   "night": {
    "range": 0.7,
    "light": 0.45,
