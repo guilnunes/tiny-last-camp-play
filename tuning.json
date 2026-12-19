@@ -145,7 +145,7 @@
   "magnum": {
    "name": ".357 Magnum",
    "time": 0.7,
-   "dmg": 6,
+   "dmg": 10,
    "range": 8.75,
    "clip": 6,
    "reload": 2,
@@ -205,5 +205,5 @@
    "pierceAll": 1
   }
  },
- "updated": "2026-12-19T23:47:50.057Z"
+ "updated": "2026-12-19T23:48:56.588Z"
 }
