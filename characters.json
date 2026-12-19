@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T19:58:14.328Z",
+ "updated": "2026-12-19T23:04:10.217Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -146,22 +146,30 @@
     {
      "id": "s2",
      "cat": "signature",
-     "text": "[excited] Bora! [laughs] Eu aqueço, vocês atiram."
+     "text": "[excited] Bora! [laughs] Eu aqueço, vocês atiram.",
+     "file": "voice/fred-s2-15528794.mp3",
+     "gain": 1
     },
     {
      "id": "s3",
      "cat": "signature",
-     "text": "[confident] Corre e atira. [short pause] O resto é detalhe."
+     "text": "[confident] Corre e atira. [short pause] O resto é detalhe.",
+     "file": "voice/fred-s3-93ea6d3c.mp3",
+     "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
-     "text": "[exhales sharply] [energetic] Tô no ritmo!"
+     "text": "[exhales sharply] [energetic] Tô no ritmo!",
+     "file": "voice/fred-s4-bdd9a69a.mp3",
+     "gain": 1
     },
     {
      "id": "s5",
      "cat": "signature",
-     "text": "[confident] [shouts] Ninguém me segura!"
+     "text": "[confident] [shouts] Woohoo! Ninguém me segura!",
+     "file": "voice/fred-s5-7a05d3a0.mp3",
+     "gain": 1
     }
    ]
   },
