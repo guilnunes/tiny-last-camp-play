@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": null,
+ "updated": "2026-12-19T19:58:14.328Z",
  "about": "The playable survivors. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -183,7 +183,7 @@
    "perk": {
     "name": "Stealth",
     "text": "Hides behind small cover, so zombies lose track of her. Co-op only.",
-    "full": "Standing still next to a barrel, pallet, sandbag or crate, Sheila crouches. After {hide} seconds she is hidden: zombies lose track of her and go after the others, and she holds her fire. Moving gives her away; eating, searching and reloading do not. Co-op only.",
+    "full": "Standing still next to a barrel, pallet, sandbag or crate, Sheila crouches. After {hide} seconds she is hidden: zombies lose track of her and go after the others, and she holds her fire. Moving gives her away; eating, searching and reloading do not.",
     "icon": "stealth"
    },
    "trait": "stealth",
