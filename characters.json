@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "updated": null,
+ "about": "The playable survivors. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
+ "statFields": {
+  "health": {"name": "Health", "info": "Times the starting health", "min": 0.5, "max": 2, "step": 0.05},
+  "speed": {"name": "Walk speed", "info": "Times the walking speed", "min": 0.5, "max": 2, "step": 0.05},
+  "stamina": {"name": "Sprint stamina", "info": "Times how long a sprint lasts", "min": 0.5, "max": 3, "step": 0.05},
+  "crateTime": {"name": "Crate search time", "info": "Times how long a crate takes to open (0.5 = twice as fast)", "min": 0.25, "max": 2, "step": 0.05}
+ },
+ "pipeline": [
+  {"id": "1", "name": "Pick the base"},
+  {"id": "2", "name": "Early concept"},
+  {"id": "3", "name": "History and personality"},
+  {"id": "4.1", "name": "Outfit lock", "group": "Character sheet"},
+  {"id": "4.2", "name": "Carried gear", "group": "Character sheet"},
+  {"id": "4.3", "name": "Expression sheet", "group": "Character sheet"},
+  {"id": "4.4", "name": "Portrait test", "group": "Character sheet"},
+  {"id": "4.5", "name": "Model turnaround", "group": "Character sheet"},
+  {"id": "5.1", "name": "3D model", "group": "3D"},
+  {"id": "5.2", "name": "Rig", "group": "3D"},
+  {"id": "5.3", "name": "Animate", "group": "3D"},
+  {"id": "5.4", "name": "Motion check", "group": "3D"},
+  {"id": "5.5", "name": "Game-ready export", "group": "3D"},
+  {"id": "6", "name": "Voice"},
+  {"id": "7", "name": "Signature item"}
+ ],
+ "items": {
+  "fred": {
+   "name": "Fred",
+   "role": "The athlete",
+   "body": "athletic",
+   "color": "#3d7fe0",
+   "coopOnly": false,
+   "stats": {"health": 1, "speed": 1, "stamina": 1, "crateTime": 1},
+   "perk": {"name": "Run and gun", "text": "Keeps firing while sprinting."},
+   "portrait": null,
+   "model": null,
+   "steps": {}
+  },
+  "guile": {
+   "name": "Guile",
+   "role": "The homeless",
+   "body": "",
+   "color": "#f08a24",
+   "coopOnly": false,
+   "stats": {"health": 1, "speed": 1, "stamina": 1, "crateTime": 0.5},
+   "perk": {"name": "Scrounger", "text": "Opens crates twice as fast."},
+   "portrait": null,
+   "model": null,
+   "steps": {}
+  },
+  "sheila": {
+   "name": "Sheila",
+   "role": "The burglar",
+   "body": "",
+   "color": "#4fb84a",
+   "coopOnly": true,
+   "stats": {"health": 1, "speed": 1, "stamina": 1, "crateTime": 1},
+   "perk": {"name": "Stealth", "text": "Hides behind small cover, so zombies lose track of her. Co-op only."},
+   "portrait": null,
+   "model": null,
+   "steps": {}
+  }
+ }
+}
