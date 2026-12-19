@@ -59,7 +59,7 @@
    },
    "wall": 400,
    "hp": 3,
-   "grow": 3,
+   "gain": 2.5,
    "count": 20,
    "more": 5,
    "dmg": 8,
@@ -104,7 +104,7 @@
    "climb": 1.7,
    "jump": 3.4,
    "fast": 1.2,
-   "hp": 0.7
+   "hp": 0.5
   },
   "tunneler": {
    "from": 6,
@@ -128,7 +128,7 @@
   "pistol": {
    "name": "Pistol",
    "time": 0.5,
-   "dmg": 2,
+   "dmg": 2.5,
    "range": 8.75,
    "clip": 10,
    "reload": 0.6,
@@ -139,7 +139,7 @@
   "magnum": {
    "name": ".357 Magnum",
    "time": 0.7,
-   "dmg": 9,
+   "dmg": 6,
    "range": 8.75,
    "clip": 6,
    "reload": 2,
@@ -169,7 +169,7 @@
    "range": 9.4,
    "clip": 15,
    "reload": 2.4,
-   "from": 4,
+   "from": 8,
    "len": 0.75,
    "pierce": 1,
    "pierceAll": 0
@@ -194,7 +194,7 @@
    "reload": 1.8,
    "still": 0.25,
    "pierce": 3,
-   "from": 6,
+   "from": 5,
    "len": 1,
    "pierceAll": 1
   }
