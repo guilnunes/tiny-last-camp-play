@@ -121,6 +121,7 @@
     "name": "Run and gun",
     "text": "Keeps firing while sprinting."
    },
+   "trait": "runAndGun",
    "portrait": "portrait.png",
    "model": "fred.glb",
    "steps": {
@@ -147,6 +148,7 @@
     "name": "Scrounger",
     "text": "Opens crates twice as fast."
    },
+   "trait": "scrounger",
    "portrait": "portrait.png",
    "model": "guile.glb",
    "steps": {
@@ -173,6 +175,7 @@
     "name": "Stealth",
     "text": "Hides behind small cover, so zombies lose track of her. Co-op only."
    },
+   "trait": "stealth",
    "portrait": "portrait.png",
    "model": "sheila.glb",
    "steps": {
