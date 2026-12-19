@@ -115,7 +115,7 @@
    "fast": 1,
    "rise": 1.2,
    "deep": 1.6,
-   "away": 5
+   "away": 0
   },
   "night": {
    "range": 0.7,
