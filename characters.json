@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T23:04:10.217Z",
+ "updated": "2026-12-19T23:09:53.926Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -214,22 +214,30 @@
     {
      "id": "s2",
      "cat": "signature",
-     "text": "[raspy] Quem procura acha. [snorts] Eu acho mais rápido."
+     "text": "[raspy] Quem procura acha. [snorts] Eu acho mais rápido.",
+     "file": "voice/guile-s2-207f076c.mp3",
+     "gain": 1
     },
     {
      "id": "s3",
      "cat": "signature",
-     "text": "[clears throat] [amused] Já sobrevivi a coisa pior. Tipo segunda-feira."
+     "text": "[clears throat] [amused] Já sobrevivi a coisa pior. Tipo segunda-feira.",
+     "file": "voice/guile-s3-43da1176.mp3",
+     "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
-     "text": "[mutters] Hehe... [sniffs] cheiro de caixote."
+     "text": "[mutters] Hehe... [sniffs] cheiro de caixote.",
+     "file": "voice/guile-s4-dba066da.mp3",
+     "gain": 1
     },
     {
      "id": "s5",
      "cat": "signature",
-     "text": "[sly] Saco vazio... [wheezy laugh] futuro cheio."
+     "text": "[sly] Saco vazio... [wheezy laugh] futuro cheio.",
+     "file": "voice/guile-s5-057060fe.mp3",
+     "gain": 1
     }
    ]
   },
