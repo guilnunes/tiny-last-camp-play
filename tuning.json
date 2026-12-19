@@ -36,7 +36,7 @@
   "exposed": 2,
   "barr": {
    "board": 80,
-   "barrier": 120,
+   "barrier": 200,
    "spikes": 60
   },
   "spikes": {
@@ -205,5 +205,5 @@
    "pierceAll": 1
   }
  },
- "updated": "2026-12-18T23:25:39.044Z"
+ "updated": "2026-12-19T23:47:50.057Z"
 }
