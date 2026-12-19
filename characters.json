@@ -134,7 +134,14 @@
     "5.3": "done",
     "5.4": "doing",
     "5.5": "done"
-   }
+   },
+   "voice": [
+    {
+     "file": "voice/fred-1.mp3",
+     "text": "Bora! Eu aqueço, vocês atiram.",
+     "gain": 1
+    }
+   ]
   },
   "guile": {
    "name": "Guile",
@@ -165,7 +172,14 @@
     "5.3": "done",
     "5.4": "doing",
     "5.5": "done"
-   }
+   },
+   "voice": [
+    {
+     "file": "voice/guile-1.mp3",
+     "text": "Isso é lixo? Então é meu.",
+     "gain": 1
+    }
+   ]
   },
   "sheila": {
    "name": "Sheila",
@@ -196,7 +210,14 @@
     "5.3": "done",
     "5.4": "doing",
     "5.5": "done"
-   }
+   },
+   "voice": [
+    {
+     "file": "voice/sheila-1.mp3",
+     "text": "Ninguém me viu.",
+     "gain": 1
+    }
+   ]
   }
  }
 }
