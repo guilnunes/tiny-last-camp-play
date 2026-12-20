@@ -171,6 +171,28 @@
      "file": "voice/fred-s5-7a05d3a0.mp3",
      "gain": 1
     }
+   ],
+   "skills": [
+    {
+     "id": "marathon",
+     "name": "Marathon runner",
+     "text": "Double stamina, refills twice as fast."
+    },
+    {
+     "id": "acrobatics",
+     "name": "Acrobatics",
+     "text": "Roof drops cost no health; +5% speed for 1 s after any jump."
+    },
+    {
+     "id": "parkour",
+     "name": "Parkour",
+     "text": "From a box, jumps up onto a nearby roof or container."
+    },
+    {
+     "id": "sneakers",
+     "name": "Better sneakers than yours",
+     "text": "+10% speed with another survivor nearby."
+    }
    ]
   },
   "guile": {
@@ -239,6 +261,28 @@
      "file": "voice/guile-s5-057060fe.mp3",
      "gain": 1
     }
+   ],
+   "skills": [
+    {
+     "id": "recycling",
+     "name": "Recycling",
+     "text": "Building and repairs cost 30% less."
+    },
+    {
+     "id": "barrel",
+     "name": "Beggar's barrel",
+     "text": "Lights a barrel for 5 scrap: it glows and heals 1 health every 3 s nearby."
+    },
+    {
+     "id": "smell",
+     "name": "Bad smell",
+     "text": "Zombies slightly prefer the other survivors."
+    },
+    {
+     "id": "trash",
+     "name": "Eating trash",
+     "text": "Finds 1 food in crates that only had scrap."
+    }
    ]
   },
   "sheila": {
@@ -306,6 +350,28 @@
      "text": "[softly] [smug] Pode trancar a porta. Não faz diferença.",
      "file": "voice/sheila-s5-00bdf215.mp3",
      "gain": 1
+    }
+   ],
+   "skills": [
+    {
+     "id": "infiltration",
+     "name": "Infiltration",
+     "text": "Walks through barricaded doors and windows."
+    },
+    {
+     "id": "silent",
+     "name": "Silent",
+     "text": "Inside a cabin, far zombies do not hear her."
+    },
+    {
+     "id": "surprise",
+     "name": "Surprise attack",
+     "text": "Double damage on zombies chasing someone else."
+    },
+    {
+     "id": "senses",
+     "name": "Sharp senses",
+     "text": "Sees farther and wider at night."
     }
    ]
   }
