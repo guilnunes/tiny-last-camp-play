@@ -206,22 +206,26 @@
     {
      "id": "marathon",
      "name": "Marathon runner",
-     "text": "Double stamina, refills twice as fast."
+     "text": "Double stamina, refills twice as fast.",
+     "group": "speed"
     },
     {
      "id": "acrobatics",
      "name": "Acrobatics",
-     "text": "Roof drops cost no health; +5% speed for 1 s after any jump."
+     "text": "Roof drops cost no health; +5% speed for 1 s after any jump.",
+     "group": "defense"
     },
     {
      "id": "parkour",
      "name": "Parkour",
-     "text": "From a box, jumps up onto a nearby roof or container."
+     "text": "From a box, jumps up onto a nearby roof or container.",
+     "group": "speed"
     },
     {
      "id": "sneakers",
      "name": "Better sneakers than yours",
-     "text": "+10% speed with another survivor nearby."
+     "text": "+10% speed with another survivor nearby.",
+     "group": "speed"
     }
    ]
   },
@@ -326,22 +330,26 @@
     {
      "id": "recycling",
      "name": "Recycling",
-     "text": "Building and repairs cost 30% less."
+     "text": "Building and repairs cost 30% less.",
+     "group": "engineering"
     },
     {
      "id": "barrel",
      "name": "Beggar's barrel",
-     "text": "Lights a barrel for 5 scrap: it glows and heals 1 health every 3 s nearby."
+     "text": "Lights a barrel for 5 scrap: it glows and heals 1 health every 3 s nearby.",
+     "group": "engineering"
     },
     {
      "id": "smell",
      "name": "Bad smell",
-     "text": "Zombies slightly prefer the other survivors."
+     "text": "Zombies slightly prefer the other survivors.",
+     "group": "defense"
     },
     {
      "id": "trash",
      "name": "Eating trash",
-     "text": "Finds 1 food in crates that only had scrap."
+     "text": "Finds 1 food in crates that only had scrap.",
+     "group": "engineering"
     }
    ]
   },
@@ -446,22 +454,26 @@
     {
      "id": "infiltration",
      "name": "Infiltration",
-     "text": "Walks through barricaded doors and windows."
+     "text": "Walks through barricaded doors and windows.",
+     "group": "speed"
     },
     {
      "id": "silent",
      "name": "Silent",
-     "text": "Inside a cabin, far zombies do not hear her."
+     "text": "Inside a cabin, far zombies do not hear her.",
+     "group": "defense"
     },
     {
      "id": "surprise",
      "name": "Surprise attack",
-     "text": "Double damage on zombies chasing someone else."
+     "text": "Double damage on zombies chasing someone else.",
+     "group": "attack"
     },
     {
      "id": "senses",
      "name": "Sharp senses",
-     "text": "Sees farther and wider at night."
+     "text": "Sees farther and wider at night.",
+     "group": "attack"
     }
    ]
   },

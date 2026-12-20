@@ -22,8 +22,7 @@
    "repair": 2,
    "board": 3,
    "barrier": 10,
-   "spikes": 5,
-   "maxHealthFood": 3
+   "spikes": 5
   },
   "loot": {
    "near": 5,
@@ -32,7 +31,6 @@
    "refill": 60
   },
   "heal": 40,
-  "maxHealthGain": 15,
   "exposed": 2,
   "barr": {
    "board": 80,
@@ -164,7 +162,9 @@
    "memory": 10
   },
   "levels": {
-   "max": 16
+   "max": 16,
+   "group": 10,
+   "defense": 40
   },
   "skills": {
    "marathon": 2,
