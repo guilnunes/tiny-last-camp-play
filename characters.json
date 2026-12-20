@@ -491,19 +491,81 @@
     "crateTime": 1
    },
    "perk": {
-    "name": "To come",
-    "text": "His melee ability is still being designed.",
-    "full": "Roberto is a tough woodsman, good at melee. His ability and signature skills are still being designed.",
-    "icon": ""
+    "name": "Axe time",
+    "text": "Swings his axe by himself when a zombie gets close.",
+    "full": "Whenever a zombie comes within melee reach, Roberto swings his axe at it by himself for {axe} damage. He can still tap the melee button; both share the same wait between swings.",
+    "icon": "axeTime"
    },
-   "trait": null,
-   "portrait": "",
+   "trait": "axeTime",
+   "portrait": "portrait.png",
    "art": "art.webp",
-   "model": "",
+   "model": "roberto.glb",
    "steps": {
-    "2": "doing"
+    "2": "done",
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done",
+    "6": "doing"
    },
-   "voice": [],
+   "voice": [
+    {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[gruff] Chega mais. [short pause] O machado tá com fome."
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[sighs] [grumbling] Tá bom, tá bom... eu resolvo."
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[calm] [low voice] Um golpe. Um a menos."
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[adjusts glasses] [dry] Tô vendo você, zumbi."
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[grunts] [steady] Lenha é lenha. Zumbi também."
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[grunts] [dry] Hm. Melhorou."
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[calm] Machado afiado, cabeça fria."
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[grumbling] [short pause] Ainda não é motivo pra festa."
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[groans] [strained] Já levei farpa pior que isso."
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[breathing heavily] [gruff] Alguém... segura eles um pouco."
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[pained] [mutters] Meus óculos... cadê meus óculos?"
+    }
+   ],
    "skills": []
   }
  }

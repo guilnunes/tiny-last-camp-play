@@ -126,7 +126,8 @@
    "hide": 4,
    "cover": 1.3,
    "scrounger": 0.5,
-   "wander": 0.35
+   "wander": 0.35,
+   "axe": 3
   },
   "voice": {
    "wounded": 0.25
