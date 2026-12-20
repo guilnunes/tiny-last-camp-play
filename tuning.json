@@ -197,7 +197,7 @@
   },
   "melee": {
    "dmg": 2,
-   "reach": 1.2,
+   "reach": 1.8,
    "arc": 180,
    "most": 3,
    "wind": 0.15,
