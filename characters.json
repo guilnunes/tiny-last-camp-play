@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-19T23:16:39.183Z",
- "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
+ "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
    "name": "Health",
@@ -170,6 +170,36 @@
      "text": "[confident] [shouts] Woohoo! Ninguém me segura!",
      "file": "voice/fred-s5-7a05d3a0.mp3",
      "gain": 1
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[excited] Subiu! [laughs] Treino pago!"
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[confident] Mais forte, mais rápido. [short pause] Bora!"
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[energetic] [shouts] Isso aí, nível novo!"
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[groans] [strained] Ainda... ainda dá pra correr."
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[breathing heavily] Câimbra não, agora não!"
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[pained] [shouts] Alguém me cobre!"
     }
    ],
    "skills": [
@@ -260,6 +290,36 @@
      "text": "[sly] Saco vazio... [wheezy laugh] futuro cheio.",
      "file": "voice/guile-s5-057060fe.mp3",
      "gain": 1
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[wheezy laugh] [mischievously] Velho, mas não acabado."
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[amused] [raspy] Aprendi mais um truque."
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[sniffs] [sly] Hehe... tô ficando perigoso."
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[coughs] [raspy] Já vi dias piores... [coughs] acho."
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[groans] [mutters] Ai, meu casaco..."
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[wheezing] [weakly] Alguém tem um curativo sobrando?"
     }
    ],
    "skills": [
@@ -350,6 +410,36 @@
      "text": "[softly] [smug] Pode trancar a porta. Não faz diferença.",
      "file": "voice/sheila-s5-00bdf215.mp3",
      "gain": 1
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[smug] [softly] Fiquei melhor nisso."
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[light laugh] [teasing] Mais uma fechadura aberta."
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[calm] [confident] Agora sim."
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[pained] [whispers] Fui vista..."
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[breathing heavily] [strained] Preciso sumir. Agora."
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[groans] [softly] Isso... não tava no plano."
     }
    ],
    "skills": [

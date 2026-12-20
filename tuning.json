@@ -128,6 +128,9 @@
    "scrounger": 0.5,
    "wander": 0.35
   },
+  "voice": {
+   "wounded": 0.25
+  },
   "boss": {
    "after": 16,
    "calm": 30,
