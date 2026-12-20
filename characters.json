@@ -169,7 +169,7 @@
      "cat": "signature",
      "text": "[confident] [shouts] Woohoo! Ninguém me segura!",
      "file": "voice/fred-s5-7a05d3a0.mp3",
-     "gain": 1
+     "gain": 0.6
     },
     {
      "id": "l1",
@@ -274,8 +274,8 @@
      "id": "s3",
      "cat": "signature",
      "text": "[clears throat] [amused] Já sobrevivi a coisa pior. Tipo segunda-feira.",
-     "file": "voice/guile-s3-43da1176.mp3",
-     "gain": 1
+     "file": "voice/guile-s3-43da0.90.976.mp3",
+     "gain": 0.9
     },
     {
      "id": "s4",

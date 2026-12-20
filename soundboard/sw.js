@@ -1,5 +1,5 @@
 // Tiny Last Camp soundboard: keeps this companion's own page on the phone; network first, so updates show at once.
-const C="tlc-sounds-0.49.0",MINE=['./','manifest.webmanifest',"icon.svg","icon-192.png","icon-512.png"]
+const C="tlc-sounds-0.49.1",MINE=['./','manifest.webmanifest',"icon.svg","icon-192.png","icon-512.png"]
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(MINE)));self.skipWaiting()})
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=C).map(x=>caches.delete(x)))));self.clients.claim()})
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url),s=new URL(self.registration.scope);if(e.request.method!='GET'||u.origin!=s.origin||!u.pathname.startsWith(s.pathname)||u.search)return
