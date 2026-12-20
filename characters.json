@@ -30,6 +30,13 @@
    "min": 0.25,
    "max": 2,
    "step": 0.05
+  },
+  "melee": {
+   "name": "Shove damage",
+   "info": "Times the base shove damage (3 = 6 instead of 2)",
+   "min": 0.5,
+   "max": 4,
+   "step": 0.25
   }
  },
  "pipeline": [
@@ -116,7 +123,8 @@
     "health": 1,
     "speed": 1,
     "stamina": 1,
-    "crateTime": 1
+    "crateTime": 1,
+    "melee": 1
    },
    "perk": {
     "name": "Run and gun",
@@ -240,7 +248,8 @@
     "health": 1,
     "speed": 1,
     "stamina": 1,
-    "crateTime": 1
+    "crateTime": 1,
+    "melee": 1
    },
    "perk": {
     "name": "Scrounger",
@@ -364,7 +373,8 @@
     "health": 1,
     "speed": 1,
     "stamina": 1,
-    "crateTime": 1
+    "crateTime": 1,
+    "melee": 1
    },
    "perk": {
     "name": "Stealth",
@@ -488,12 +498,13 @@
     "health": 1,
     "speed": 1,
     "stamina": 1,
-    "crateTime": 1
+    "crateTime": 1,
+    "melee": 3
    },
    "perk": {
     "name": "Axe time",
-    "text": "Swings his axe by himself when a zombie gets close.",
-    "full": "Whenever a zombie comes within melee reach, Roberto swings his axe at it by himself for {axe} damage. He can still tap the melee button; both share the same wait between swings.",
+    "text": "Hits three times harder with a shove, and swings his axe by himself when a zombie gets close.",
+    "full": "Roberto's shoves start at 6 damage instead of 2 (Attack levels add on top). Whenever a zombie comes within melee reach, he swings his axe at it by himself for {axe} damage. He can still tap the shove button; both share the same wait between swings.",
     "icon": "axeTime"
    },
    "trait": "axeTime",
