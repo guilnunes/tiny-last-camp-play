@@ -230,7 +230,7 @@
    "role": "The homeless",
    "story": "",
    "body": "very thin with a pot belly",
-   "color": "#f08a24",
+   "color": "#737a82",
    "coopOnly": false,
    "stats": {
     "health": 1,
@@ -464,6 +464,35 @@
      "text": "Sees farther and wider at night."
     }
    ]
+  },
+  "roberto": {
+   "name": "Roberto",
+   "role": "The woodsman",
+   "story": "",
+   "body": "broad shouldered and thick, not overly muscular, heavy forearms and calves",
+   "color": "#f08a24",
+   "coopOnly": false,
+   "stats": {
+    "health": 1,
+    "speed": 1,
+    "stamina": 1,
+    "crateTime": 1
+   },
+   "perk": {
+    "name": "To come",
+    "text": "His melee ability is still being designed.",
+    "full": "Roberto is a tough woodsman, good at melee. His ability and signature skills are still being designed.",
+    "icon": ""
+   },
+   "trait": null,
+   "portrait": "",
+   "art": "art.webp",
+   "model": "",
+   "steps": {
+    "2": "doing"
+   },
+   "voice": [],
+   "skills": []
   }
  }
 }
