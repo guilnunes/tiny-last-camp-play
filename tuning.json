@@ -63,7 +63,8 @@
    "dmg": 8,
    "every": 0.9,
    "speed": 2.3,
-   "from": 32
+   "from": 32,
+   "pushable": 1
   },
   "coop": {
    "revived": 40,
@@ -78,7 +79,8 @@
    "dmg": 5,
    "time": 0.5,
    "reach": 1,
-   "ahead": 1.4
+   "ahead": 1.4,
+   "high": 40
   },
   "hop": {
    "time": 0.45,
@@ -103,7 +105,8 @@
    "climb": 1.7,
    "jump": 3.4,
    "fast": 1.2,
-   "hp": 0.5
+   "hp": 0.5,
+   "pushable": 0
   },
   "tunneler": {
    "from": 6,
@@ -114,7 +117,8 @@
    "fast": 1,
    "rise": 1.2,
    "deep": 1.6,
-   "away": 0
+   "away": 0,
+   "pushable": 1
   },
   "night": {
    "range": 0.7,
@@ -160,7 +164,8 @@
    "hold": 1.5,
    "free": 0.03,
    "spit": 0.1,
-   "memory": 10
+   "memory": 10,
+   "pushable": 0
   },
   "levels": {
    "max": 16,
@@ -172,8 +177,7 @@
    "acro": 0.05,
    "acroTime": 1,
    "parkourReach": 2,
-   "sneakers": 0.1,
-   "sneakersRange": 14,
+   "quickHands": 0.5,
    "recycling": 0.7,
    "barrelCost": 5,
    "barrelHeal": 1,
@@ -184,7 +188,12 @@
    "silentFar": 16,
    "surprise": 2,
    "sensesRange": 0.9,
-   "sensesCone": 1.5
+   "sensesCone": 1.5,
+   "climbTime": 1.6,
+   "climbReach": 0.9,
+   "dodge": 0.2,
+   "wildSwingTime": 1,
+   "lateWorkSlow": 0.2
   },
   "melee": {
    "dmg": 4,

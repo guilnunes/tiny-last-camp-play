@@ -212,20 +212,20 @@
     {
      "id": "acrobatics",
      "name": "Acrobatics",
-     "text": "Roof drops cost no health; +5% speed for 1 s after any jump.",
+     "text": "Dodges 20% of all attacks; +5% speed for 1 s after any jump.",
      "group": "defense"
     },
     {
      "id": "parkour",
      "name": "Parkour",
-     "text": "From a box, jumps up onto a nearby roof or container.",
-     "group": "speed"
+     "text": "Climbs any tall building and jumps the camp wall; no fall damage.",
+     "group": "engineering"
     },
     {
-     "id": "sneakers",
-     "name": "Better sneakers than yours",
-     "text": "+10% speed with another survivor nearby.",
-     "group": "speed"
+     "id": "quickHands",
+     "name": "Hands faster than the eye",
+     "text": "Reloads take half the time.",
+     "group": "attack"
     }
    ]
   },
@@ -566,7 +566,20 @@
      "text": "[pained] [mutters] Meus óculos... cadê meus óculos?"
     }
    ],
-   "skills": []
+   "skills": [
+    {
+     "id": "wildswing",
+     "name": "Wild swing",
+     "text": "Every melee swing hits all around him.",
+     "group": "attack"
+    },
+    {
+     "id": "latework",
+     "name": "Late to work",
+     "text": "Pushes through zombies as he walks; each one touching him slows him down.",
+     "group": "speed"
+    }
+   ]
   }
  }
 }
