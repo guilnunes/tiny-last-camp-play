@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T21:02:05.295Z",
+ "updated": "2026-12-21T22:00:11.478Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -25,14 +25,13 @@
   },
   "reload-pistol": {
    "name": "Pistol reload",
-   "file": "reload-pistol-b1f03840.mp3",
-   "gain": 0.342,
-   "seconds": 1.874,
-   "origin": "Snake",
+   "file": "reload-pistol-0a0afce3.mp3",
+   "gain": 0.328,
+   "seconds": 0.288,
+   "origin": "Humble bundle",
    "license": "CC0",
-   "from": "308 Magazine Full WAV.wav",
-   "original": "originals/reload-pistol-b1f03840.wav",
-   "sent": "2026-12-18"
+   "from": "gun_pistol_insert_mag_01.wav",
+   "sent": "2026-12-21"
   },
   "shot-shotgun": {
    "name": "Shotgun shot",
