@@ -68,6 +68,8 @@
   },
   "coop": {
    "revived": 40,
+   "rise": 40,
+   "riseAfter": 60,
    "horde": [
     1,
     3,
