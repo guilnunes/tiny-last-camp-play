@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T17:45:05.906Z",
+ "updated": "2026-12-21T19:10:00.446Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -196,17 +196,23 @@
     {
      "id": "w1",
      "cat": "wounded",
-     "text": "[groans] [strained] Ainda... ainda dá pra correr."
+     "text": "[groans] [strained] Ainda... ainda dá pra correr.",
+     "file": "voice/fred-w1-40c39638.mp3",
+     "gain": 1
     },
     {
      "id": "w2",
      "cat": "wounded",
-     "text": "[breathing heavily] Câimbra não, agora não!"
+     "text": "[breathing heavily] Câimbra não, agora não!",
+     "file": "voice/fred-w2-3fb37083.mp3",
+     "gain": 1
     },
     {
      "id": "w3",
      "cat": "wounded",
-     "text": "[pained] [shouts] Alguém me cobre!"
+     "text": "[pained] [shouts] Alguém me cobre!",
+     "file": "voice/fred-w3-d0fdcd52.mp3",
+     "gain": 1
     }
    ],
    "skills": [
@@ -541,7 +547,9 @@
     {
      "id": "s4",
      "cat": "signature",
-     "text": "[grunts] [grumpy]Bom dia já é demais. [short pause] Só dia."
+     "text": "[grunts] [grumpy]Bom dia já é demais. [short pause] Só dia.",
+     "file": "voice/roberto-s4-e7688c83.mp3",
+     "gain": 1
     },
     {
      "id": "s5",
