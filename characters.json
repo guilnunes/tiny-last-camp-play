@@ -128,8 +128,7 @@
    },
    "perk": {
     "name": "Run and gun",
-    "text": "Keeps firing while sprinting.",
-    "full": "Fred keeps shooting while he sprints, so he can run and fight at the same time. He still cannot sprint while carrying the grenade launcher.",
+    "text": "Shoots while sprinting.",
     "icon": "runAndGun"
    },
    "trait": "runAndGun",
@@ -254,7 +253,6 @@
    "perk": {
     "name": "Scrounger",
     "text": "Opens crates twice as fast.",
-    "full": "Guile searches crates {scroungerX} times as fast as anyone else, so he finds scrap, food and weapons sooner.",
     "icon": "scrounger"
    },
    "trait": "scrounger",
@@ -378,8 +376,7 @@
    },
    "perk": {
     "name": "Stealth",
-    "text": "Hides behind small cover, so zombies lose track of her. Co-op only.",
-    "full": "Standing still by small cover, Sheila hides after {hide} seconds: zombies chase the others and she holds her fire. Moving breaks it.",
+    "text": "Hides behind small cover. Co-op only.",
     "icon": "stealth"
    },
    "trait": "stealth",
@@ -503,8 +500,7 @@
    },
    "perk": {
     "name": "Axe time",
-    "text": "Hits three times harder with a shove, and swings his axe by himself when a zombie gets close.",
-    "full": "Roberto's shoves start at 6 damage instead of 2 (Attack levels add on top). Whenever a zombie comes within melee reach, he swings his axe at it by himself for {axe} damage. He can still tap the shove button; both share the same wait between swings.",
+    "text": "Strong shoves; his axe swings by itself at close zombies.",
     "icon": "axeTime"
    },
    "trait": "axeTime",
