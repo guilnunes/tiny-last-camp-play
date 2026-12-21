@@ -366,7 +366,7 @@
    "story": "",
    "body": "agile and fit",
    "color": "#4fb84a",
-   "coopOnly": true,
+   "coopOnly": false,
    "stats": {
     "health": 1,
     "speed": 1,
@@ -376,7 +376,7 @@
    },
    "perk": {
     "name": "Stealth",
-    "text": "Hides behind small cover. Co-op only.",
+    "text": "Hides behind small cover, and walks hidden inside cabins.",
     "icon": "stealth"
    },
    "trait": "stealth",
