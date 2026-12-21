@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T13:29:38.000Z",
+ "updated": "2026-12-21T13:42:08.257Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -509,23 +509,27 @@
    "model": "roberto.glb",
    "steps": {
     "2": "done",
+    "6": "doing",
     "5.1": "done",
     "5.2": "done",
     "5.3": "done",
     "5.4": "doing",
-    "5.5": "done",
-    "6": "doing"
+    "5.5": "done"
    },
    "voice": [
     {
      "id": "s1",
      "cat": "signature",
-     "text": "[grunts] [low voice] Fala menos. Corta mais."
+     "text": "[grunts] [low voice] Fala menos. Corta mais.",
+     "file": "voice/roberto-s1-006c712b.mp3",
+     "gain": 1
     },
     {
      "id": "s2",
      "cat": "signature",
-     "text": "[sighs] [gruff] Tá. Eu ajudo. [short pause] Mas não enche."
+     "text": "[sighs] [gruff] Tá. Eu ajudo. [short pause] Mas não enche.",
+     "file": "voice/roberto-s2-5e2982f8.mp3",
+     "gain": 1
     },
     {
      "id": "s3",
