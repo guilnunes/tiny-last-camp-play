@@ -589,6 +589,18 @@
      "name": "Late to work",
      "text": "Pushes through zombies as he walks; each one touching him slows him down.",
      "group": "speed"
+    },
+    {
+     "id": "oak",
+     "name": "As an oak",
+     "text": "The first hit does nothing; it comes back 10 s after it breaks.",
+     "group": "defense"
+    },
+    {
+     "id": "feller",
+     "name": "Professional tree feller",
+     "text": "Near a tree he chops it by himself: 5 scrap a chop.",
+     "group": "engineering"
     }
    ]
   }
