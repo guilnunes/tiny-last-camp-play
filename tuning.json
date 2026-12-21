@@ -195,7 +195,8 @@
    "wildSwingTime": 1,
    "lateWorkSlow": 0.2,
    "oakTime": 10,
-   "fellerScrap": 5
+   "fellerScrap": 5,
+   "lateWorkAnim": 1
   },
   "melee": {
    "dmg": 2,
