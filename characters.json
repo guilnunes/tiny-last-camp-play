@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T13:42:08.257Z",
+ "updated": "2026-12-21T17:45:05.906Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -534,12 +534,14 @@
     {
      "id": "s3",
      "cat": "signature",
-     "text": "[dry] Os óculos? [short pause] É pra ver melhor onde o machado cai."
+     "text": "[dry] Os óculos? [short pause] É pra ver melhor onde o machado cai.",
+     "file": "voice/roberto-s3-e4046db4.mp3",
+     "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
-     "text": "[grunts] Bom dia não. [short pause] Só dia."
+     "text": "[grunts] [grumpy]Bom dia já é demais. [short pause] Só dia."
     },
     {
      "id": "s5",
