@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T20:58:59.430Z",
+ "updated": "2026-12-21T21:00:22.689Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -76,6 +76,16 @@
    "origin": "Snakes",
    "license": "CC0",
    "from": "Pump Reload Full WAV (1).wav",
+   "sent": "2026-12-21"
+  },
+  "shot-hunter": {
+   "name": "Hunting rifle shot",
+   "file": "shot-hunter-7ea7770b.mp3",
+   "gain": 0.231,
+   "seconds": 1.842,
+   "origin": "Snakes",
+   "license": "CC0",
+   "from": "762x54r Single WAV.wav",
    "sent": "2026-12-21"
   }
  }
