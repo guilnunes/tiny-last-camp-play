@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T23:16:39.183Z",
+ "updated": "2026-12-21T13:09:44.000Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -543,6 +543,56 @@
      "text": "[grunts] [steady] Lenha é lenha. Zumbi também."
     },
     {
+     "id": "s6",
+     "cat": "signature",
+     "text": "[grunts] [low voice] Fala menos. Corta mais."
+    },
+    {
+     "id": "s7",
+     "cat": "signature",
+     "text": "[sighs] [gruff] Tá. Eu ajudo. [short pause] Mas não enche."
+    },
+    {
+     "id": "s8",
+     "cat": "signature",
+     "text": "[dry] Os óculos? [short pause] É pra ver melhor onde o machado cai."
+    },
+    {
+     "id": "s9",
+     "cat": "signature",
+     "text": "[grunts] Bom dia não. [short pause] Só dia."
+    },
+    {
+     "id": "s10",
+     "cat": "signature",
+     "text": "[calm] [low voice] Árvore ou zumbi... [short pause] o machado não liga."
+    },
+    {
+     "id": "s11",
+     "cat": "signature",
+     "text": "[gruff] Ninguém fica pra trás. [short pause] Nem quem reclama."
+    },
+    {
+     "id": "s12",
+     "cat": "signature",
+     "text": "[unimpressed] Hm. [short pause] Já derrubei coisa maior."
+    },
+    {
+     "id": "s13",
+     "cat": "signature",
+     "text": "[low voice] Chegou perto? [short pause] Problema seu."
+    },
+    {
+     "id": "s14",
+     "cat": "signature",
+     "text": "[exhales] [stoic] Machado afiado, cabeça fria."
+    },
+    {
+     "id": "s15",
+     "cat": "signature",
+     "text": "[calm] [dry] Fica atrás de mim. [short pause] E não pergunta."
+    },
+    {
      "id": "l1",
      "cat": "levelup",
      "text": "[grunts] [dry] Hm. Melhorou."
@@ -598,7 +648,8 @@
      "text": "Near a tree he chops it by himself: 5 scrap a chop.",
      "group": "engineering"
     }
-   ]
+   ],
+   "voiceDirection": "Deep, low and slow; neutral Brazilian Portuguese with no regional accent; as few words as possible."
   }
  }
 }
