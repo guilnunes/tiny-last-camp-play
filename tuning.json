@@ -218,7 +218,17 @@
   "farm": {
    "reveal": 3,
    "slow": 0.25,
-   "food": 0.8
+   "food": 0.8,
+   "rustleTime": 0.9,
+   "rustleBend": 0.6,
+   "dust": 1.5,
+   "block": 6,
+   "hordeMin": 4,
+   "hordeShake": 10,
+   "hordeDust": 10,
+   "hearAt": 16,
+   "redFood": 5,
+   "lastWave": 16
   }
  },
  "WEAPONS": {
