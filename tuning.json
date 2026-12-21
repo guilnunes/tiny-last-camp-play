@@ -228,7 +228,8 @@
    "hordeDust": 10,
    "hearAt": 16,
    "redFood": 5,
-   "lastWave": 16
+   "lastWave": 16,
+   "yardFood": 1
   }
  },
  "WEAPONS": {
