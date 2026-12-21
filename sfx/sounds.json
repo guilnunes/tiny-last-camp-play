@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T21:01:16.162Z",
+ "updated": "2026-12-21T21:02:05.295Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -16,13 +16,12 @@
   "shot-pistol": {
    "name": "Pistol shot",
    "file": "shot-pistol-7de66f13.mp3",
-   "gain": 0.236,
+   "gain": 0.26,
    "seconds": 1.097,
    "origin": "Snakes",
    "license": "CC0",
-   "from": "22LR Single WAV.wav",
-   "original": "originals/shot-pistol-7de66f13.wav",
-   "sent": "2026-12-18"
+   "from": "22LR Single WAV (1).wav",
+   "sent": "2026-12-21"
   },
   "reload-pistol": {
    "name": "Pistol reload",
