@@ -183,7 +183,7 @@
    "recycling": 0.7,
    "barrelCost": 5,
    "barrelHeal": 1,
-   "barrelEvery": 3,
+   "barrelEvery": 1.5,
    "barrelReach": 3,
    "barrelLight": 4,
    "smell": 1.3,
