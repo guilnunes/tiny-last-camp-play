@@ -199,7 +199,7 @@
   },
   "melee": {
    "dmg": 2,
-   "reach": 1.8,
+   "reach": 2,
    "arc": 180,
    "most": 3,
    "wind": 0.15,
@@ -209,7 +209,8 @@
    "stun": 0.5,
    "tunneler": 0.5,
    "bump": 1,
-   "speedCut": 0.05
+   "speedCut": 0.05,
+   "perLevel": 1
   }
  },
  "WEAPONS": {
