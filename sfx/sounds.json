@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T16:37:45.867Z",
+ "updated": "2026-12-21T20:58:59.430Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -67,6 +67,16 @@
    "from": "grenade.wav",
    "original": "originals/boom-fafcb5bb.wav",
    "sent": "2026-12-18"
+  },
+  "pump-shotgun": {
+   "name": "Shotgun pump",
+   "file": "pump-shotgun-4492849f.mp3",
+   "gain": 0.143,
+   "seconds": 0.687,
+   "origin": "Snakes",
+   "license": "CC0",
+   "from": "Pump Reload Full WAV (1).wav",
+   "sent": "2026-12-21"
   }
  }
 }
