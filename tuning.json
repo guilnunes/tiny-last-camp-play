@@ -265,9 +265,10 @@
    "crowEvery": 7,
    "crowRange": 14,
    "crows": 3,
-   "crowCap": 12,
+   "crowCap": 30,
    "walksAt": 10,
-   "fleeRun": 8.5
+   "fleeRun": 8.5,
+   "circleTime": 4
   }
  },
  "WEAPONS": {
