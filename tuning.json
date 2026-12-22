@@ -255,8 +255,8 @@
    "run": 5.5,
    "burstAt": 7,
    "reach": 1.5,
-   "raise": 0.5,
-   "slash": 45,
+   "raise": 0.08,
+   "slash": 60,
    "afterSlash": 2.5,
    "fleeHurt": 0.03,
    "fleeWindow": 2,
@@ -266,7 +266,8 @@
    "crowRange": 14,
    "crows": 3,
    "crowCap": 12,
-   "walksAt": 10
+   "walksAt": 10,
+   "fleeRun": 8.5
   }
  },
  "WEAPONS": {
