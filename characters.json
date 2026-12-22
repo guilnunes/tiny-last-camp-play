@@ -214,7 +214,7 @@
      "cat": "wounded",
      "text": "[pained] [shouts] Alguém me cobre!",
      "file": "voice/fred-w3-d0fdcd52.mp3",
-     "gain": 1
+     "gain": 0.85
     }
    ],
    "skills": [
