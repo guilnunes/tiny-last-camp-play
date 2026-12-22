@@ -296,7 +296,7 @@
    "range": 8.75,
    "clip": 20,
    "reload": 1.2,
-   "from": 2,
+   "from": 1,
    "len": 0.35,
    "pierce": 1,
    "pierceAll": 0
@@ -309,7 +309,7 @@
    "clip": 6,
    "reload": 2,
    "pierce": 3,
-   "from": 3,
+   "from": 2,
    "len": 0.45,
    "pierceAll": 0
   },
@@ -322,7 +322,7 @@
    "cone": 0.45,
    "clip": 6,
    "reload": 3,
-   "from": 4,
+   "from": 3,
    "len": 0.7,
    "pierce": 1,
    "pierceAll": 0
@@ -334,7 +334,7 @@
    "range": 9.4,
    "clip": 15,
    "reload": 2.4,
-   "from": 5,
+   "from": 4,
    "len": 0.75,
    "pierce": 1,
    "pierceAll": 0
@@ -358,7 +358,7 @@
    "reload": 1.8,
    "still": 0.25,
    "pierce": 3,
-   "from": 6,
+   "from": 5,
    "len": 1,
    "pierceAll": 1
   }
