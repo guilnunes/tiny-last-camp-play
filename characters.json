@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T19:30:19.627Z",
+ "updated": "2026-12-22T23:38:16.179Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -313,7 +313,9 @@
     {
      "id": "l1",
      "cat": "levelup",
-     "text": "[wheezy laugh] [mischievously] Velho, mas não acabado."
+     "text": "[wheezy laugh] [mischievously] Velho, mas não acabado.",
+     "file": "voice/guile-l1-8244b728.mp3",
+     "gain": 1
     },
     {
      "id": "l2",
