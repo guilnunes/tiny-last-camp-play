@@ -270,7 +270,9 @@
    "fleeRun": 8.5,
    "circleTime": 4,
    "lampCamp": 12,
-   "lampOut": 10
+   "lampOut": 10,
+   "lose": 10,
+   "loseFar": 20
   }
  },
  "WEAPONS": {
