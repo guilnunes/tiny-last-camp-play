@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T10:51:52.983Z",
+ "updated": "2026-12-22T10:53:05.033Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -93,6 +93,16 @@
    "license": "CC0",
    "from": "gun_revolver_pistol_shot_02.wav",
    "sent": "2026-12-21"
+  },
+  "shot-launcher": {
+   "name": "Grenade launcher shot",
+   "file": "shot-launcher-d7440133.mp3",
+   "gain": 0.317,
+   "seconds": 0.441,
+   "origin": "Pixabay Freesound",
+   "license": "CC0",
+   "from": "freesound_community-grenade-launcher-106342.mp3",
+   "sent": "2026-12-22"
   }
  }
 }
