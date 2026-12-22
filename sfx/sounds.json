@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T11:01:15.995Z",
+ "updated": "2026-12-22T12:40:35.946Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -122,6 +122,16 @@
    "origin": "Freesound",
    "license": "CC0",
    "from": "722902__tkane0512__revolver-reload-break-2.wav",
+   "sent": "2026-12-22"
+  },
+  "reload-hunter": {
+   "name": "Hunting rifle reload",
+   "file": "reload-hunter-757ce5b9.mp3",
+   "gain": 0.114,
+   "seconds": 1.528,
+   "origin": "Freesound",
+   "license": "CC0",
+   "from": "370345__zott820__mosin-nagant-bolt-action-cycle-trimmed.wav",
    "sent": "2026-12-22"
   }
  }
