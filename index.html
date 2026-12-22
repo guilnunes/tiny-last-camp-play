@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta name="companion-build" content="0.62.0+2026-12-22T01:30:22.213Z"><meta charset="utf-8"><title>Tiny Last Camp</title>
+<html lang="en"><head><meta name="companion-build" content="0.62.0+2026-12-22T01:46:39.341Z"><meta charset="utf-8"><title>Tiny Last Camp</title>
 <meta name="claude:search" content="A phone zombie survival game set in a tiny, realistic diorama. The player walks one survivor around a ruined camp with one thumb, fires automatically, searches crates for scrap and food, boards up doors and windows, and lasts as many waves as possible. Also: wave defense, miniature, 3D browser game.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link rel="preload" as="image" href="tlc-portrait-v2.webp" fetchpriority="high">
@@ -79,6 +79,10 @@ button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulat
 #splash::after{content:"";position:fixed;inset:0;background:var(--art) center/contain no-repeat;z-index:-1}
 #splash span{padding:6px 16px;background:#20160df2;border-radius:8px;font-size:1rem;font-weight:700}
 #splash span::before{content:"";display:inline-block;width:.75em;height:.75em;margin-right:.55em;border:.15em solid #ffffff44;border-top-color:var(--amber);border-radius:50%;vertical-align:-.06em}
+@media(prefers-reduced-motion:no-preference){
+ #splash::after{animation:splashPulse 1s ease-in-out infinite}
+ @keyframes splashPulse{0%,78%,100%{filter:brightness(1)}55%{filter:brightness(.86)}}
+}
 @media(prefers-reduced-motion:no-preference){#splash span::before{animation:loading 1s linear infinite}@keyframes loading{to{transform:rotate(360deg)}}}
 </style></head><body>
 <div id="splash" role="status"><span lang="pt-BR">Carregando…</span></div>
