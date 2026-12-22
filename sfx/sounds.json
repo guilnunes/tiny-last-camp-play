@@ -21,6 +21,7 @@
    "origin": "Snakes",
    "license": "CC0",
    "from": "22LR Single WAV (1).wav",
+   "original": "originals/shot-pistol-7de66f13.wav",
    "sent": "2026-12-21"
   },
   "reload-pistol": {
@@ -31,6 +32,7 @@
    "origin": "Humble bundle",
    "license": "CC0",
    "from": "gun_pistol_insert_mag_01.wav",
+   "original": "originals/reload-pistol-0a0afce3.wav",
    "sent": "2026-12-21"
   },
   "shot-shotgun": {
@@ -52,6 +54,7 @@
    "origin": "Snakes",
    "license": "CC0",
    "from": "762x54r Single WAV.wav",
+   "original": "originals/shot-rifle-7ea7770b.wav",
    "sent": "2026-12-21"
   },
   "boom": {
@@ -62,6 +65,7 @@
    "origin": "Snake",
    "license": "CC0",
    "from": "grenade.wav",
+   "original": "originals/boom-fafcb5bb.wav",
    "sent": "2026-12-21"
   },
   "pump-shotgun": {
@@ -72,6 +76,7 @@
    "origin": "Snakes",
    "license": "CC0",
    "from": "Pump Reload Full WAV (1).wav",
+   "original": "originals/pump-shotgun-4492849f.wav",
    "sent": "2026-12-21"
   },
   "shot-hunter": {
@@ -82,6 +87,7 @@
    "origin": "Pixabay Freesound",
    "license": "CC0",
    "from": "freesound_community-rifle-gunshot-99749.mp3",
+   "original": "originals/shot-hunter-e8b33487.mp3",
    "sent": "2026-12-22"
   },
   "shot-magnum": {
@@ -92,6 +98,7 @@
    "origin": "Humble bundle",
    "license": "CC0",
    "from": "gun_revolver_pistol_shot_02.wav",
+   "original": "originals/shot-magnum-084b44c1.wav",
    "sent": "2026-12-21"
   },
   "shot-launcher": {
@@ -102,6 +109,7 @@
    "origin": "Pixabay Freesound",
    "license": "CC0",
    "from": "freesound_community-grenade-launcher-106342.mp3",
+   "original": "originals/shot-launcher-d7440133.mp3",
    "sent": "2026-12-22"
   },
   "reload-rifle": {
@@ -112,6 +120,7 @@
    "origin": "Freesound",
    "license": "CC0",
    "from": "815879__qubodup__assault-rifle-reload.wav",
+   "original": "originals/reload-rifle-345b03f7.wav",
    "sent": "2026-12-22"
   },
   "reload-magnum": {
@@ -122,6 +131,7 @@
    "origin": "Freesound",
    "license": "CC0",
    "from": "722902__tkane0512__revolver-reload-break-2.wav",
+   "original": "originals/reload-magnum-98ff34c7.wav",
    "sent": "2026-12-22"
   },
   "reload-hunter": {
@@ -132,6 +142,7 @@
    "origin": "Freesound",
    "license": "CC0",
    "from": "370345__zott820__mosin-nagant-bolt-action-cycle-trimmed.wav",
+   "original": "originals/reload-hunter-757ce5b9.wav",
    "sent": "2026-12-22"
   }
  }

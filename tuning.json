@@ -247,6 +247,26 @@
    "shootAt": 5,
    "flockMin": 3,
    "flockMax": 5
+  },
+  "scarecrow": {
+   "hp": 3000,
+   "away": 25,
+   "walk": 1.6,
+   "run": 5.5,
+   "burstAt": 7,
+   "reach": 1.5,
+   "raise": 0.5,
+   "slash": 45,
+   "afterSlash": 2.5,
+   "fleeHurt": 0.03,
+   "fleeWindow": 2,
+   "fleeTime": 3,
+   "beam": 9,
+   "crowEvery": 7,
+   "crowRange": 14,
+   "crows": 3,
+   "crowCap": 12,
+   "walksAt": 10
   }
  },
  "WEAPONS": {
