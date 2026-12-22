@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T22:06:09.435Z",
+ "updated": "2026-12-22T10:51:52.983Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -76,13 +76,13 @@
   },
   "shot-hunter": {
    "name": "Hunting rifle shot",
-   "file": "shot-hunter-613d974d.mp3",
-   "gain": 0.182,
-   "seconds": 1.867,
-   "origin": "Humble bundle",
+   "file": "shot-hunter-e8b33487.mp3",
+   "gain": 0.193,
+   "seconds": 1.806,
+   "origin": "Pixabay Freesound",
    "license": "CC0",
-   "from": "gun_rifle_shot_01.wav",
-   "sent": "2026-12-21"
+   "from": "freesound_community-rifle-gunshot-99749.mp3",
+   "sent": "2026-12-22"
   },
   "shot-magnum": {
    "name": ".357 Magnum shot",
