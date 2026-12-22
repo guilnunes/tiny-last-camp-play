@@ -342,11 +342,10 @@
    "time": 2,
    "dmg": 20,
    "blast": 3,
-   "range": 10,
+   "range": 6,
    "clip": 5,
    "from": 1,
-   "len": 0.8,
-   "aim": 0.3
+   "len": 0.8
   },
   "hunter": {
    "name": "Hunting rifle",
