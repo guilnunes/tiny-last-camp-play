@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta name="companion-build" content="0.62.0+2026-12-22T01:46:39.341Z"><meta charset="utf-8"><title>Tiny Last Camp</title>
+<html lang="en"><head><meta name="companion-build" content="0.62.0+2026-12-22T01:57:35.043Z"><meta charset="utf-8"><title>Tiny Last Camp</title>
 <meta name="claude:search" content="A phone zombie survival game set in a tiny, realistic diorama. The player walks one survivor around a ruined camp with one thumb, fires automatically, searches crates for scrap and food, boards up doors and windows, and lasts as many waves as possible. Also: wave defense, miniature, 3D browser game.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link rel="preload" as="image" href="tlc-portrait-v2.webp" fetchpriority="high">
@@ -72,16 +72,16 @@ button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulat
 #cmTop{position:fixed;left:10px;top:10px;display:flex;align-items:center;gap:10px;zoom:var(--zp)}#cmTop h2{margin:0;font-size:26px;font-weight:800;text-shadow:0 2px 6px #1a120a}#cmBack{width:auto;min-height:44px;margin:0;padding:0 16px}
 #cmCard{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(340px,calc(100vw - 24px));padding:12px 14px;zoom:var(--zp)}#cmCard h3{margin:0;font-size:22px}#cmNote{margin:4px 0 0!important;font-size:15px;color:var(--dim)}
 .land #cmCard{left:auto;right:12px;transform:none}#cmCard.up{bottom:auto;top:66px}.land #cmCard.flip{right:auto;left:12px}
-/* One full portrait, including on tall phones. Only the soft backdrop crops. */
+/* Full bleed, centered without stretching. */
 #splash{--art:url('tlc-portrait-v2.webp');background:#211910;isolation:isolate}
 #splash{position:fixed;inset:0;z-index:100;overflow:hidden;display:grid;place-items:end center;padding:0 0 max(12px,env(safe-area-inset-bottom))}
-#splash::before{content:"";position:fixed;inset:-20px;background:var(--art) center/cover;filter:blur(15px) brightness(.45);z-index:-2}
-#splash::after{content:"";position:fixed;inset:0;background:var(--art) center/contain no-repeat;z-index:-1}
+#splash::after{content:"";position:fixed;inset:0;background:var(--art) center/cover no-repeat;z-index:-1}
+@media(orientation:landscape){#splash::after{background-position:50% 39%}}
 #splash span{padding:6px 16px;background:#20160df2;border-radius:8px;font-size:1rem;font-weight:700}
 #splash span::before{content:"";display:inline-block;width:.75em;height:.75em;margin-right:.55em;border:.15em solid #ffffff44;border-top-color:var(--amber);border-radius:50%;vertical-align:-.06em}
 @media(prefers-reduced-motion:no-preference){
- #splash::after{animation:splashPulse 1s ease-in-out infinite}
- @keyframes splashPulse{0%,78%,100%{filter:brightness(1)}55%{filter:brightness(.86)}}
+ #splash::after{animation:splashPulse 2s ease-in-out infinite}
+ @keyframes splashPulse{0%,10%,85%,100%{filter:brightness(1)}60%{filter:brightness(.55)}}
 }
 @media(prefers-reduced-motion:no-preference){#splash span::before{animation:loading 1s linear infinite}@keyframes loading{to{transform:rotate(360deg)}}}
 </style></head><body>
@@ -108,7 +108,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulat
    await Promise.race([art.decode().catch(()=>{}),wait(5000)])
    await frame()
    await frame()
-   await wait(2000)
+   await wait(2500)
  }
  window.tlcSplashDone=Promise.all([ready,minimum()]).then(()=>splash.remove())
 }
