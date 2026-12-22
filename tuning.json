@@ -282,6 +282,18 @@
    "pierce": 1,
    "pierceAll": 0
   },
+  "dual": {
+   "name": "Double pistol",
+   "time": 0.25,
+   "dmg": 2.5,
+   "range": 8.75,
+   "clip": 20,
+   "reload": 1.2,
+   "from": 2,
+   "len": 0.35,
+   "pierce": 1,
+   "pierceAll": 0
+  },
   "magnum": {
    "name": ".357 Magnum",
    "time": 0.7,
@@ -303,7 +315,7 @@
    "cone": 0.45,
    "clip": 6,
    "reload": 3,
-   "from": 2,
+   "from": 4,
    "len": 0.7,
    "pierce": 1,
    "pierceAll": 0
@@ -315,7 +327,7 @@
    "range": 9.4,
    "clip": 15,
    "reload": 2.4,
-   "from": 8,
+   "from": 5,
    "len": 0.75,
    "pierce": 1,
    "pierceAll": 0
@@ -327,7 +339,7 @@
    "blast": 3,
    "range": 10,
    "clip": 5,
-   "from": 8,
+   "from": 1,
    "len": 0.8,
    "aim": 0.3
   },
@@ -340,7 +352,7 @@
    "reload": 1.8,
    "still": 0.25,
    "pierce": 3,
-   "from": 5,
+   "from": 6,
    "len": 1,
    "pierceAll": 1
   }
