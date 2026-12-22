@@ -28,6 +28,8 @@
    "near": 5,
    "far": 10,
    "weapon": 0.5,
+   "launcherShare": 0.1,
+   "launcherEarly": 4,
    "refill": 60
   },
   "heal": 40,
