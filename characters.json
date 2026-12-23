@@ -358,14 +358,14 @@
     },
     {
      "id": "barrel",
-     "name": "Beggar's barrel",
-     "text": "Lights a barrel for 5 scrap: it glows and heals 1 health every 3 s nearby.",
+     "name": "Set it ablaze",
+     "text": "Lights barrels, hay and pallets for 5 scrap: they glow and heal nearby. His spikes become fireplaces: permanent, a light, and whoever steps on them burns.",
      "group": "engineering"
     },
     {
      "id": "smell",
-     "name": "Bad smell",
-     "text": "Zombies slightly prefer the other survivors.",
+     "name": "Lives in the trash",
+     "text": "Zombies prefer the other survivors. Moves 25% faster within 8 m of any crate.",
      "group": "defense"
     },
     {
