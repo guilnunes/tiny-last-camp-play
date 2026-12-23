@@ -196,6 +196,8 @@
    "smellNear": 8,
    "trashNear": 8,
    "trashSpeed": 0.25,
+   "bleedDmg": 1,
+   "bleedTime": 3,
    "silentFar": 16,
    "surprise": 2,
    "sensesRange": 0.9,

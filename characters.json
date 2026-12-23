@@ -370,9 +370,9 @@
     },
     {
      "id": "trash",
-     "name": "Eating trash",
-     "text": "Finds 1 food in crates that only had scrap.",
-     "group": "engineering"
+     "name": "Trash cuisine",
+     "text": "His shove makes zombies bleed 1 damage a second for 3 s. Every crate he opens heals him like a meal.",
+     "group": "attack"
     }
    ]
   },
