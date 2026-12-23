@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T21:34:26.000Z",
+ "updated": "2026-12-23T10:28:23.695Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -144,6 +144,18 @@
    "from": "370345__zott820__mosin-nagant-bolt-action-cycle-trimmed.wav",
    "original": "originals/reload-hunter-757ce5b9.wav",
    "sent": "2026-12-22"
+  }
+ },
+ "music": {
+  "theme": {
+   "name": "Game theme",
+   "file": "theme-00d97d6f.mp3",
+   "gain": 0.936,
+   "seconds": 177.1,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "from": "beneath_the_hanging_willow (1).mp3",
+   "sent": "2026-12-23"
   }
  }
 }
