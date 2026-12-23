@@ -275,7 +275,15 @@
    "lampCamp": 12,
    "lampOut": 10,
    "lose": 10,
-   "loseFar": 20
+   "loseFar": 20,
+   "posts": 4,
+   "postHp": 400,
+   "postApart": 18,
+   "postCrows": 1,
+   "resist4": 0.9,
+   "resist3": 0.75,
+   "resist2": 0.6,
+   "resist1": 0.45
   }
  },
  "WEAPONS": {
