@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T11:21:42.126Z",
+ "updated": "2026-12-23T11:48:30.735Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -178,6 +178,16 @@
    "license": "Made with AI",
    "from": "A Debt Of Lead",
    "sent": "2026-12-23"
+  },
+  "boss-farm": {
+   "name": "Boss music: Blade In The Rows",
+   "file": "boss-farm-73ae70ab.mp3",
+   "gain": 0.918,
+   "seconds": 178,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "from": "blade_in_the_rows.mp3",
+   "sent": "2026-12-23"
   }
  },
  "library": {
@@ -193,6 +203,13 @@
    "kind": "music",
    "from": "A Debt Of Lead",
    "seconds": 155.3,
+   "origin": "Gemini",
+   "license": "Made with AI"
+  },
+  "boss-farm-73ae70ab.mp3": {
+   "kind": "music",
+   "from": "blade_in_the_rows.mp3",
+   "seconds": 178,
    "origin": "Gemini",
    "license": "Made with AI"
   }
