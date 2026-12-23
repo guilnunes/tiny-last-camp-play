@@ -199,6 +199,8 @@
    "bleedDmg": 1,
    "bleedTime": 3,
    "bottleDmg": 3,
+   "fireMax": 15,
+   "fireLife": 120,
    "silentFar": 16,
    "surprise": 2,
    "sensesRange": 0.9,
@@ -259,7 +261,10 @@
    "high": 6,
    "shootAt": 5,
    "flockMin": 3,
-   "flockMax": 5
+   "flockMax": 5,
+   "flocks": 3,
+   "firstShare": 0.1,
+   "lastShare": 0.8
   },
   "scarecrow": {
    "hp": 3000,
