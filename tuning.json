@@ -248,8 +248,8 @@
   },
   "crow": {
    "from": 3,
-   "base": 6,
-   "more": 3,
+   "base": 4,
+   "more": 2,
    "first": 8,
    "gap": 10,
    "hp": 0.5,
