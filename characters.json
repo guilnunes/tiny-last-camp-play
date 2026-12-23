@@ -371,7 +371,7 @@
     {
      "id": "trash",
      "name": "Trash cuisine",
-     "text": "His shove makes zombies bleed 1 damage a second for 3 s. Every crate he opens heals him like a meal.",
+     "text": "His broken bottle adds 3 to his shove, and zombies it hits bleed 1 damage a second for 3 s. Every crate he opens heals him like a meal.",
      "group": "attack"
     }
    ]
