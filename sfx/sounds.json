@@ -187,6 +187,7 @@
    "origin": "Gemini",
    "license": "Made with AI",
    "from": "blade_in_the_rows.mp3",
+   "original": "originals/boss-farm-73ae70ab.mp3",
    "sent": "2026-12-23"
   }
  },
@@ -211,7 +212,8 @@
    "from": "blade_in_the_rows.mp3",
    "seconds": 178,
    "origin": "Gemini",
-   "license": "Made with AI"
+   "license": "Made with AI",
+   "original": "originals/boss-farm-73ae70ab.mp3"
   }
  }
 }
