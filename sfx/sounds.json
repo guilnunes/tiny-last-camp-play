@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T10:28:23.695Z",
+ "updated": "2026-12-23T11:20:01.127Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -157,6 +157,25 @@
    "from": "beneath_the_hanging_willow (1).mp3",
    "original": "originals/theme-00d97d6f.mp3",
    "sent": "2026-12-23"
+  },
+  "boss-camp": {
+   "name": "Boss music: A Debt Of Lead",
+   "file": "boss-camp-b6fc9a5d.mp3",
+   "gain": 0.94,
+   "seconds": 158.3,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "from": "treads_on_bone.mp3",
+   "sent": "2026-12-23"
+  }
+ },
+ "library": {
+  "boss-camp-b6fc9a5d.mp3": {
+   "kind": "music",
+   "from": "treads_on_bone.mp3",
+   "seconds": 158.3,
+   "origin": "Gemini",
+   "license": "Made with AI"
   }
  }
 }
