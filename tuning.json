@@ -248,6 +248,8 @@
   },
   "crow": {
    "spread": 1.6,
+   "diveMax": 2,
+   "diveGap": 0.4,
    "from": 3,
    "base": 4,
    "more": 2,
