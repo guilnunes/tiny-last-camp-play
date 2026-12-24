@@ -39,6 +39,12 @@
    "barrier": 200,
    "spikes": 60
   },
+  "reinforce": {
+   "level": 2,
+   "hp": 2,
+   "cost": 1,
+   "time": 1
+  },
   "spikes": {
    "zombie": 6,
    "survivor": 10,
@@ -174,7 +180,8 @@
   "levels": {
    "max": 16,
    "group": 10,
-   "defense": 40
+   "defense": 40,
+   "built": 0.1
   },
   "skills": {
    "marathon": 2,
