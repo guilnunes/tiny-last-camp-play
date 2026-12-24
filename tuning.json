@@ -28,6 +28,8 @@
    "near": 5,
    "far": 10,
    "weapon": 0.5,
+   "nearFood": 0.1,
+   "farFood": 0.2,
    "launcherShare": 0.1,
    "launcherEarly": 4,
    "refill": 60
@@ -239,7 +241,7 @@
   "farm": {
    "reveal": 3,
    "slow": 0.25,
-   "food": 0.8,
+   "food": 0.1,
    "rustleTime": 0.9,
    "rustleBend": 0.6,
    "dust": 1.5,
@@ -249,9 +251,10 @@
    "hordeShake": 10,
    "hordeDust": 10,
    "hearAt": 16,
-   "redFood": 5,
+   "redFood": 3,
    "lastWave": 16,
-   "yardFood": 1
+   "yardFood": 1,
+   "yardChance": 0.2
   },
   "crow": {
    "spread": 1.6,
