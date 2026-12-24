@@ -241,7 +241,6 @@
   "farm": {
    "reveal": 3,
    "slow": 0.25,
-   "food": 0.1,
    "rustleTime": 0.9,
    "rustleBend": 0.6,
    "dust": 1.5,
@@ -254,7 +253,7 @@
    "redFood": 3,
    "lastWave": 16,
    "yardFood": 1,
-   "yardChance": 0.2
+   "yardChance": 0.5
   },
   "crow": {
    "spread": 1.6,
