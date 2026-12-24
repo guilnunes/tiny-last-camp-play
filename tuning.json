@@ -239,6 +239,7 @@
    "perLevel": 1
   },
   "farm": {
+   "river": 0.45,
    "reveal": 3,
    "slow": 0.25,
    "rustleTime": 0.9,
