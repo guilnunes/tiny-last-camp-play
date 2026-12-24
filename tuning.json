@@ -247,6 +247,7 @@
    "yardFood": 1
   },
   "crow": {
+   "spread": 1.6,
    "from": 3,
    "base": 4,
    "more": 2,
