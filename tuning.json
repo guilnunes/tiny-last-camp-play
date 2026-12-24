@@ -298,7 +298,12 @@
    "resist4": 0.9,
    "resist3": 0.75,
    "resist2": 0.6,
-   "resist1": 0.45
+   "resist1": 0.45,
+   "darkRun": 7.5,
+   "darkBurstAt": 14,
+   "darkAfter": 1,
+   "darkCrowEvery": 4,
+   "lightCharge": 12
   }
  },
  "WEAPONS": {
