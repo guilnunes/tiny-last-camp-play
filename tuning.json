@@ -385,7 +385,7 @@
    "name": "Grenade launcher",
    "time": 2,
    "dmg": 20,
-   "blast": 3.7,
+   "blast": 4.5,
    "range": 6.5,
    "clip": 5,
    "from": 1,
@@ -405,5 +405,5 @@
    "pierceAll": 1
   }
  },
- "updated": "2026-12-25T18:35:30.000Z"
+ "updated": "2026-12-25T18:54:42.000Z"
 }
