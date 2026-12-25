@@ -132,7 +132,7 @@
     "icon": "runAndGun"
    },
    "trait": "runAndGun",
-   "portrait": "portrait.png",
+   "portrait": "bust-small.webp",
    "art": "art.webp",
    "model": "fred.glb",
    "steps": {
@@ -264,7 +264,7 @@
     "icon": "scrounger"
    },
    "trait": "scrounger",
-   "portrait": "portrait.png",
+   "portrait": "bust-small.webp",
    "art": "art.webp",
    "model": "guile.glb",
    "steps": {
@@ -396,7 +396,7 @@
     "icon": "stealth"
    },
    "trait": "stealth",
-   "portrait": "portrait.png",
+   "portrait": "bust-small.webp",
    "art": "art.webp",
    "model": "sheila.glb",
    "steps": {
@@ -533,7 +533,7 @@
     "icon": "axeTime"
    },
    "trait": "axeTime",
-   "portrait": "portrait.png",
+   "portrait": "bust-small.webp",
    "art": "art.webp",
    "model": "roberto.glb",
    "steps": {
