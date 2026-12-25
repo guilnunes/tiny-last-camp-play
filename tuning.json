@@ -28,8 +28,8 @@
    "near": 5,
    "far": 10,
    "weapon": 0.5,
-   "nearFood": 0.1,
-   "farFood": 0.2,
+   "nearFood": 0.2,
+   "farFood": 0.4,
    "launcherShare": 0.1,
    "launcherEarly": 4,
    "refill": 60
