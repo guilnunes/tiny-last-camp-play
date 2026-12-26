@@ -1,15 +1,143 @@
 {
  "version": 1,
- "updated": "2026-12-26T22:30:00.000Z",
- "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js.",
+ "updated": "2026-12-26T22:15:00.000Z",
+ "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion.",
  "items": {
-  "shambler": {"kind": 0, "name": "Shambler", "group": "common", "brief": "The usual slow, hungry and dumb zombie. Uses doors, windows, gates and stairs, and beats on barricades.", "stages": ["camp", "farm", "highway"], "tuning": "zombie", "sounds": ["zombie-dies", "zombie-bangs", "zombie-bump"]},
-  "climber": {"kind": 1, "name": "Climber", "group": "common", "brief": "Thinner, with a red cap and vest. Climbs walls, goes over containers and cover, and jumps barriers and open windows. Boarded doors and windows still stop it.", "stages": ["camp", "farm", "highway"], "tuning": "climber", "sounds": ["climber-climbs", "climber-jumps", "climber-dies"]},
-  "tunneler": {"kind": 2, "name": "Tunneler", "group": "common", "brief": "Bald, greyish and broad shouldered. Bursts out of the ground, past the defenses, and takes many shots.", "stages": ["camp", "farm", "highway"], "tuning": "tunneler", "sounds": ["tunneler-bursts"]},
-  "crow": {"kind": 4, "name": "Plague crow", "group": "common", "brief": "A small, very fast flying nuisance that reaches anywhere. Comes in flocks on top of the wave, circles and dives.", "stages": ["farm"], "tuning": "crow", "sounds": ["crow-caw", "crow-scream", "crow-flock"]},
-  "stalker": {"kind": 7, "name": "Stalker", "group": "common", "brief": "Beastlike, runs on all fours and bites. Some hide beside cars and crates and wait for easy prey.", "stages": ["highway"], "tuning": "stalker", "sounds": ["stalker-growl", "stalker-pounce", "stalker-bite", "stalker-dies"]},
-  "abomination": {"kind": 3, "name": "Abomination", "group": "boss", "brief": "A giant mound of fused bodies. Sheds zombies as it is hurt, throws Tunnelers, and grabs and swallows survivors who get close.", "tuning": "boss", "sounds": []},
-  "scarecrow": {"kind": 5, "name": "Scarecrow", "group": "boss", "brief": "Hunts in the dark with a sickle, unseen until he attacks. Calls crows, and defends the wooden scarecrows that protect him.", "tuning": "scarecrow", "sounds": ["scarecrow-shriek", "scarecrow-slash", "scarecrow-rustle", "straw-step"]},
-  "wooden-scarecrow": {"kind": 6, "name": "Wooden scarecrow", "group": "boss", "partOf": "scarecrow", "brief": "Stands still in the corn. Each one standing makes the Scarecrow harder to hurt, and crows fly out of it when it is hit.", "tuning": "scarecrow", "sounds": []}
+  "shambler": {
+   "kind": 0,
+   "name": "Shambler",
+   "group": "common",
+   "brief": "The usual slow, hungry and dumb zombie. Uses doors, windows, gates and stairs, and beats on barricades.",
+   "stages": [
+    "camp",
+    "farm",
+    "highway"
+   ],
+   "tuning": "zombie",
+   "sounds": [
+    "zombie-dies",
+    "zombie-bangs",
+    "zombie-bump"
+   ],
+   "color": "#7f9a5a"
+  },
+  "climber": {
+   "kind": 1,
+   "name": "Climber",
+   "group": "common",
+   "brief": "Thinner, with a red cap and vest. Climbs walls, goes over containers and cover, and jumps barriers and open windows. Boarded doors and windows still stop it.",
+   "stages": [
+    "camp",
+    "farm",
+    "highway"
+   ],
+   "tuning": "climber",
+   "sounds": [
+    "climber-climbs",
+    "climber-jumps",
+    "climber-dies"
+   ],
+   "color": "#d0442f"
+  },
+  "tunneler": {
+   "kind": 2,
+   "name": "Tunneler",
+   "group": "common",
+   "brief": "Bald, greyish and broad shouldered. Bursts out of the ground, past the defenses, and takes many shots.",
+   "stages": [
+    "camp",
+    "farm",
+    "highway"
+   ],
+   "tuning": "tunneler",
+   "sounds": [
+    "tunneler-bursts"
+   ],
+   "color": "#8e958b",
+   "borrows": [
+    "zombie-dies"
+   ]
+  },
+  "crow": {
+   "kind": 4,
+   "name": "Plague crow",
+   "group": "common",
+   "brief": "A small, very fast flying nuisance that reaches anywhere. Comes in flocks on top of the wave, circles and dives.",
+   "stages": [
+    "farm"
+   ],
+   "tuning": "crow",
+   "sounds": [
+    "crow-caw",
+    "crow-scream",
+    "crow-flock"
+   ],
+   "color": "#74748a"
+  },
+  "stalker": {
+   "kind": 7,
+   "name": "Stalker",
+   "group": "common",
+   "brief": "Beastlike, runs on all fours and bites. Some hide beside cars and crates and wait for easy prey.",
+   "stages": [
+    "highway"
+   ],
+   "tuning": "stalker",
+   "sounds": [
+    "stalker-growl",
+    "stalker-pounce",
+    "stalker-bite",
+    "stalker-dies"
+   ],
+   "color": "#d9b13a"
+  },
+  "abomination": {
+   "kind": 3,
+   "name": "Abomination",
+   "group": "boss",
+   "brief": "A giant mound of fused bodies. Sheds zombies as it is hurt, throws Tunnelers, and grabs and swallows survivors who get close.",
+   "tuning": "boss",
+   "sounds": [],
+   "color": "#b05a48",
+   "borrows": [
+    "tunneler-bursts",
+    "zombie-bangs",
+    "climber-jumps"
+   ]
+  },
+  "scarecrow": {
+   "kind": 5,
+   "name": "Scarecrow",
+   "group": "boss",
+   "brief": "Hunts in the dark with a sickle, unseen until he attacks. Calls crows, and defends the wooden scarecrows that protect him.",
+   "tuning": "scarecrow",
+   "sounds": [
+    "scarecrow-shriek",
+    "scarecrow-slash",
+    "scarecrow-rustle",
+    "straw-step"
+   ],
+   "color": "#d6b55a"
+  },
+  "wooden-scarecrow": {
+   "kind": 6,
+   "name": "Wooden scarecrow",
+   "group": "boss",
+   "partOf": "scarecrow",
+   "brief": "Stands still in the corn. Each one standing makes the Scarecrow harder to hurt, and crows fly out of it when it is hit.",
+   "tuning": "scarecrow",
+   "sounds": [],
+   "color": "#a8683a",
+   "fields": [
+    "posts",
+    "postHp",
+    "postApart",
+    "postCrows",
+    "resist1",
+    "resist2",
+    "resist3",
+    "resist4"
+   ]
+  }
  }
 }
