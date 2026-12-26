@@ -246,7 +246,8 @@
      "text": "Reloads take half the time.",
      "group": "attack"
     }
-   ]
+   ],
+   "meleeWeapon": "bat"
   },
   "guile": {
    "name": "Guile",
@@ -382,7 +383,8 @@
      "text": "His broken bottle adds 3 to his shove, and zombies it hits bleed 1 damage a second for 3 s. Every crate he opens heals him like a meal.",
      "group": "attack"
     }
-   ]
+   ],
+   "meleeWeapon": "bottle"
   },
   "sheila": {
    "name": "Sheila",
@@ -519,7 +521,8 @@
      "text": "Sees farther and wider at night.",
      "group": "attack"
     }
-   ]
+   ],
+   "meleeWeapon": "crowbar"
   },
   "roberto": {
    "name": "Roberto",
@@ -670,7 +673,8 @@
      "group": "engineering"
     }
    ],
-   "voiceDirection": "Deep, low and slow; neutral Brazilian Portuguese with no regional accent; as few words as possible."
+   "voiceDirection": "Deep, low and slow; neutral Brazilian Portuguese with no regional accent; as few words as possible.",
+   "meleeWeapon": "axe"
   }
  }
 }
