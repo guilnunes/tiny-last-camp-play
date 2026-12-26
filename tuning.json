@@ -16,7 +16,10 @@
    "spin": 2,
    "revive": 4,
    "light": 3,
-   "melee": 4
+   "melee": 4,
+   "gas": 0.6,
+   "fill": 3,
+   "ride": 1
   },
   "cost": {
    "repair": 2,
@@ -317,6 +320,46 @@
    "darkAfter": 1,
    "darkCrowEvery": 4,
    "lightCharge": 12
+  },
+  "car": {
+   "hp": 400,
+   "alarms": 0.25,
+   "ring": 3,
+   "lure": 3,
+   "cans": 2,
+   "fuel": 30,
+   "speed": 13,
+   "back": 4,
+   "accel": 9,
+   "brake": 16,
+   "radius": 4,
+   "turn": 2.4,
+   "trample": 5,
+   "hit": 5,
+   "slow": 0.07,
+   "wear": 4,
+   "crash": 8,
+   "crashFrom": 4,
+   "board": 1.5,
+   "scrap": 0.35,
+   "food": 0.06,
+   "weapon": 0.05,
+   "weaponFar": 0.2
+  },
+  "stalker": {
+   "from": 2,
+   "share": 0.08,
+   "more": 0.02,
+   "max": 0.3,
+   "hp": 1.1,
+   "speed": 1,
+   "dmg": 11,
+   "hide": 0.25,
+   "most": 8,
+   "reveal": 3,
+   "pounce": 6,
+   "hearAt": 10,
+   "pushable": 1
   }
  },
  "WEAPONS": {
