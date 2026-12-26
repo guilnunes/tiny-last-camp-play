@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T11:36:52.000Z",
+ "updated": "2026-12-26T11:39:20.000Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -147,78 +147,78 @@
      "id": "s1",
      "cat": "signature",
      "text": "[playful] Zumbi não pega quem treina perna! [chuckles]",
-     "file": "voice/fred-1.mp3",
+     "file": "voice/fred-s1-e9fdb93b.mp3",
      "gain": 1
     },
     {
      "id": "s2",
      "cat": "signature",
      "text": "[excited] Bora! [laughs] Eu aqueço, vocês atiram.",
-     "file": "voice/fred-s2-15528794.mp3",
+     "file": "voice/fred-s2-83c3dda5.mp3",
      "gain": 1
     },
     {
      "id": "s3",
      "cat": "signature",
      "text": "[confident] Corre e atira. [short pause] O resto é detalhe.",
-     "file": "voice/fred-s3-93ea6d3c.mp3",
+     "file": "voice/fred-s3-111fa368.mp3",
      "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
      "text": "[exhales sharply] [energetic] Tô no ritmo!",
-     "file": "voice/fred-s4-bdd9a69a.mp3",
+     "file": "voice/fred-s4-b7dcec6e.mp3",
      "gain": 1
     },
     {
      "id": "s5",
      "cat": "signature",
      "text": "[confident] [shouts] Woohoo! Ninguém me segura!",
-     "file": "voice/fred-s5-7a05d3a0.mp3",
-     "gain": 0.6
+     "file": "voice/fred-s5-693586d3.mp3",
+     "gain": 1
     },
     {
      "id": "l1",
      "cat": "levelup",
      "text": "[excited] Subiu! [laughs] Treino pago!",
-     "file": "voice/fred-l1-45a4e279.mp3",
+     "file": "voice/fred-l1-eb3ad9e3.mp3",
      "gain": 1
     },
     {
      "id": "l2",
      "cat": "levelup",
      "text": "[confident] Mais forte, mais rápido. [short pause] Estou pronto!",
-     "file": "voice/fred-l2-2355e257.mp3",
+     "file": "voice/fred-l2-429c7c6e.mp3",
      "gain": 1
     },
     {
      "id": "l3",
      "cat": "levelup",
      "text": "[energetic] [shouts] Isso aí, nível novo!",
-     "file": "voice/fred-l3-325032a6.mp3",
+     "file": "voice/fred-l3-a6875e8f.mp3",
      "gain": 1
     },
     {
      "id": "w1",
      "cat": "wounded",
      "text": "[groans] [strained] Ainda... ainda dá pra correr.",
-     "file": "voice/fred-w1-40c39638.mp3",
+     "file": "voice/fred-w1-45968faa.mp3",
      "gain": 1
     },
     {
      "id": "w2",
      "cat": "wounded",
      "text": "[breathing heavily] Câimbra não, agora não!",
-     "file": "voice/fred-w2-3fb37083.mp3",
+     "file": "voice/fred-w2-d7e8866d.mp3",
      "gain": 1
     },
     {
      "id": "w3",
      "cat": "wounded",
      "text": "[pained] [shouts] Alguém me cobre!",
-     "file": "voice/fred-w3-d0fdcd52.mp3",
-     "gain": 0.85
+     "file": "voice/fred-w3-ff1f9b14.mp3",
+     "gain": 1
     }
    ],
    "skills": [
@@ -283,49 +283,49 @@
      "id": "s1",
      "cat": "signature",
      "text": "[sniffs] [mischievously] Isso é lixo? [wheezy laugh] Então é meu.",
-     "file": "voice/guile-1.mp3",
+     "file": "voice/guile-s1-373c9c99.mp3",
      "gain": 1
     },
     {
      "id": "s2",
      "cat": "signature",
      "text": "[raspy] Quem procura acha. [snorts] Eu acho mais rápido.",
-     "file": "voice/guile-s2-207f076c.mp3",
+     "file": "voice/guile-s2-4a7cde96.mp3",
      "gain": 1
     },
     {
      "id": "s3",
      "cat": "signature",
      "text": "[clears throat] [amused] Já sobrevivi a coisa pior. Tipo segunda-feira.",
-     "file": "voice/guile-s3-43da0.90.976.mp3",
-     "gain": 0.9
+     "file": "voice/guile-s3-08dee0f6.mp3",
+     "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
      "text": "[mutters] Hehe... [sniffs] cheiro de caixote.",
-     "file": "voice/guile-s4-dba066da.mp3",
+     "file": "voice/guile-s4-c2ea8b1c.mp3",
      "gain": 1
     },
     {
      "id": "s5",
      "cat": "signature",
      "text": "[sly] Saco vazio... [wheezy laugh] futuro cheio.",
-     "file": "voice/guile-s5-057060fe.mp3",
+     "file": "voice/guile-s5-436d4991.mp3",
      "gain": 1
     },
     {
      "id": "l1",
      "cat": "levelup",
      "text": "[wheezy laugh] [mischievously] Velho, mas não acabado.",
-     "file": "voice/guile-l1-8244b728.mp3",
+     "file": "voice/guile-l1-55670809.mp3",
      "gain": 1
     },
     {
      "id": "l2",
      "cat": "levelup",
      "text": "[amused] [raspy] Aprendi mais um truque.",
-     "file": "voice/guile-l2-42347794.mp3",
+     "file": "voice/guile-l2-a05be1df.mp3",
      "gain": 1
     },
     {
@@ -339,21 +339,21 @@
      "id": "w1",
      "cat": "wounded",
      "text": "[coughs] [raspy] Já vi dias piores... [coughs] acho.",
-     "file": "voice/guile-w1-9ec3d05c.mp3",
+     "file": "voice/guile-w1-d45ef7d2.mp3",
      "gain": 1
     },
     {
      "id": "w2",
      "cat": "wounded",
      "text": "[groans] [mutters] Ai, me rasgaram junto com meu casaco...",
-     "file": "voice/guile-w2-1b2c5407.mp3",
+     "file": "voice/guile-w2-f0277be7.mp3",
      "gain": 1
     },
     {
      "id": "w3",
      "cat": "wounded",
      "text": "[wheezing] [weakly] Alguém tem um curativo sobrando?",
-     "file": "voice/guile-w3-507d253c.mp3",
+     "file": "voice/guile-w3-ff3faec0.mp3",
      "gain": 1
     }
    ],
@@ -419,35 +419,35 @@
      "id": "s1",
      "cat": "signature",
      "text": "[whispers] [teasing] Eles nem vão saber que eu tava aqui.",
-     "file": "voice/sheila-1.mp3",
+     "file": "voice/sheila-s1-450fa549.mp3",
      "gain": 1
     },
     {
      "id": "s2",
      "cat": "signature",
      "text": "[shushes] [whispers] Ninguém me viu.",
-     "file": "voice/sheila-s2-9e09251c.mp3",
+     "file": "voice/sheila-s2-02562c98.mp3",
      "gain": 1
     },
     {
      "id": "s3",
      "cat": "signature",
      "text": "[smug] Entrei sem bater. [light laugh]",
-     "file": "voice/sheila-s3-596cd6eb.mp3",
+     "file": "voice/sheila-s3-d714b3a1.mp3",
      "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
      "text": "[calm] Silêncio é a melhor arma.",
-     "file": "voice/sheila-s4-3ac44df5.mp3",
+     "file": "voice/sheila-s4-b262e352.mp3",
      "gain": 1
     },
     {
      "id": "s5",
      "cat": "signature",
      "text": "[softly] [smug] Pode trancar a porta. Não faz diferença.",
-     "file": "voice/sheila-s5-00bdf215.mp3",
+     "file": "voice/sheila-s5-2e338da7.mp3",
      "gain": 1
     },
     {
@@ -469,28 +469,28 @@
      "id": "w1",
      "cat": "wounded",
      "text": "[pained] [nervous] Fui vista... preciso de ajuda!",
-     "file": "voice/sheila-w1-aa28545a.mp3",
+     "file": "voice/sheila-w1-8eb550ff.mp3",
      "gain": 1
     },
     {
      "id": "w2",
      "cat": "wounded",
      "text": "[breathing heavily] [strained] Preciso sumir. Agora.",
-     "file": "voice/sheila-w2-a473e0d1.mp3",
+     "file": "voice/sheila-w2-7fd47e8d.mp3",
      "gain": 1
     },
     {
      "id": "w3",
      "cat": "wounded",
      "text": "[groans] [softly] Isso... não tava no plano.",
-     "file": "voice/sheila-w3-08c9d15d.mp3",
+     "file": "voice/sheila-w3-69d544cd.mp3",
      "gain": 1
     },
     {
      "id": "w4",
      "cat": "wounded",
      "text": "[pained] [panicking] Socorro! Socorro! Socooorroooo!",
-     "file": "voice/sheila-w4-c8433925.mp3",
+     "file": "voice/sheila-w4-86b7ffbd.mp3",
      "gain": 1
     }
    ],
@@ -558,35 +558,35 @@
      "id": "s1",
      "cat": "signature",
      "text": "[grunts] [low voice] Fala menos. Corta mais.",
-     "file": "voice/roberto-s1-006c712b.mp3",
+     "file": "voice/roberto-s1-b0f29475.mp3",
      "gain": 1
     },
     {
      "id": "s2",
      "cat": "signature",
      "text": "[sighs] [gruff] Tá. Eu ajudo. [short pause] Mas não enche.",
-     "file": "voice/roberto-s2-5e2982f8.mp3",
+     "file": "voice/roberto-s2-ffc8f72c.mp3",
      "gain": 1
     },
     {
      "id": "s3",
      "cat": "signature",
      "text": "[dry] Os óculos? [short pause] É pra ver melhor onde o machado cai.",
-     "file": "voice/roberto-s3-e4046db4.mp3",
+     "file": "voice/roberto-s3-640d7ffd.mp3",
      "gain": 1
     },
     {
      "id": "s4",
      "cat": "signature",
      "text": "[grunts] [grumpy]Bom dia já é demais. [short pause] Só dia.",
-     "file": "voice/roberto-s4-e7688c83.mp3",
+     "file": "voice/roberto-s4-65902b7f.mp3",
      "gain": 1
     },
     {
      "id": "s5",
      "cat": "signature",
      "text": "[calm] [low voice] Árvore ou zumbi... [short pause] o machado não liga.",
-     "file": "voice/roberto-s5-5f5c18f6.mp3",
+     "file": "voice/roberto-s5-04f0c371.mp3",
      "gain": 1
     },
     {
@@ -628,14 +628,14 @@
      "id": "w1",
      "cat": "wounded",
      "text": "[groans] [strained] Já levei farpa pior que isso.",
-     "file": "voice/roberto-w1-a36c167a.mp3",
+     "file": "voice/roberto-w1-58b89c67.mp3",
      "gain": 1
     },
     {
      "id": "w2",
      "cat": "wounded",
      "text": "[breathing heavily] [gruff] Alguém... segura eles um pouco.",
-     "file": "voice/roberto-w2-99e57dab.mp3",
+     "file": "voice/roberto-w2-632799c4.mp3",
      "gain": 1
     },
     {
