@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-26T22:40:00.000Z",
- "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion. art: its official 2D picture in 3-art-ux/enemies/<id>/ (none: the companion shows its 3D figure). cutout: the picture has no background.",
+ "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion. art: its official 2D picture in 3-art-ux/enemies/<id>/ (none: the companion shows its 3D figure). cutout: the picture has no background. also: numbers kept in another block that belong to this enemy.",
  "items": {
   "shambler": {
    "kind": 0,
@@ -77,7 +77,10 @@
     "crow-flock"
    ],
    "color": "#74748a",
-   "art": "art.webp"
+   "art": "art.webp",
+   "also": [
+    "farm.crowWaveZombies"
+   ]
   },
   "stalker": {
    "kind": 7,
