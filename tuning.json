@@ -285,7 +285,11 @@
   "scarecrow": {
    "hp": 3000,
    "away": 25,
-   "walk": 1.6,
+   "hunt": 6,
+   "guardRun": 8,
+   "guard": 6,
+   "guardCry": 10,
+   "guardAfter": 2,
    "run": 5.5,
    "burstAt": 7,
    "reach": 1.5,
