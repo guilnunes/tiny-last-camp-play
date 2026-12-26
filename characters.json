@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T23:38:16.179Z",
+ "updated": "2026-12-26T11:29:27.388Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -181,19 +181,23 @@
     {
      "id": "l1",
      "cat": "levelup",
-     "text": "[excited] Subiu! [laughs] Treino pago!"
+     "text": "[excited] Subiu! [laughs] Treino pago!",
+     "file": "voice/fred-l1-45a4e279.mp3",
+     "gain": 1
     },
     {
      "id": "l2",
      "cat": "levelup",
      "text": "[confident] Mais forte, mais rápido. [short pause] Estou pronto!",
-     "file": "voice/fred-l2-4e470ed6.mp3",
+     "file": "voice/fred-l2-2355e257.mp3",
      "gain": 1
     },
     {
      "id": "l3",
      "cat": "levelup",
-     "text": "[energetic] [shouts] Isso aí, nível novo!"
+     "text": "[energetic] [shouts] Isso aí, nível novo!",
+     "file": "voice/fred-l3-325032a6.mp3",
+     "gain": 1
     },
     {
      "id": "w1",
@@ -320,12 +324,16 @@
     {
      "id": "l2",
      "cat": "levelup",
-     "text": "[amused] [raspy] Aprendi mais um truque."
+     "text": "[amused] [raspy] Aprendi mais um truque.",
+     "file": "voice/guile-l2-42347794.mp3",
+     "gain": 1
     },
     {
      "id": "l3",
      "cat": "levelup",
-     "text": "[sniffs] [sly] Hehe... tô ficando perigoso."
+     "text": "[sniffs] [sly] Hehe... tô ficando perigoso.",
+     "file": "voice/guile-l3-0c998151.mp3",
+     "gain": 1
     },
     {
      "id": "w1",
