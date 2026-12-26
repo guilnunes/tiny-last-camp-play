@@ -321,7 +321,7 @@
    "resist1": 0.45,
    "darkRun": 7.5,
    "darkBurstAt": 14,
-   "darkAfter": 1,
+   "darkAfter": 1.5,
    "darkCrowEvery": 4,
    "lightCharge": 12
   },
