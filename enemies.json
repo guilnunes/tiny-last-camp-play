@@ -146,6 +146,21 @@
     "resist3",
     "resist4"
    ]
+  },
+  "beast": {
+   "kind": 8,
+   "name": "The Beast",
+   "group": "boss",
+   "brief": "The alpha Stalker. Prowls until it spots a survivor, sniffs, howls and runs them down. Its howl calls Stalkers and drives every zombie wild.",
+   "tuning": "beast",
+   "sounds": [
+    "beast-howl",
+    "beast-sniff",
+    "beast-pant",
+    "beast-growl",
+    "beast-claw"
+   ],
+   "color": "#8a5a30"
   }
  }
 }
