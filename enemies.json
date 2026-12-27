@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-27T22:55:03.162Z",
- "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion. art: its official 2D picture in 3-art-ux/enemies/<id>/ (none: the companion shows its 3D figure). cutout: the picture has no background. also: numbers kept in another block that belong to this enemy. moments: the sound (sfx.js) that plays when it is spawned (spawn), damaged (hit), attacks (attack) and is killed (dies); none: that moment never happens to it. chance: how often each of those plays, in percent; not listed: always (100).",
+ "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion. art: its official 2D picture in 3-art-ux/enemies/<id>/ (none: the companion shows its 3D figure). cutout: the picture has no background. also: numbers kept in another block that belong to this enemy. moments: the sound (sfx.js) that plays when it is spawned (spawn), damaged (hit), strains as it attacks, its voice (effort), attacks, the blow itself such as a claw swing (attack), hits a survivor (lands) and is killed (dies); none: that moment never happens to it. chance: how often each of those plays, in percent; not listed: always (100).",
  "items": {
   "shambler": {
    "kind": 0,
@@ -25,7 +25,9 @@
    "moments": {
     "spawn": "shambler-spawn",
     "hit": "shambler-hit",
+    "effort": "shambler-effort",
     "attack": "shambler-attack",
+    "lands": "shambler-lands",
     "dies": "zombie-dies"
    }
   },
@@ -50,7 +52,9 @@
    "moments": {
     "spawn": "climber-spawn",
     "hit": "climber-hit",
+    "effort": "climber-effort",
     "attack": "climber-attack",
+    "lands": "climber-lands",
     "dies": "climber-dies"
    }
   },
@@ -73,7 +77,9 @@
    "moments": {
     "spawn": "tunneler-bursts",
     "hit": "tunneler-hit",
+    "effort": "tunneler-effort",
     "attack": "tunneler-attack",
+    "lands": "tunneler-lands",
     "dies": "tunneler-dies"
    }
   },
@@ -99,7 +105,9 @@
    "moments": {
     "spawn": "crow-flock",
     "hit": "crow-hit",
+    "effort": "crow-effort",
     "attack": "crow-caw",
+    "lands": "crow-lands",
     "dies": "crow-scream"
    }
   },
@@ -122,7 +130,9 @@
    "moments": {
     "spawn": "stalker-spawn",
     "hit": "stalker-hit",
+    "effort": "stalker-effort",
     "attack": "stalker-bite",
+    "lands": "stalker-lands",
     "dies": "stalker-dies"
    },
    "art": "art-3e8c3a88.webp",
@@ -142,7 +152,9 @@
    "moments": {
     "spawn": "abomination-spawn",
     "hit": "abomination-hit",
+    "effort": "abomination-effort",
     "attack": "abomination-attack",
+    "lands": "abomination-lands",
     "dies": "abomination-dies"
    }
   },
@@ -162,7 +174,9 @@
    "moments": {
     "spawn": "scarecrow-spawn",
     "hit": "scarecrow-hit",
+    "effort": "scarecrow-effort",
     "attack": "scarecrow-slash",
+    "lands": "scarecrow-lands",
     "dies": "scarecrow-dies"
    }
   },
@@ -210,7 +224,9 @@
    "moments": {
     "spawn": "beast-spawn",
     "hit": "beast-hit",
+    "effort": "beast-effort",
     "attack": "beast-claw",
+    "lands": "beast-lands",
     "dies": "beast-dies"
    }
   }
