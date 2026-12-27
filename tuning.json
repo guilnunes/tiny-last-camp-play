@@ -345,6 +345,8 @@
    "crash": 8,
    "crashFrom": 4,
    "board": 1.5,
+   "jumpFrom": 4,
+   "jump": 5,
    "scrap": 0.35,
    "food": 0.06,
    "weapon": 0.05,
