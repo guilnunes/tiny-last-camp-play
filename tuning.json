@@ -112,6 +112,13 @@
   "perch": {
    "hit": 1.35
   },
+  "pile": {
+   "min": 8,
+   "near": 3.5,
+   "every": 0.8,
+   "climb": 0.7,
+   "linger": 3
+  },
   "climber": {
    "from": 4,
    "share": 0.1,
