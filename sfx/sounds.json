@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T21:11:12.251Z",
+ "updated": "2026-12-27T23:43:55.905Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -155,6 +155,17 @@
    "from": "257631__bananaboatman33__monster-howl.wav",
    "original": "originals/beast-howl-209d0385.wav",
    "sent": "2026-12-27"
+  },
+  "beast-effort": {
+   "name": "The Beast effort",
+   "file": "beast-effort-ff96cff4.mp3",
+   "gain": 0.381,
+   "seconds": 0.613,
+   "origin": "Opengameart monster sound effects pack",
+   "license": "CC0",
+   "from": "monster-1.wav",
+   "original": "originals/beast-effort-ff96cff4.wav",
+   "sent": "2026-12-27"
   }
  },
  "music": {
@@ -233,6 +244,14 @@
    "origin": "Freesound bananaboatman33",
    "license": "CC0",
    "original": "originals/beast-howl-209d0385.wav"
+  },
+  "beast-effort-ff96cff4.mp3": {
+   "kind": "sounds",
+   "from": "monster-1.wav",
+   "seconds": 0.613,
+   "origin": "Opengameart monster sound effects pack",
+   "license": "CC0",
+   "original": "originals/beast-effort-ff96cff4.wav"
   }
  }
 }
