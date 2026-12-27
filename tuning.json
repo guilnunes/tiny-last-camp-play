@@ -371,6 +371,7 @@
    "arc": 150,
    "raise": 0.4,
    "lunge": 11,
+   "flip": 25,
    "rest": 0.35,
    "every": 1.1,
    "slash": 50,
