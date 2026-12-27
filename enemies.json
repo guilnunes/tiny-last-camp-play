@@ -160,7 +160,9 @@
     "beast-growl",
     "beast-claw"
    ],
-   "color": "#8a5a30"
+   "color": "#8a5a30",
+   "art": "art.webp",
+   "cutout": true
   }
  }
 }
