@@ -153,6 +153,7 @@
    "origin": "Freesound bananaboatman33",
    "license": "CC0",
    "from": "257631__bananaboatman33__monster-howl.wav",
+   "original": "originals/beast-howl-209d0385.wav",
    "sent": "2026-12-27"
   }
  },
@@ -230,7 +231,8 @@
    "from": "257631__bananaboatman33__monster-howl.wav",
    "seconds": 4.544,
    "origin": "Freesound bananaboatman33",
-   "license": "CC0"
+   "license": "CC0",
+   "original": "originals/beast-howl-209d0385.wav"
   }
  }
 }
