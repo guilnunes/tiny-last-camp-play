@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-26T22:40:00.000Z",
- "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion. art: its official 2D picture in 3-art-ux/enemies/<id>/ (none: the companion shows its 3D figure). cutout: the picture has no background. also: numbers kept in another block that belong to this enemy.",
+ "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion. art: its official 2D picture in 3-art-ux/enemies/<id>/ (none: the companion shows its 3D figure). cutout: the picture has no background. also: numbers kept in another block that belong to this enemy. moments: the sound (sfx.js) that plays when it is spawned (spawn), damaged (hit), attacks (attack) and is killed (dies); none: that moment never happens to it. chance: how often each of those plays, in percent; not listed: always (100).",
  "items": {
   "shambler": {
    "kind": 0,
@@ -21,7 +21,13 @@
    ],
    "color": "#7f9a5a",
    "art": "art.webp",
-   "cutout": true
+   "cutout": true,
+   "moments": {
+    "spawn": "shambler-spawn",
+    "hit": "shambler-hit",
+    "attack": "shambler-attack",
+    "dies": "zombie-dies"
+   }
   },
   "climber": {
    "kind": 1,
@@ -40,7 +46,13 @@
     "climber-dies"
    ],
    "color": "#d0442f",
-   "art": "art.webp"
+   "art": "art.webp",
+   "moments": {
+    "spawn": "climber-spawn",
+    "hit": "climber-hit",
+    "attack": "climber-attack",
+    "dies": "climber-dies"
+   }
   },
   "tunneler": {
    "kind": 2,
@@ -57,10 +69,13 @@
     "tunneler-bursts"
    ],
    "color": "#8e958b",
-   "borrows": [
-    "zombie-dies"
-   ],
-   "art": "art.webp"
+   "art": "art.webp",
+   "moments": {
+    "spawn": "tunneler-bursts",
+    "hit": "tunneler-hit",
+    "attack": "tunneler-attack",
+    "dies": "tunneler-dies"
+   }
   },
   "crow": {
    "kind": 4,
@@ -80,7 +95,13 @@
    "art": "art.webp",
    "also": [
     "farm.crowWaveZombies"
-   ]
+   ],
+   "moments": {
+    "spawn": "crow-flock",
+    "hit": "crow-hit",
+    "attack": "crow-caw",
+    "dies": "crow-scream"
+   }
   },
   "stalker": {
    "kind": 7,
@@ -97,7 +118,13 @@
     "stalker-bite",
     "stalker-dies"
    ],
-   "color": "#d9b13a"
+   "color": "#d9b13a",
+   "moments": {
+    "spawn": "stalker-spawn",
+    "hit": "stalker-hit",
+    "attack": "stalker-bite",
+    "dies": "stalker-dies"
+   }
   },
   "abomination": {
    "kind": 3,
@@ -108,10 +135,14 @@
    "sounds": [],
    "color": "#b05a48",
    "borrows": [
-    "tunneler-bursts",
-    "zombie-bangs",
-    "climber-jumps"
-   ]
+    "zombie-bangs"
+   ],
+   "moments": {
+    "spawn": "abomination-spawn",
+    "hit": "abomination-hit",
+    "attack": "abomination-attack",
+    "dies": "abomination-dies"
+   }
   },
   "scarecrow": {
    "kind": 5,
@@ -125,7 +156,13 @@
     "scarecrow-rustle",
     "straw-step"
    ],
-   "color": "#d6b55a"
+   "color": "#d6b55a",
+   "moments": {
+    "spawn": "scarecrow-spawn",
+    "hit": "scarecrow-hit",
+    "attack": "scarecrow-slash",
+    "dies": "scarecrow-dies"
+   }
   },
   "wooden-scarecrow": {
    "kind": 6,
@@ -145,7 +182,12 @@
     "resist2",
     "resist3",
     "resist4"
-   ]
+   ],
+   "moments": {
+    "spawn": "post-spawn",
+    "hit": "post-hit",
+    "dies": "post-dies"
+   }
   },
   "beast": {
    "kind": 8,
@@ -162,7 +204,13 @@
    ],
    "color": "#8a5a30",
    "art": "art.webp",
-   "cutout": true
+   "cutout": true,
+   "moments": {
+    "spawn": "beast-spawn",
+    "hit": "beast-hit",
+    "attack": "beast-claw",
+    "dies": "beast-dies"
+   }
   }
  }
 }
