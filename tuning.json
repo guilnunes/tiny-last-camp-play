@@ -155,7 +155,8 @@
    "cover": 1.3,
    "scrounger": 0.5,
    "wander": 0.35,
-   "axe": 3
+   "axe": 3,
+   "machines": 0.5
   },
   "voice": {
    "wounded": 0.25

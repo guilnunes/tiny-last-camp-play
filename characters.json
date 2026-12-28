@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T11:39:20.000Z",
+ "updated": "2026-12-28T21:50:00.000Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) , effort (a grunt on each melee attack; chance.effort is how often it plays, in percent, not listed: 100) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -675,6 +675,34 @@
    ],
    "voiceDirection": "Deep, low and slow; neutral Brazilian Portuguese with no regional accent; as few words as possible.",
    "meleeWeapon": "axe"
+  },
+  "paul": {
+   "name": "Paul",
+   "role": "The engineer",
+   "story": "",
+   "body": "compact and wiry, a bit shorter than the others",
+   "color": "#f2c21a",
+   "coopOnly": false,
+   "stats": {
+    "health": 1,
+    "speed": 1,
+    "stamina": 1,
+    "crateTime": 1,
+    "melee": 1
+   },
+   "perk": {
+    "name": "Born amidst machines",
+    "text": "Builds twice as fast.",
+    "icon": "machines"
+   },
+   "trait": "machines",
+   "portrait": "bust-small.webp",
+   "art": "art.webp",
+   "steps": {
+    "2": "done"
+   },
+   "voice": [],
+   "skills": []
   }
  }
 }
