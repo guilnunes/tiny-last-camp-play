@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T23:43:55.905Z",
+ "updated": "2026-12-28T17:47:16.494Z",
  "sounds": {
   "reload-shotgun": {
    "name": "Shotgun reload",
@@ -164,8 +164,7 @@
    "origin": "Opengameart monster sound effects pack",
    "license": "CC0",
    "from": "monster-1.wav",
-   "original": "originals/beast-effort-ff96cff4.wav",
-   "sent": "2026-12-27"
+   "sent": "2026-12-28"
   }
  },
  "music": {
@@ -250,8 +249,7 @@
    "from": "monster-1.wav",
    "seconds": 0.613,
    "origin": "Opengameart monster sound effects pack",
-   "license": "CC0",
-   "original": "originals/beast-effort-ff96cff4.wav"
+   "license": "CC0"
   }
  }
 }
