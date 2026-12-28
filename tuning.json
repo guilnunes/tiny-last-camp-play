@@ -289,7 +289,10 @@
    "flockMax": 5,
    "flocks": 3,
    "firstShare": 0.1,
-   "lastShare": 0.8
+   "lastShare": 0.8,
+   "perchTime": 5,
+   "perchChance": 0.5,
+   "perchFar": 30
   },
   "scarecrow": {
    "hp": 3000,
