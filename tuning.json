@@ -385,13 +385,13 @@
    "reach": 4.5,
    "claw": 2,
    "arc": 75,
-   "warn": 0.8,
+   "warn": 0.5,
    "leap": 0.18,
    "flip": 25,
    "rest": 0.35,
-   "every": 1.6,
+   "every": 1.4,
    "slash": 50,
-   "howl": 1.8,
+   "howl": 2,
    "howlEvery": 14,
    "howlHurt": 0.15,
    "howlLate": 10,
@@ -504,5 +504,5 @@
    "pierceAll": 1
   }
  },
- "updated": "2026-12-27T21:39:39.000Z"
+ "updated": "2026-12-28T17:51:00.048Z"
 }
