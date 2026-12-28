@@ -421,7 +421,7 @@
   },
   "tunnel": {
    "from": 5,
-   "arms": 5,
+   "arms": 4,
    "share": 0.2,
    "group": 4,
    "warn": 2,
