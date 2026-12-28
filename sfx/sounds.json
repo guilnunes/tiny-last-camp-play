@@ -164,6 +164,7 @@
    "origin": "Opengameart monster sound effects pack",
    "license": "CC0",
    "from": "monster-1.wav",
+   "original": "originals/beast-effort-ff96cff4.wav",
    "sent": "2026-12-28"
   }
  },
@@ -249,7 +250,8 @@
    "from": "monster-1.wav",
    "seconds": 0.613,
    "origin": "Opengameart monster sound effects pack",
-   "license": "CC0"
+   "license": "CC0",
+   "original": "originals/beast-effort-ff96cff4.wav"
   }
  }
 }

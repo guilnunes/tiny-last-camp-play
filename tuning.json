@@ -388,6 +388,7 @@
    "warn": 0.5,
    "leap": 0.18,
    "flip": 25,
+   "fling": 4.5,
    "rest": 0.35,
    "every": 1.4,
    "slash": 50,
