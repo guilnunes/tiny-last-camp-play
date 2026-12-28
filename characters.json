@@ -698,8 +698,13 @@
    "trait": "machines",
    "portrait": "bust-small.webp",
    "art": "art.webp",
+   "model": "paul.glb",
    "steps": {
-    "2": "done"
+    "2": "done",
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.5": "done"
    },
    "voice": [],
    "skills": []
