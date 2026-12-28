@@ -417,6 +417,15 @@
    "pounce": 6,
    "hearAt": 10,
    "pushable": 1
+  },
+  "tunnel": {
+   "from": 5,
+   "arms": 5,
+   "share": 0.2,
+   "group": 4,
+   "warn": 2,
+   "gap": 0.6,
+   "rise": 1.2
   }
  },
  "WEAPONS": {
