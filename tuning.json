@@ -169,7 +169,8 @@
     "stamina": 1,
     "crateTime": 1,
     "melee": 1,
-    "buildTime": 1
+    "buildTime": 1,
+    "swim": 1.5
    },
    "guile": {
     "health": 1,
@@ -177,7 +178,8 @@
     "stamina": 1,
     "crateTime": 1,
     "melee": 1,
-    "buildTime": 1
+    "buildTime": 1,
+    "swim": 0.8
    },
    "sheila": {
     "health": 1,
@@ -185,7 +187,8 @@
     "stamina": 1,
     "crateTime": 1,
     "melee": 1,
-    "buildTime": 1
+    "buildTime": 1,
+    "swim": 1
    },
    "roberto": {
     "health": 1,
@@ -193,7 +196,8 @@
     "stamina": 1,
     "crateTime": 1,
     "melee": 3,
-    "buildTime": 1
+    "buildTime": 1,
+    "swim": 1
    },
    "paul": {
     "health": 1,
@@ -201,7 +205,8 @@
     "stamina": 1,
     "crateTime": 1,
     "melee": 1,
-    "buildTime": 0.5
+    "buildTime": 0.5,
+    "swim": 1
    }
   },
   "traits": {
@@ -534,8 +539,6 @@
    "pillar": 5,
    "pillarShare": 0.6,
    "swim": 0.5,
-   "swimFred": 0.75,
-   "swimGuile": 0.4,
    "fire": 3,
    "reload": 3,
    "eat": 2,
