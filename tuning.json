@@ -452,6 +452,15 @@
    "gap": 0.6,
    "rise": 1.2
   },
+  "storm": {
+   "every": 120,
+   "upTo": 300,
+   "last": 40,
+   "build": 5,
+   "clear": 5,
+   "sight": 12,
+   "weeds": 10
+  },
   "director": {
    "from": 3,
    "group": 6,
