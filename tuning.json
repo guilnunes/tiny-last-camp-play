@@ -389,8 +389,10 @@
    "coast": 3,
    "scrap": 0.35,
    "food": 0.06,
-   "weapon": 0.05,
-   "weaponFar": 0.2
+   "weapon": 0.2,
+   "weaponDoor": 0.1,
+   "smallTrunk": 0.2,
+   "smallDoor": 0.85
   },
   "beast": {
    "hp": 3500,
