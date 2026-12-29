@@ -732,82 +732,82 @@
     {
      "id": "s1",
      "cat": "signature",
-     "text": "[smug] Eu não conserto. [short pause] Eu melhoro."
+     "text": "[smug] I don't fix things. [short pause] I improve 'em."
     },
     {
      "id": "s2",
      "cat": "signature",
-     "text": "[mischievously] Se isso é seguro? [chuckles] Quase sempre."
+     "text": "[mischievously] Is it safe? [chuckles] Mostly."
     },
     {
      "id": "s3",
      "cat": "signature",
-     "text": "[confident] Pode vir mil. [short pause] Fiz barreira pra dois mil."
+     "text": "[confident] Bring a thousand. [short pause] I built it for two."
     },
     {
      "id": "s4",
      "cat": "signature",
-     "text": "[sarcastic] Diploma? [snorts] Zumbi nenhum pediu pra ver."
+     "text": "[sarcastic] Diploma? [snorts] Ain't no zombie ever asked."
     },
     {
      "id": "s5",
      "cat": "signature",
-     "text": "[teasing] Minha turma atira torto. [warmly] Mas é a minha turma."
+     "text": "[teasing] My crew can't shoot straight. [warmly] But they're my crew."
     },
     {
      "id": "s6",
      "cat": "signature",
-     "text": "[proud] Com arame e teimosia, eu seguro o fim do mundo."
+     "text": "[proud] Baling wire and spite. That'll hold the end of the world."
     },
     {
      "id": "s7",
      "cat": "signature",
-     "text": "[dry] Sobrou parafuso. [short pause] Normal."
+     "text": "[dry] Got some screws left over. [short pause] That's normal."
     },
     {
      "id": "s8",
      "cat": "signature",
-     "text": "[witty] Zumbi não tem cérebro. [short pause] Por isso quer o meu."
+     "text": "[witty] Zombies ain't got brains. [short pause] That's why they want mine."
     },
     {
      "id": "s9",
      "cat": "signature",
-     "text": "[cheerful] Dorme tranquilo, gente. A cerca fui eu que fiz."
+     "text": "[cheerful] Sleep tight, y'all. I built that fence myself."
     },
     {
      "id": "s10",
      "cat": "signature",
-     "text": "[scoffs] Cabelo? [playful] Troquei por ideia."
+     "text": "[scoffs] Hair? [playful] Traded it for ideas."
     },
     {
      "id": "l1",
      "cat": "levelup",
-     "text": "[mock surprise] Mais esperto ainda? [chuckles] Achei que não dava."
+     "text": "[mock surprise] Even smarter? [chuckles] Didn't think there was room."
     },
     {
      "id": "l2",
      "cat": "levelup",
-     "text": "[pleased] Apertei mais um parafuso na cabeça."
+     "text": "[pleased] Tightened one more screw upstairs."
     },
     {
      "id": "l3",
      "cat": "levelup",
-     "text": "[excited] Agora tô até com pena deles!"
+     "text": "[excited] Hoo-wee! Now I almost feel sorry for 'em!"
     },
     {
      "id": "w1",
      "cat": "wounded",
-     "text": "[groans] [strained] Calma... isso eu também conserto."
+     "text": "[groans] [strained] Easy now... I can fix this too."
     },
     {
      "id": "w2",
      "cat": "wounded",
-     "text": "[pained] [indignant] Meu macacão, não!"
+     "text": "[pained] [indignant] Aw, not the overalls!"
     },
     {
      "id": "w3",
      "cat": "wounded",
-     "text": "[breathing heavily] [weak chuckle] Alguém aí lê manual? Tô quebrando."
+     "text": "[breathing heavily] [weak chuckle] Anybody read manuals? I'm breakin' down."
     },
     {
      "id": "e1",
@@ -817,7 +817,7 @@
     {
      "id": "e2",
      "cat": "effort",
-     "text": "[quick, cheeky grunt] Toma!"
+     "text": "[quick, cheeky grunt] Git!"
     },
     {
      "id": "e3",
@@ -858,7 +858,8 @@
     "name": "Vanguard sentinels",
     "text": "His sentry guns get three times the health and fire like assault rifles."
    },
-   "voiceDirection": "Quick, dry and playful, a bit nasal; sharp timing, always about to laugh; warm when he talks about his crew."
+   "voiceDirection": "American, Southern Appalachian accent. Quick, dry and playful, a bit nasal; sharp timing, always about to laugh; warm when he talks about his crew.",
+   "lang": "en"
   }
  }
 }
