@@ -247,7 +247,12 @@
      "group": "attack"
     }
    ],
-   "meleeWeapon": "bat"
+   "meleeWeapon": "bat",
+   "build": {
+    "id": "booth",
+    "name": "Sound booth",
+    "text": "Draws zombies as if a survivor stood there. Takes 400 damage."
+   }
   },
   "guile": {
    "name": "Guile",
@@ -384,7 +389,12 @@
      "group": "attack"
     }
    ],
-   "meleeWeapon": "bottle"
+   "meleeWeapon": "bottle",
+   "build": {
+    "id": "mix",
+    "name": "Special mix barrel",
+    "text": "Explodes like a grenade 3 seconds after it is built."
+   }
   },
   "sheila": {
    "name": "Sheila",
@@ -522,7 +532,12 @@
      "group": "attack"
     }
    ],
-   "meleeWeapon": "crowbar"
+   "meleeWeapon": "crowbar",
+   "build": {
+    "id": "caltrops",
+    "name": "Steel caltrops",
+    "text": "Like spikes, but they never wear out."
+   }
   },
   "roberto": {
    "name": "Roberto",
@@ -674,7 +689,12 @@
     }
    ],
    "voiceDirection": "Deep, low and slow; neutral Brazilian Portuguese with no regional accent; as few words as possible.",
-   "meleeWeapon": "axe"
+   "meleeWeapon": "axe",
+   "build": {
+    "id": "bear",
+    "name": "Bear trap",
+    "text": "5 damage, and holds one zombie for good. Not bosses."
+   }
   },
   "paul": {
    "name": "Paul",

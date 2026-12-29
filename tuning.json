@@ -19,13 +19,21 @@
    "melee": 4,
    "gas": 0.6,
    "fill": 3,
-   "ride": 1
+   "ride": 1,
+   "booth": 5,
+   "caltrops": 3,
+   "bear": 3,
+   "mix": 3
   },
   "cost": {
    "repair": 2,
    "board": 3,
    "barrier": 10,
-   "spikes": 5
+   "spikes": 5,
+   "booth": 10,
+   "caltrops": 5,
+   "bear": 5,
+   "mix": 5
   },
   "loot": {
    "near": 5,
@@ -42,7 +50,8 @@
   "barr": {
    "board": 80,
    "barrier": 200,
-   "spikes": 60
+   "spikes": 60,
+   "booth": 400
   },
   "reinforce": {
    "level": 2,
@@ -197,7 +206,14 @@
    "max": 16,
    "group": 10,
    "defense": 40,
-   "built": 0.1
+   "built": 0.1,
+   "sig": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "own": 10
   },
   "skills": {
    "marathon": 2,
@@ -427,6 +443,10 @@
    "warn": 2,
    "gap": 0.6,
    "rise": 1.2
+  },
+  "own": {
+   "bear": 5,
+   "fuse": 3
   }
  },
  "WEAPONS": {
