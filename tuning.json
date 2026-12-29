@@ -452,6 +452,16 @@
    "gap": 0.6,
    "rise": 1.2
   },
+  "director": {
+   "from": 3,
+   "group": 6,
+   "pause": 12,
+   "memory": 8,
+   "blind": 0.35,
+   "near": 14,
+   "mercy": 0.4,
+   "hurry": 0.5
+  },
   "own": {
    "bear": 5,
    "fuse": 3
