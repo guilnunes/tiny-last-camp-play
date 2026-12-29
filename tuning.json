@@ -464,7 +464,8 @@
   },
   "own": {
    "bear": 5,
-   "fuse": 3
+   "fuse": 3,
+   "vanguardHp": 3
   },
   "bridge": {
    "fall": 20,

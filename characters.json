@@ -728,7 +728,103 @@
     "5.4": "doing",
     "6": "doing"
    },
-   "voice": [],
+   "voice": [
+    {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[smug] Eu não conserto. [short pause] Eu melhoro."
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[mischievously] Se isso é seguro? [chuckles] Quase sempre."
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[confident] Pode vir mil. [short pause] Fiz barreira pra dois mil."
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[sarcastic] Diploma? [snorts] Zumbi nenhum pediu pra ver."
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[teasing] Minha turma atira torto. [warmly] Mas é a minha turma."
+    },
+    {
+     "id": "s6",
+     "cat": "signature",
+     "text": "[proud] Com arame e teimosia, eu seguro o fim do mundo."
+    },
+    {
+     "id": "s7",
+     "cat": "signature",
+     "text": "[dry] Sobrou parafuso. [short pause] Normal."
+    },
+    {
+     "id": "s8",
+     "cat": "signature",
+     "text": "[witty] Zumbi não tem cérebro. [short pause] Por isso quer o meu."
+    },
+    {
+     "id": "s9",
+     "cat": "signature",
+     "text": "[cheerful] Dorme tranquilo, gente. A cerca fui eu que fiz."
+    },
+    {
+     "id": "s10",
+     "cat": "signature",
+     "text": "[scoffs] Cabelo? [playful] Troquei por ideia."
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[mock surprise] Mais esperto ainda? [chuckles] Achei que não dava."
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[pleased] Apertei mais um parafuso na cabeça."
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[excited] Agora tô até com pena deles!"
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[groans] [strained] Calma... isso eu também conserto."
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[pained] [indignant] Meu macacão, não!"
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[breathing heavily] [weak chuckle] Alguém aí lê manual? Tô quebrando."
+    },
+    {
+     "id": "e1",
+     "cat": "effort",
+     "text": "[short effort grunt] Hup!"
+    },
+    {
+     "id": "e2",
+     "cat": "effort",
+     "text": "[quick, cheeky grunt] Toma!"
+    },
+    {
+     "id": "e3",
+     "cat": "effort",
+     "text": "[big swing, straining] Hnnngh!"
+    }
+   ],
    "skills": [
     {
      "id": "sentry",
@@ -755,7 +851,14 @@
      "group": "engineering"
     }
    ],
-   "meleeWeapon": "wrench"
+   "meleeWeapon": "wrench",
+   "build": {
+    "id": "vanguard",
+    "of": "sentry",
+    "name": "Vanguard sentinels",
+    "text": "His sentry guns get three times the health and fire like assault rifles."
+   },
+   "voiceDirection": "Quick, dry and playful, a bit nasal; sharp timing, always about to laugh; warm when he talks about his crew."
   }
  }
 }
