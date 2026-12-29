@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T21:50:00.000Z",
+ "updated": "2026-12-29T09:08:41.000Z",
  "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) , effort (a grunt on each melee attack; chance.effort is how often it plays, in percent, not listed: 100) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "statFields": {
   "health": {
@@ -263,7 +263,8 @@
     "id": "booth",
     "name": "Sound booth",
     "text": "Draws zombies as if a survivor stood there. Takes 400 damage."
-   }
+   },
+   "voiceDirection": "A Brazilian voice actor dubbing an American redneck jock: lines in neutral Brazilian Portuguese, American swagger. Boastful, overconfident and teasing; loud, fast and chesty, a cocky laugh always about to break out. Never dry or sly, that is Paul."
   },
   "guile": {
    "name": "Guile",
@@ -794,7 +795,9 @@
      "id": "s3",
      "cat": "signature",
      "text": "[confident] Pode vir mil. [short pause] Eu fiz pra aguentar dois mil.",
-     "line": "pode-vir-mil-eu"
+     "line": "pode-vir-mil-eu",
+     "file": "voice/pt-br_paul_signature_pode-vir-mil-eu_01.mp3",
+     "gain": 1
     },
     {
      "id": "s4",
@@ -926,7 +929,7 @@
     "name": "Vanguard sentinels",
     "text": "His sentry guns get three times the health and fire like assault rifles."
    },
-   "voiceDirection": "A Brazilian voice actor dubbing an American Appalachian hillbilly: lines in Portuguese, American attitude and twang, only tiny touches of countryside accent. Quick, dry and playful, a bit nasal; always about to laugh; warm when he talks about his crew."
+   "voiceDirection": "A Brazilian voice actor dubbing an American Appalachian hillbilly: lines in Portuguese, American attitude and twang, only tiny touches of countryside accent. Quick, dry and playful, a bit nasal; always about to laugh; warm when he talks about his crew. A true, bluegrass playing hillbilly who plays the harmonica."
   }
  }
 }
