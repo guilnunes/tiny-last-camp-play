@@ -912,7 +912,7 @@
     {
      "id": "eyes",
      "name": "Eyes on the sky",
-     "text": "A drone lights the ground around him. Tap its icon to send it to another survivor.",
+     "text": "A drone lights the ground around him and shows hidden enemies there. Tap its icon to send it to another survivor.",
      "group": "defense"
     },
     {

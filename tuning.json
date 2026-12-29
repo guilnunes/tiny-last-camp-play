@@ -459,6 +459,8 @@
    "build": 5,
    "clear": 5,
    "sight": 12,
+   "front": 180,
+   "reveal": 3,
    "weeds": 10
   },
   "director": {
