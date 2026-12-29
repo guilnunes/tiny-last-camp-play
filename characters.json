@@ -724,10 +724,38 @@
     "5.1": "done",
     "5.2": "done",
     "5.3": "done",
-    "5.5": "done"
+    "5.5": "done",
+    "5.4": "doing",
+    "6": "doing"
    },
    "voice": [],
-   "skills": []
+   "skills": [
+    {
+     "id": "sentry",
+     "name": "Sentry gun",
+     "text": "Builds a gun that fires by itself, even in the dark. 50 health. Hold the Barrier button.",
+     "group": "attack"
+    },
+    {
+     "id": "trench",
+     "name": "Trench warfare",
+     "text": "Walks through barricades. If he is in one when a zombie hits it, he gets hurt too.",
+     "group": "speed"
+    },
+    {
+     "id": "eyes",
+     "name": "Eyes on the sky",
+     "text": "A drone lights the ground around him. Tap its icon to send it to another survivor.",
+     "group": "defense"
+    },
+    {
+     "id": "spikedbar",
+     "name": "Spiked barriers",
+     "text": "All his barricades have spikes: 2 damage to a zombie each time it hits one.",
+     "group": "engineering"
+    }
+   ],
+   "meleeWeapon": "wrench"
   }
  }
 }

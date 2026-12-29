@@ -23,7 +23,8 @@
    "booth": 5,
    "caltrops": 3,
    "bear": 3,
-   "mix": 3
+   "mix": 3,
+   "sentry": 5
   },
   "cost": {
    "repair": 2,
@@ -33,7 +34,8 @@
    "booth": 10,
    "caltrops": 5,
    "bear": 5,
-   "mix": 5
+   "mix": 5,
+   "sentry": 10
   },
   "loot": {
    "near": 5,
@@ -51,7 +53,8 @@
    "board": 80,
    "barrier": 200,
    "spikes": 60,
-   "booth": 400
+   "booth": 400,
+   "sentry": 50
   },
   "reinforce": {
    "level": 2,
@@ -251,7 +254,10 @@
    "lateWorkSlow": 0.2,
    "oakTime": 10,
    "fellerScrap": 5,
-   "lateWorkAnim": 1
+   "lateWorkAnim": 1,
+   "droneLight": 4.5,
+   "droneSpeed": 8,
+   "spikedDmg": 2
   },
   "melee": {
    "dmg": 2,
