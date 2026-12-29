@@ -54,7 +54,7 @@
    "barrier": 200,
    "spikes": 60,
    "booth": 400,
-   "sentry": 50
+   "sentry": 100
   },
   "reinforce": {
    "level": 2,
@@ -671,5 +671,5 @@
    "pierceAll": 1
   }
  },
- "updated": "2026-12-29T01:28:30.688Z"
+ "updated": "2026-12-29T22:07:23.344Z"
 }
