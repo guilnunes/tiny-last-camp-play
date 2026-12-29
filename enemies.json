@@ -11,7 +11,8 @@
    "stages": [
     "camp",
     "farm",
-    "highway"
+    "highway",
+    "bridge"
    ],
    "tuning": "zombie",
    "sounds": [
@@ -39,7 +40,8 @@
    "stages": [
     "camp",
     "farm",
-    "highway"
+    "highway",
+    "bridge"
    ],
    "tuning": "climber",
    "sounds": [
@@ -117,7 +119,8 @@
    "group": "common",
    "brief": "Beastlike, runs on all fours and bites. Some hide beside cars and crates and wait for easy prey.",
    "stages": [
-    "highway"
+    "highway",
+    "bridge"
    ],
    "tuning": "stalker",
    "sounds": [
@@ -137,6 +140,50 @@
    },
    "art": "art-3e8c3a88.webp",
    "cutout": true
+  },
+  "diver": {
+   "kind": 9,
+   "name": "Diver",
+   "group": "common",
+   "brief": "Light green and pot bellied, with clawed webbed hands and shining eyes. Swims fast like a toad and hops on land. Grabs survivors in the water, or beside it, and pulls them under until a friend hits it.",
+   "stages": [
+    "bridge"
+   ],
+   "tuning": "diver",
+   "sounds": [
+    "splash"
+   ],
+   "color": "#8fbf7a",
+   "moments": {
+    "spawn": "diver-spawn",
+    "hit": "diver-hit",
+    "effort": "diver-effort",
+    "attack": "diver-attack",
+    "lands": "diver-lands",
+    "dies": "diver-dies"
+   }
+  },
+  "eagle": {
+   "kind": 10,
+   "name": "Eagle",
+   "group": "common",
+   "brief": "A giant bird in bands of three. Flies too high to be shot: only its shadow shows, and a screech just before it dives and knocks a survivor towards the edge.",
+   "stages": [
+    "bridge"
+   ],
+   "tuning": "eagle",
+   "sounds": [
+    "eagle-screech"
+   ],
+   "color": "#8a6a45",
+   "moments": {
+    "spawn": "eagle-spawn",
+    "hit": "eagle-hit",
+    "effort": "eagle-effort",
+    "attack": "eagle-attack",
+    "lands": "eagle-lands",
+    "dies": "eagle-dies"
+   }
   },
   "abomination": {
    "kind": 3,
