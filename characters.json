@@ -1,44 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-29T09:08:41.000Z",
- "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) , effort (a grunt on each melee attack; chance.effort is how often it plays, in percent, not listed: 100) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats are multipliers of the base survivor numbers in tuning.json (1 = same as now). Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
- "statFields": {
-  "health": {
-   "name": "Health",
-   "info": "Times the starting health",
-   "min": 0.5,
-   "max": 2,
-   "step": 0.05
-  },
-  "speed": {
-   "name": "Walk speed",
-   "info": "Times the walking speed",
-   "min": 0.5,
-   "max": 2,
-   "step": 0.05
-  },
-  "stamina": {
-   "name": "Sprint stamina",
-   "info": "Times how long a sprint lasts",
-   "min": 0.5,
-   "max": 3,
-   "step": 0.05
-  },
-  "crateTime": {
-   "name": "Crate search time",
-   "info": "Times how long a crate takes to open (0.5 = twice as fast)",
-   "min": 0.25,
-   "max": 2,
-   "step": 0.05
-  },
-  "melee": {
-   "name": "Shove damage",
-   "info": "Times the base shove damage (3 = 6 instead of 2)",
-   "min": 0.5,
-   "max": 4,
-   "step": 0.25
-  }
- },
+ "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) , effort (a grunt on each melee attack; chance.effort is how often it plays, in percent, not listed: 100) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats live in tuning.json, under survivor (multipliers of the base survivor numbers), so Player Select and the Game Genie edit the same numbers. Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
  "pipeline": [
   {
    "id": "1",
@@ -119,13 +82,6 @@
    "body": "athletic",
    "color": "#3d7fe0",
    "coopOnly": false,
-   "stats": {
-    "health": 1,
-    "speed": 1,
-    "stamina": 1,
-    "crateTime": 1,
-    "melee": 1
-   },
    "perk": {
     "name": "Run and gun",
     "text": "Shoots while sprinting.",
@@ -273,13 +229,6 @@
    "body": "very thin with a pot belly",
    "color": "#737a82",
    "coopOnly": false,
-   "stats": {
-    "health": 1,
-    "speed": 1,
-    "stamina": 1,
-    "crateTime": 1,
-    "melee": 1
-   },
    "perk": {
     "name": "Scrounger",
     "text": "Opens crates twice as fast.",
@@ -426,13 +375,6 @@
    "body": "agile and fit",
    "color": "#4fb84a",
    "coopOnly": false,
-   "stats": {
-    "health": 1,
-    "speed": 1,
-    "stamina": 1,
-    "crateTime": 1,
-    "melee": 1
-   },
    "perk": {
     "name": "Stealth",
     "text": "Hides behind small cover, and walks hidden inside cabins.",
@@ -581,13 +523,6 @@
    "body": "broad shouldered and thick, not overly muscular, heavy forearms and calves",
    "color": "#f08a24",
    "coopOnly": false,
-   "stats": {
-    "health": 1,
-    "speed": 1,
-    "stamina": 1,
-    "crateTime": 1,
-    "melee": 3
-   },
    "perk": {
     "name": "Axe time",
     "text": "Strong shoves; his axe swings by itself at close zombies.",
@@ -753,13 +688,6 @@
    "body": "compact and wiry, a bit shorter than the others",
    "color": "#f2c21a",
    "coopOnly": false,
-   "stats": {
-    "health": 1,
-    "speed": 1,
-    "stamina": 1,
-    "crateTime": 1,
-    "melee": 1
-   },
    "perk": {
     "name": "Born amidst machines",
     "text": "Builds twice as fast.",

@@ -162,13 +162,54 @@
    "lamp": 4.5,
    "tower": 7
   },
+  "survivor": {
+   "fred": {
+    "health": 1,
+    "speed": 1,
+    "stamina": 1,
+    "crateTime": 1,
+    "melee": 1,
+    "buildTime": 1
+   },
+   "guile": {
+    "health": 1,
+    "speed": 1,
+    "stamina": 1,
+    "crateTime": 1,
+    "melee": 1,
+    "buildTime": 1
+   },
+   "sheila": {
+    "health": 1,
+    "speed": 1,
+    "stamina": 1,
+    "crateTime": 1,
+    "melee": 1,
+    "buildTime": 1
+   },
+   "roberto": {
+    "health": 1,
+    "speed": 1,
+    "stamina": 1,
+    "crateTime": 1,
+    "melee": 3,
+    "buildTime": 1
+   },
+   "paul": {
+    "health": 1,
+    "speed": 1,
+    "stamina": 1,
+    "crateTime": 1,
+    "melee": 1,
+    "buildTime": 0.5
+   }
+  },
   "traits": {
    "hide": 4,
    "cover": 1.3,
    "scrounger": 0.5,
    "wander": 0.35,
-   "axe": 3,
-   "machines": 0.5
+   "axe": 3
   },
   "voice": {
    "wounded": 0.25
