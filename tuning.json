@@ -407,14 +407,14 @@
    "stuck": 3,
    "forget": 6,
    "close": 2,
-   "reach": 4.5,
-   "claw": 2,
-   "arc": 75,
-   "warn": 0.5,
+   "reach": 5,
+   "claw": 3,
+   "arc": 80,
+   "warn": 0.4,
    "leap": 0.18,
    "flip": 25,
    "fling": 4.5,
-   "rest": 0.35,
+   "rest": 0.3,
    "every": 1.4,
    "slash": 50,
    "howl": 2,
@@ -620,5 +620,5 @@
    "pierceAll": 1
   }
  },
- "updated": "2026-12-28T17:51:00.048Z"
+ "updated": "2026-12-29T01:28:30.688Z"
 }
