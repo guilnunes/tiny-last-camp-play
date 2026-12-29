@@ -345,7 +345,7 @@
     {
      "id": "barrel",
      "name": "Set it ablaze",
-     "text": "Lights barrels, hay and pallets for 5 scrap: they glow and heal nearby. His spikes become fireplaces: permanent, a light, and whoever steps on them burns.",
+     "text": "Lights barrels, hay and pallets for 5 scrap: they glow and heal nearby. His spikes become fireplaces that last 2 minutes: a light, and whoever steps on them burns.",
      "group": "engineering"
     },
     {
