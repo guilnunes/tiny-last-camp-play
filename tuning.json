@@ -385,7 +385,6 @@
    "crowCap": 30,
    "walksAt": 10,
    "fleeRun": 8.5,
-   "circleTime": 4,
    "lampCamp": 12,
    "lampOut": 10,
    "lose": 10,
