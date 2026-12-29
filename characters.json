@@ -732,82 +732,82 @@
     {
      "id": "s1",
      "cat": "signature",
-     "text": "[smug] I don't fix things. [short pause] I improve 'em."
+     "text": "[smug] Eu não conserto. [short pause] Eu melhoro."
     },
     {
      "id": "s2",
      "cat": "signature",
-     "text": "[mischievously] Is it safe? [chuckles] Mostly."
+     "text": "[mischievously] Se é seguro? [chuckles] Quase sempre."
     },
     {
      "id": "s3",
      "cat": "signature",
-     "text": "[confident] Bring a thousand. [short pause] I built it for two."
+     "text": "[confident] Pode vir mil. [short pause] Eu fiz pra aguentar dois mil."
     },
     {
      "id": "s4",
      "cat": "signature",
-     "text": "[sarcastic] Diploma? [snorts] Ain't no zombie ever asked."
+     "text": "[sarcastic] Diploma? [snorts] Zumbi nenhum pediu pra ver."
     },
     {
      "id": "s5",
      "cat": "signature",
-     "text": "[teasing] My crew can't shoot straight. [warmly] But they're my crew."
+     "text": "[teasing] Minha turma não acerta um tiro. [warmly] Mas é a minha turma."
     },
     {
      "id": "s6",
      "cat": "signature",
-     "text": "[proud] Baling wire and spite. That'll hold the end of the world."
+     "text": "[proud] Arame farpado e birra. Isso segura até o fim do mundo."
     },
     {
      "id": "s7",
      "cat": "signature",
-     "text": "[dry] Got some screws left over. [short pause] That's normal."
+     "text": "[dry] Sobrou uns parafuso. [short pause] Normal."
     },
     {
      "id": "s8",
      "cat": "signature",
-     "text": "[witty] Zombies ain't got brains. [short pause] That's why they want mine."
+     "text": "[witty] Zumbi não tem cérebro. [short pause] Por isso quer o meu."
     },
     {
      "id": "s9",
      "cat": "signature",
-     "text": "[cheerful] Sleep tight, y'all. I built that fence myself."
+     "text": "[cheerful] Durmam bem, pessoal. A cerca fui eu que fiz."
     },
     {
      "id": "s10",
      "cat": "signature",
-     "text": "[scoffs] Hair? [playful] Traded it for ideas."
+     "text": "[scoffs] Cabelo? [playful] Troquei por ideia."
     },
     {
      "id": "l1",
      "cat": "levelup",
-     "text": "[mock surprise] Even smarter? [chuckles] Didn't think there was room."
+     "text": "[mock surprise] Mais esperto ainda? [chuckles] Achei que não cabia mais."
     },
     {
      "id": "l2",
      "cat": "levelup",
-     "text": "[pleased] Tightened one more screw upstairs."
+     "text": "[pleased] Apertei mais um parafuso na cachola."
     },
     {
      "id": "l3",
      "cat": "levelup",
-     "text": "[excited] Hoo-wee! Now I almost feel sorry for 'em!"
+     "text": "[excited] Iiihaa! Agora tô quase com pena deles!"
     },
     {
      "id": "w1",
      "cat": "wounded",
-     "text": "[groans] [strained] Easy now... I can fix this too."
+     "text": "[groans] [strained] Calma lá... isso eu também conserto."
     },
     {
      "id": "w2",
      "cat": "wounded",
-     "text": "[pained] [indignant] Aw, not the overalls!"
+     "text": "[pained] [indignant] Ah, o macacão não!"
     },
     {
      "id": "w3",
      "cat": "wounded",
-     "text": "[breathing heavily] [weak chuckle] Anybody read manuals? I'm breakin' down."
+     "text": "[breathing heavily] [weak chuckle] Alguém aí lê manual? Tô quebrando."
     },
     {
      "id": "e1",
@@ -817,7 +817,7 @@
     {
      "id": "e2",
      "cat": "effort",
-     "text": "[quick, cheeky grunt] Git!"
+     "text": "[quick, cheeky grunt] Toma!"
     },
     {
      "id": "e3",
@@ -858,8 +858,7 @@
     "name": "Vanguard sentinels",
     "text": "His sentry guns get three times the health and fire like assault rifles."
    },
-   "voiceDirection": "American, Southern Appalachian accent. Quick, dry and playful, a bit nasal; sharp timing, always about to laugh; warm when he talks about his crew.",
-   "lang": "en"
+   "voiceDirection": "A Brazilian voice actor dubbing an American Appalachian hillbilly: lines in Portuguese, American attitude and twang, only tiny touches of countryside accent. Quick, dry and playful, a bit nasal; always about to laugh; warm when he talks about his crew."
   }
  }
 }
