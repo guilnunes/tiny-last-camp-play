@@ -45,7 +45,8 @@
    "farFood": 0.4,
    "launcherShare": 0.1,
    "launcherEarly": 4,
-   "refill": 60
+   "refill": 60,
+   "offer": 2.2
   },
   "heal": 40,
   "exposed": 2,
@@ -304,7 +305,11 @@
    "lateWorkAnim": 1,
    "droneLight": 4.5,
    "droneSpeed": 8,
-   "spikedDmg": 2
+   "spikedDmg": 2,
+   "sentryTime": 0.3,
+   "sentryDmg": 4,
+   "droneTime": 2,
+   "droneDmg": 1.5
   },
   "melee": {
    "dmg": 2,
@@ -521,7 +526,9 @@
   "own": {
    "bear": 5,
    "fuse": 3,
-   "vanguardHp": 3
+   "vanguardHp": 3,
+   "vanguardTime": 0.14,
+   "vanguardDmg": 10
   },
   "bridge": {
    "fall": 20,

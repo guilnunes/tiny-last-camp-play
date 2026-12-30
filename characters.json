@@ -828,7 +828,7 @@
     {
      "id": "sentry",
      "name": "Sentry gun",
-     "text": "Builds a gun that fires by itself, even in the dark. 50 health. Hold the Barrier button.",
+     "text": "Builds a gun that fires by itself, even in the dark, and never reloads. 100 health. Hold the Barrier button.",
      "group": "attack"
     },
     {
@@ -840,7 +840,7 @@
     {
      "id": "eyes",
      "name": "Eyes on the sky",
-     "text": "A drone lights the ground around him and shows hidden enemies there. Tap its icon to send it to another survivor.",
+     "text": "A drone lights the ground around him, shows hidden enemies there and shoots a weak shot every 2 seconds. Tap its icon to send it to another survivor. When he is wounded, it flies with his camera.",
      "group": "defense"
     },
     {
@@ -855,7 +855,7 @@
     "id": "vanguard",
     "of": "sentry",
     "name": "Vanguard sentinels",
-    "text": "His sentry guns get three times the health and fire like assault rifles."
+    "text": "His sentry guns get three times the health and shoot much faster and harder."
    },
    "voiceDirection": "A Brazilian voice actor dubbing an American Appalachian hillbilly: lines in Portuguese, American attitude and twang, only tiny touches of countryside accent. Quick, dry and playful, a bit nasal; always about to laugh; warm when he talks about his crew. A true, bluegrass playing hillbilly who plays the harmonica."
   }
