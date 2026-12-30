@@ -307,9 +307,7 @@
    "droneSpeed": 8,
    "spikedDmg": 2,
    "sentryTime": 0.3,
-   "sentryDmg": 4,
-   "droneTime": 2,
-   "droneDmg": 1.5
+   "sentryDmg": 4
   },
   "melee": {
    "dmg": 2,
