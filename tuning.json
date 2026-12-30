@@ -501,7 +501,7 @@
    "clear": 5,
    "sight": 12,
    "front": 180,
-   "reveal": 3,
+   "reveal": 1,
    "weeds": 10
   },
   "director": {
