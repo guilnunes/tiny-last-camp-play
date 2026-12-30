@@ -160,6 +160,7 @@
    "range": 0.7,
    "light": 0.45,
    "lamp": 4.5,
+   "post": 6.5,
    "tower": 7
   },
   "survivor": {
