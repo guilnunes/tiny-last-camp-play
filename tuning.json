@@ -307,7 +307,11 @@
    "droneSpeed": 8,
    "spikedDmg": 2,
    "sentryTime": 0.3,
-   "sentryDmg": 4
+   "sentryDmg": 4,
+   "sentryRange": 8.75,
+   "droneTime": 0.5,
+   "droneDmg": 2.5,
+   "droneRange": 8.75
   },
   "melee": {
    "dmg": 2,
@@ -526,7 +530,8 @@
    "fuse": 3,
    "vanguardHp": 3,
    "vanguardTime": 0.14,
-   "vanguardDmg": 10
+   "vanguardDmg": 10,
+   "vanguardRange": 8.75
   },
   "bridge": {
    "fall": 20,

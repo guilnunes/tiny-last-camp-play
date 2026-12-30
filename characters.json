@@ -840,7 +840,7 @@
     {
      "id": "eyes",
      "name": "Eyes on the sky",
-     "text": "A drone lights the ground around him, shows hidden enemies there and shoots like the starter pistol, without reloading. Tap its icon to send it to another survivor. When he is wounded, it flies with his camera.",
+     "text": "A drone lights the ground around him, shows hidden enemies there and shoots at zombies, without reloading. Tap its icon to send it to another survivor. When he is wounded, it flies with his camera.",
      "group": "defense"
     },
     {
