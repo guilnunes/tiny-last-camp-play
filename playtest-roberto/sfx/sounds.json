@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "updated": "2026-12-28T17:47:16.494Z",
+ "sounds": {
+  "reload-shotgun": {
+   "name": "Shotgun reload",
+   "file": "reload-shotgun-8facc68c.mp3",
+   "gain": 0.517,
+   "seconds": 0.514,
+   "origin": "Snakes authenthic gun sounds",
+   "license": "Cc0",
+   "from": "Pump Shell Load MP3.mp3",
+   "original": "originals/reload-shotgun-8facc68c.mp3",
+   "sent": "2026-12-18"
+  },
+  "shot-pistol": {
+   "name": "Pistol shot",
+   "file": "shot-pistol-7de66f13.mp3",
+   "gain": 0.26,
+   "seconds": 1.097,
+   "origin": "Snakes",
+   "license": "CC0",
+   "from": "22LR Single WAV (1).wav",
+   "original": "originals/shot-pistol-7de66f13.wav",
+   "sent": "2026-12-21"
+  },
+  "reload-pistol": {
+   "name": "Pistol reload",
+   "file": "reload-pistol-b1f03840.mp3",
+   "gain": 0.342,
+   "seconds": 1.874,
+   "origin": "Snake",
+   "license": "CC0",
+   "from": "308 Magazine Full WAV.wav",
+   "original": "originals/reload-pistol-b1f03840.wav",
+   "sent": "2026-12-22"
+  },
+  "shot-shotgun": {
+   "name": "Shotgun shot",
+   "file": "shot-shotgun-7731c1bc.mp3",
+   "gain": 0.184,
+   "seconds": 0.897,
+   "origin": "Feesound",
+   "license": "CC0",
+   "from": "shotgun_fireFREESOUND_CC0.mp3",
+   "original": "originals/shot-shotgun-7731c1bc.mp3",
+   "sent": "2026-12-18"
+  },
+  "shot-rifle": {
+   "name": "Assault rifle shot",
+   "file": "shot-rifle-7ea7770b.mp3",
+   "gain": 0.09,
+   "seconds": 1.842,
+   "origin": "Snakes",
+   "license": "CC0",
+   "from": "762x54r Single WAV.wav",
+   "original": "originals/shot-rifle-7ea7770b.wav",
+   "sent": "2026-12-21"
+  },
+  "boom": {
+   "name": "Grenade explodes",
+   "file": "boom-fafcb5bb.mp3",
+   "gain": 0.812,
+   "seconds": 2.5,
+   "origin": "Snake",
+   "license": "CC0",
+   "from": "grenade.wav",
+   "original": "originals/boom-fafcb5bb.wav",
+   "sent": "2026-12-21"
+  },
+  "pump-shotgun": {
+   "name": "Shotgun pump",
+   "file": "pump-shotgun-4492849f.mp3",
+   "gain": 0.143,
+   "seconds": 0.687,
+   "origin": "Snakes",
+   "license": "CC0",
+   "from": "Pump Reload Full WAV (1).wav",
+   "original": "originals/pump-shotgun-4492849f.wav",
+   "sent": "2026-12-21"
+  },
+  "shot-hunter": {
+   "name": "Hunting rifle shot",
+   "file": "shot-hunter-e8b33487.mp3",
+   "gain": 0.193,
+   "seconds": 1.806,
+   "origin": "Pixabay Freesound",
+   "license": "CC0",
+   "from": "freesound_community-rifle-gunshot-99749.mp3",
+   "original": "originals/shot-hunter-e8b33487.mp3",
+   "sent": "2026-12-22"
+  },
+  "shot-magnum": {
+   "name": ".357 Magnum shot",
+   "file": "shot-magnum-084b44c1.mp3",
+   "gain": 0.155,
+   "seconds": 1.403,
+   "origin": "Humble bundle",
+   "license": "CC0",
+   "from": "gun_revolver_pistol_shot_02.wav",
+   "original": "originals/shot-magnum-084b44c1.wav",
+   "sent": "2026-12-21"
+  },
+  "shot-launcher": {
+   "name": "Grenade launcher shot",
+   "file": "shot-launcher-d7440133.mp3",
+   "gain": 0.317,
+   "seconds": 0.441,
+   "origin": "Pixabay Freesound",
+   "license": "CC0",
+   "from": "freesound_community-grenade-launcher-106342.mp3",
+   "original": "originals/shot-launcher-d7440133.mp3",
+   "sent": "2026-12-22"
+  },
+  "reload-rifle": {
+   "name": "Assault rifle reload",
+   "file": "reload-rifle-345b03f7.mp3",
+   "gain": 0.226,
+   "seconds": 1.87,
+   "origin": "Freesound",
+   "license": "CC0",
+   "from": "815879__qubodup__assault-rifle-reload.wav",
+   "original": "originals/reload-rifle-345b03f7.wav",
+   "sent": "2026-12-22"
+  },
+  "reload-magnum": {
+   "name": ".357 Magnum reload",
+   "file": "reload-magnum-98ff34c7.mp3",
+   "gain": 0.527,
+   "seconds": 2.434,
+   "origin": "Freesound",
+   "license": "CC0",
+   "from": "722902__tkane0512__revolver-reload-break-2.wav",
+   "original": "originals/reload-magnum-98ff34c7.wav",
+   "sent": "2026-12-22"
+  },
+  "reload-hunter": {
+   "name": "Hunting rifle reload",
+   "file": "reload-hunter-757ce5b9.mp3",
+   "gain": 0.114,
+   "seconds": 1.528,
+   "origin": "Freesound",
+   "license": "CC0",
+   "from": "370345__zott820__mosin-nagant-bolt-action-cycle-trimmed.wav",
+   "original": "originals/reload-hunter-757ce5b9.wav",
+   "sent": "2026-12-22"
+  },
+  "beast-howl": {
+   "name": "The Beast howls",
+   "file": "beast-howl-209d0385.mp3",
+   "gain": 0.447,
+   "seconds": 4.544,
+   "origin": "Freesound bananaboatman33",
+   "license": "CC0",
+   "from": "257631__bananaboatman33__monster-howl.wav",
+   "original": "originals/beast-howl-209d0385.wav",
+   "sent": "2026-12-27"
+  },
+  "beast-effort": {
+   "name": "The Beast effort",
+   "file": "beast-effort-ff96cff4.mp3",
+   "gain": 0.381,
+   "seconds": 0.613,
+   "origin": "Opengameart monster sound effects pack",
+   "license": "CC0",
+   "from": "monster-1.wav",
+   "original": "originals/beast-effort-ff96cff4.wav",
+   "sent": "2026-12-28"
+  }
+ },
+ "music": {
+  "theme": {
+   "name": "Game theme",
+   "file": "theme-00d97d6f.mp3",
+   "gain": 0.936,
+   "seconds": 177.1,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "from": "beneath_the_hanging_willow (1).mp3",
+   "original": "originals/theme-00d97d6f.mp3",
+   "sent": "2026-12-23"
+  },
+  "boss-camp": {
+   "name": "Boss music: A Debt Of Lead",
+   "file": "boss-camp-b6fc9a5d.mp3",
+   "gain": 0.94,
+   "seconds": 158.3,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "from": "treads_on_bone.mp3",
+   "original": "originals/boss-camp-b6fc9a5d.mp3",
+   "sent": "2026-12-23"
+  },
+  "music-farm": {
+   "name": "Stage music: Six Rounds Left",
+   "file": "music-farm-abe19bdc.mp3",
+   "gain": 0.981,
+   "seconds": 155.3,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "from": "A Debt Of Lead",
+   "sent": "2026-12-23"
+  },
+  "boss-farm": {
+   "name": "Boss music: Blade In The Rows",
+   "file": "boss-farm-73ae70ab.mp3",
+   "gain": 0.918,
+   "seconds": 178,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "from": "blade_in_the_rows.mp3",
+   "original": "originals/boss-farm-73ae70ab.mp3",
+   "sent": "2026-12-23"
+  }
+ },
+ "library": {
+  "boss-camp-b6fc9a5d.mp3": {
+   "kind": "music",
+   "from": "treads_on_bone.mp3",
+   "seconds": 158.3,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "original": "originals/boss-camp-b6fc9a5d.mp3"
+  },
+  "music-farm-abe19bdc.mp3": {
+   "kind": "music",
+   "from": "A Debt Of Lead",
+   "seconds": 155.3,
+   "origin": "Gemini",
+   "license": "Made with AI"
+  },
+  "boss-farm-73ae70ab.mp3": {
+   "kind": "music",
+   "from": "blade_in_the_rows.mp3",
+   "seconds": 178,
+   "origin": "Gemini",
+   "license": "Made with AI",
+   "original": "originals/boss-farm-73ae70ab.mp3"
+  },
+  "beast-howl-209d0385.mp3": {
+   "kind": "sounds",
+   "from": "257631__bananaboatman33__monster-howl.wav",
+   "seconds": 4.544,
+   "origin": "Freesound bananaboatman33",
+   "license": "CC0",
+   "original": "originals/beast-howl-209d0385.wav"
+  },
+  "beast-effort-ff96cff4.mp3": {
+   "kind": "sounds",
+   "from": "monster-1.wav",
+   "seconds": 0.613,
+   "origin": "Opengameart monster sound effects pack",
+   "license": "CC0",
+   "original": "originals/beast-effort-ff96cff4.wav"
+  }
+ }
+}

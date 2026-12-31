@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "updated": "2026-12-27T23:43:45.555Z",
+ "about": "Every enemy of the game, read by the game (sim.js) and by the Rogues Gallery companion (RUN card Companions: Rogues Gallery). kind: the number the code uses, never changed or reused. group: common or boss. partOf: the boss it belongs to. stages: where it joins the waves (ids from campaign.json); a boss has none here, because each stage names its own boss in its level file. tuning: its block of numbers in tuning.json, never copied here. sounds: its sounds in the Sound Test. How each one behaves stays in sim.js. fields: when two enemies share a block, the names of the numbers that belong to this one. borrows: sounds of other enemies it also uses. color: its colour in the companion. art: its official 2D picture in 3-art-ux/enemies/<id>/ (none: the companion shows its 3D figure). cutout: the picture has no background. also: numbers kept in another block that belong to this enemy. moments: the sound (sfx.js) that plays when it is spawned (spawn), damaged (hit), strains as it attacks, its voice (effort), attacks, the blow itself such as a claw swing (attack), hits a survivor (lands) and is killed (dies); none: that moment never happens to it. chance: how often each of those plays, in percent; not listed: always (100).",
+ "items": {
+  "shambler": {
+   "kind": 0,
+   "name": "Shambler",
+   "group": "common",
+   "brief": "The usual slow, hungry and dumb zombie. Uses doors, windows, gates and stairs, and beats on barricades.",
+   "stages": [
+    "camp",
+    "farm",
+    "highway",
+    "bridge"
+   ],
+   "tuning": "zombie",
+   "sounds": [
+    "zombie-dies",
+    "zombie-bangs",
+    "zombie-bump"
+   ],
+   "color": "#7f9a5a",
+   "art": "art.webp",
+   "cutout": true,
+   "moments": {
+    "spawn": "shambler-spawn",
+    "hit": "shambler-hit",
+    "effort": "shambler-effort",
+    "attack": "shambler-attack",
+    "lands": "shambler-lands",
+    "dies": "zombie-dies"
+   }
+  },
+  "climber": {
+   "kind": 1,
+   "name": "Climber",
+   "group": "common",
+   "brief": "Thinner, with a red cap and vest. Climbs walls, goes over containers and cover, and jumps barriers and open windows. Boarded doors and windows still stop it.",
+   "stages": [
+    "camp",
+    "farm",
+    "highway",
+    "bridge"
+   ],
+   "tuning": "climber",
+   "sounds": [
+    "climber-climbs",
+    "climber-jumps",
+    "climber-dies"
+   ],
+   "color": "#d0442f",
+   "art": "art.webp",
+   "moments": {
+    "spawn": "climber-spawn",
+    "hit": "climber-hit",
+    "effort": "climber-effort",
+    "attack": "climber-attack",
+    "lands": "climber-lands",
+    "dies": "climber-dies"
+   }
+  },
+  "tunneler": {
+   "kind": 2,
+   "name": "Tunneler",
+   "group": "common",
+   "brief": "Bald, greyish and broad shouldered. Bursts out of the ground, past the defenses, and takes many shots.",
+   "stages": [
+    "camp",
+    "farm",
+    "highway"
+   ],
+   "tuning": "tunneler",
+   "sounds": [
+    "tunneler-bursts"
+   ],
+   "color": "#8e958b",
+   "art": "art.webp",
+   "moments": {
+    "spawn": "tunneler-bursts",
+    "hit": "tunneler-hit",
+    "effort": "tunneler-effort",
+    "attack": "tunneler-attack",
+    "lands": "tunneler-lands",
+    "dies": "tunneler-dies"
+   }
+  },
+  "crow": {
+   "kind": 4,
+   "name": "Plague crow",
+   "group": "common",
+   "brief": "A small, very fast flying nuisance that reaches anywhere. Comes in flocks on top of the wave, circles and dives.",
+   "stages": [
+    "farm"
+   ],
+   "tuning": "crow",
+   "sounds": [
+    "crow-caw",
+    "crow-scream",
+    "crow-flock"
+   ],
+   "color": "#74748a",
+   "art": "art.webp",
+   "also": [
+    "farm.crowWaveZombies"
+   ],
+   "moments": {
+    "spawn": "crow-flock",
+    "hit": "crow-hit",
+    "effort": "crow-effort",
+    "attack": "crow-caw",
+    "lands": "crow-lands",
+    "dies": "crow-scream"
+   }
+  },
+  "stalker": {
+   "kind": 7,
+   "name": "Stalker",
+   "group": "common",
+   "brief": "Beastlike, runs on all fours and bites. Some hide beside cars and crates and wait for easy prey.",
+   "stages": [
+    "highway",
+    "bridge"
+   ],
+   "tuning": "stalker",
+   "sounds": [
+    "stalker-growl",
+    "stalker-pounce",
+    "stalker-bite",
+    "stalker-dies"
+   ],
+   "color": "#d9b13a",
+   "moments": {
+    "spawn": "stalker-spawn",
+    "hit": "stalker-hit",
+    "effort": "stalker-effort",
+    "attack": "stalker-bite",
+    "lands": "stalker-lands",
+    "dies": "stalker-dies"
+   },
+   "art": "art-3e8c3a88.webp",
+   "cutout": true
+  },
+  "diver": {
+   "kind": 9,
+   "name": "Diver",
+   "group": "common",
+   "brief": "Light green and pot bellied, with clawed webbed hands and shining eyes. Swims fast like a toad and hops on land. Grabs survivors in the water, or beside it, and pulls them under until a friend hits it.",
+   "stages": [
+    "bridge"
+   ],
+   "tuning": "diver",
+   "sounds": [
+    "splash"
+   ],
+   "color": "#8fbf7a",
+   "moments": {
+    "spawn": "diver-spawn",
+    "hit": "diver-hit",
+    "effort": "diver-effort",
+    "attack": "diver-attack",
+    "lands": "diver-lands",
+    "dies": "diver-dies"
+   }
+  },
+  "eagle": {
+   "kind": 10,
+   "name": "Eagle",
+   "group": "common",
+   "brief": "A giant bird in bands of three. Flies too high to be shot: only its shadow shows, and a screech just before it dives and knocks a survivor towards the edge.",
+   "stages": [
+    "bridge"
+   ],
+   "tuning": "eagle",
+   "sounds": [
+    "eagle-screech"
+   ],
+   "color": "#8a6a45",
+   "moments": {
+    "spawn": "eagle-spawn",
+    "hit": "eagle-hit",
+    "effort": "eagle-effort",
+    "attack": "eagle-attack",
+    "lands": "eagle-lands",
+    "dies": "eagle-dies"
+   }
+  },
+  "abomination": {
+   "kind": 3,
+   "name": "Abomination",
+   "group": "boss",
+   "brief": "A giant mound of fused bodies. Sheds zombies as it is hurt, throws Tunnelers, and grabs and swallows survivors who get close.",
+   "tuning": "boss",
+   "sounds": [],
+   "color": "#b05a48",
+   "borrows": [
+    "zombie-bangs"
+   ],
+   "moments": {
+    "spawn": "abomination-spawn",
+    "hit": "abomination-hit",
+    "effort": "abomination-effort",
+    "attack": "abomination-attack",
+    "lands": "abomination-lands",
+    "dies": "abomination-dies"
+   }
+  },
+  "scarecrow": {
+   "kind": 5,
+   "name": "Scarecrow",
+   "group": "boss",
+   "brief": "Hunts in the dark with a sickle, unseen until he attacks. Calls crows, and defends the wooden scarecrows that protect him.",
+   "tuning": "scarecrow",
+   "sounds": [
+    "scarecrow-shriek",
+    "scarecrow-slash",
+    "scarecrow-rustle",
+    "straw-step"
+   ],
+   "color": "#d6b55a",
+   "moments": {
+    "spawn": "scarecrow-spawn",
+    "hit": "scarecrow-hit",
+    "effort": "scarecrow-effort",
+    "attack": "scarecrow-slash",
+    "lands": "scarecrow-lands",
+    "dies": "scarecrow-dies"
+   }
+  },
+  "wooden-scarecrow": {
+   "kind": 6,
+   "name": "Wooden scarecrow",
+   "group": "boss",
+   "partOf": "scarecrow",
+   "brief": "Stands still in the corn. Each one standing makes the Scarecrow harder to hurt, and crows fly out of it when it is hit.",
+   "tuning": "scarecrow",
+   "sounds": [],
+   "color": "#a8683a",
+   "fields": [
+    "posts",
+    "postHp",
+    "postApart",
+    "postCrows",
+    "resist1",
+    "resist2",
+    "resist3",
+    "resist4"
+   ],
+   "moments": {
+    "spawn": "post-spawn",
+    "hit": "post-hit",
+    "dies": "post-dies"
+   }
+  },
+  "beast": {
+   "kind": 8,
+   "name": "The Beast",
+   "group": "boss",
+   "brief": "The alpha Stalker. Prowls until it spots a survivor, sniffs, howls and runs them down. Its howl calls Stalkers and drives every zombie wild.",
+   "tuning": "beast",
+   "sounds": [
+    "beast-howl",
+    "beast-sniff",
+    "beast-pant",
+    "beast-growl",
+    "beast-claw"
+   ],
+   "color": "#8a5a30",
+   "art": "art.webp",
+   "cutout": true,
+   "moments": {
+    "spawn": "beast-spawn",
+    "hit": "beast-hit",
+    "effort": "beast-effort",
+    "attack": "beast-claw",
+    "lands": "beast-lands",
+    "dies": "beast-dies"
+   },
+   "chance": {
+    "effort": 40
+   }
+  }
+ }
+}

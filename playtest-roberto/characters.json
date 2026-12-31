@@ -1,0 +1,863 @@
+{
+ "version": 1,
+ "updated": "2026-12-29T09:08:41.000Z",
+ "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) , effort (a grunt on each melee attack; chance.effort is how often it plays, in percent, not listed: 100) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats live in tuning.json, under survivor (multipliers of the base survivor numbers), so Player Select and the Game Genie edit the same numbers. Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
+ "pipeline": [
+  {
+   "id": "1",
+   "name": "Pick the base"
+  },
+  {
+   "id": "2",
+   "name": "Early concept"
+  },
+  {
+   "id": "3",
+   "name": "History and personality"
+  },
+  {
+   "id": "4.1",
+   "name": "Outfit lock",
+   "group": "Character sheet"
+  },
+  {
+   "id": "4.2",
+   "name": "Carried gear",
+   "group": "Character sheet"
+  },
+  {
+   "id": "4.3",
+   "name": "Expression sheet",
+   "group": "Character sheet"
+  },
+  {
+   "id": "4.4",
+   "name": "Portrait test",
+   "group": "Character sheet"
+  },
+  {
+   "id": "4.5",
+   "name": "Model turnaround",
+   "group": "Character sheet"
+  },
+  {
+   "id": "5.1",
+   "name": "3D model",
+   "group": "3D"
+  },
+  {
+   "id": "5.2",
+   "name": "Rig",
+   "group": "3D"
+  },
+  {
+   "id": "5.3",
+   "name": "Animate",
+   "group": "3D"
+  },
+  {
+   "id": "5.4",
+   "name": "Motion check",
+   "group": "3D"
+  },
+  {
+   "id": "5.5",
+   "name": "Game-ready export",
+   "group": "3D"
+  },
+  {
+   "id": "6",
+   "name": "Voice"
+  },
+  {
+   "id": "7",
+   "name": "Signature item"
+  }
+ ],
+ "items": {
+  "fred": {
+   "name": "Fred",
+   "role": "The athlete",
+   "story": "",
+   "body": "athletic",
+   "color": "#3d7fe0",
+   "coopOnly": false,
+   "perk": {
+    "name": "Run and gun",
+    "text": "Shoots while sprinting.",
+    "icon": "runAndGun"
+   },
+   "trait": "runAndGun",
+   "portrait": "bust-small.webp",
+   "art": "art.webp",
+   "model": "fred.glb",
+   "steps": {
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done"
+   },
+   "voice": [
+    {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[playful] Zumbi não pega quem treina perna! [chuckles]",
+     "file": "voice/fred-s1-e9fdb93b.mp3",
+     "gain": 1,
+     "line": "zumbi-nao-pega-quem"
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[excited] Bora! [laughs] Eu aqueço, vocês atiram.",
+     "file": "voice/fred-s2-83c3dda5.mp3",
+     "gain": 1,
+     "line": "bora-eu-aqueco-voces"
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[confident] Corre e atira. [short pause] O resto é detalhe.",
+     "file": "voice/fred-s3-111fa368.mp3",
+     "gain": 1,
+     "line": "corre-e-atira-o"
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[exhales sharply] [energetic] Tô no ritmo!",
+     "file": "voice/fred-s4-b7dcec6e.mp3",
+     "gain": 1,
+     "line": "to-no-ritmo"
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[confident] [shouts] Woohoo! Ninguém me segura!",
+     "file": "voice/fred-s5-693586d3.mp3",
+     "gain": 1,
+     "line": "woohoo-ninguem-me-segura"
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[excited] Subiu! [laughs] Treino pago!",
+     "file": "voice/fred-l1-eb3ad9e3.mp3",
+     "gain": 1,
+     "line": "subiu-treino-pago"
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[confident] Mais forte, mais rápido. [short pause] Estou pronto!",
+     "file": "voice/fred-l2-429c7c6e.mp3",
+     "gain": 1,
+     "line": "mais-forte-mais-rapido"
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[energetic] [shouts] Isso aí, nível novo!",
+     "file": "voice/fred-l3-a6875e8f.mp3",
+     "gain": 1,
+     "line": "isso-ai-nivel-novo"
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[groans] [strained] Ainda... ainda dá pra correr.",
+     "file": "voice/fred-w1-45968faa.mp3",
+     "gain": 1,
+     "line": "ainda-ainda-da-pra"
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[breathing heavily] Câimbra não, agora não!",
+     "file": "voice/fred-w2-d7e8866d.mp3",
+     "gain": 1,
+     "line": "caimbra-nao-agora-nao"
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[pained] [shouts] Alguém me cobre!",
+     "file": "voice/fred-w3-ff1f9b14.mp3",
+     "gain": 1,
+     "line": "alguem-me-cobre"
+    }
+   ],
+   "skills": [
+    {
+     "id": "marathon",
+     "name": "Marathon runner",
+     "text": "Double stamina, refills twice as fast.",
+     "group": "speed"
+    },
+    {
+     "id": "acrobatics",
+     "name": "Acrobatics",
+     "text": "Dodges 20% of all attacks; +5% speed for 1 s after any jump.",
+     "group": "defense"
+    },
+    {
+     "id": "parkour",
+     "name": "Parkour",
+     "text": "Climbs any tall building and jumps the camp wall; no fall damage.",
+     "group": "engineering"
+    },
+    {
+     "id": "quickHands",
+     "name": "Hands faster than the eye",
+     "text": "Reloads take half the time.",
+     "group": "attack"
+    }
+   ],
+   "meleeWeapon": "bat",
+   "build": {
+    "id": "booth",
+    "name": "Sound booth",
+    "text": "Draws zombies as if a survivor stood there. Takes 400 damage."
+   },
+   "voiceDirection": "A Brazilian voice actor dubbing an American redneck jock: lines in neutral Brazilian Portuguese, American swagger. Boastful, overconfident and teasing; loud, fast and chesty, a cocky laugh always about to break out. Never dry or sly, that is Paul."
+  },
+  "guile": {
+   "name": "Guile",
+   "role": "The homeless",
+   "story": "",
+   "body": "very thin with a pot belly",
+   "color": "#737a82",
+   "coopOnly": false,
+   "perk": {
+    "name": "Scrounger",
+    "text": "Opens crates twice as fast.",
+    "icon": "scrounger"
+   },
+   "trait": "scrounger",
+   "portrait": "bust-small.webp",
+   "art": "art.webp",
+   "model": "guile.glb",
+   "steps": {
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done"
+   },
+   "voice": [
+    {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[sniffs] [mischievously] Isso é lixo? [wheezy laugh] Então é meu.",
+     "file": "voice/guile-s1-373c9c99.mp3",
+     "gain": 1,
+     "line": "isso-e-lixo-entao"
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[raspy] Quem procura acha. [snorts] Eu acho mais rápido.",
+     "file": "voice/guile-s2-4a7cde96.mp3",
+     "gain": 1,
+     "line": "quem-procura-acha-eu"
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[clears throat] [amused] Já sobrevivi a coisa pior. Tipo segunda-feira.",
+     "file": "voice/guile-s3-08dee0f6.mp3",
+     "gain": 1,
+     "line": "ja-sobrevivi-a-coisa"
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[mutters] Hehe... [sniffs] cheiro de caixote.",
+     "file": "voice/guile-s4-c2ea8b1c.mp3",
+     "gain": 1,
+     "line": "hehe-cheiro-de-caixote"
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[sly] Saco vazio... [wheezy laugh] futuro cheio.",
+     "file": "voice/guile-s5-436d4991.mp3",
+     "gain": 1,
+     "line": "saco-vazio-futuro-cheio"
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[wheezy laugh] [mischievously] Velho, mas não acabado.",
+     "file": "voice/guile-l1-55670809.mp3",
+     "gain": 1,
+     "line": "velho-mas-nao-acabado"
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[amused] [raspy] Aprendi mais um truque.",
+     "file": "voice/guile-l2-a05be1df.mp3",
+     "gain": 1,
+     "line": "aprendi-mais-um-truque"
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[sniffs] [sly] Hehe... tô ficando perigoso.",
+     "file": "voice/guile-l3-6ddf91c9.mp3",
+     "gain": 1,
+     "line": "hehe-to-ficando-perigoso"
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[coughs] [raspy] Já vi dias piores... [coughs] acho.",
+     "file": "voice/guile-w1-d45ef7d2.mp3",
+     "gain": 1,
+     "line": "ja-vi-dias-piores"
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[groans] [mutters] Ai, me rasgaram junto com meu casaco...",
+     "file": "voice/guile-w2-f0277be7.mp3",
+     "gain": 1,
+     "line": "ai-me-rasgaram-junto"
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[wheezing] [weakly] Alguém tem um curativo sobrando?",
+     "file": "voice/guile-w3-ff3faec0.mp3",
+     "gain": 1,
+     "line": "alguem-tem-um-curativo"
+    }
+   ],
+   "skills": [
+    {
+     "id": "recycling",
+     "name": "Recycling",
+     "text": "Building and repairs cost 30% less.",
+     "group": "engineering"
+    },
+    {
+     "id": "barrel",
+     "name": "Set it ablaze",
+     "text": "Lights barrels, hay and pallets for 5 scrap: they glow and heal nearby. His spikes become fireplaces that last 2 minutes: a light, and whoever steps on them burns.",
+     "group": "engineering"
+    },
+    {
+     "id": "smell",
+     "name": "Lives in the trash",
+     "text": "Zombies prefer the other survivors. Moves 25% faster within 8 m of any crate.",
+     "group": "defense"
+    },
+    {
+     "id": "trash",
+     "name": "Trash cuisine",
+     "text": "His broken bottle adds 3 to his shove, and zombies it hits bleed 1 damage a second for 3 s. Every crate he opens heals him like a meal.",
+     "group": "attack"
+    }
+   ],
+   "meleeWeapon": "bottle",
+   "build": {
+    "id": "mix",
+    "name": "Special mix barrel",
+    "text": "Explodes like a grenade 3 seconds after it is built."
+   }
+  },
+  "sheila": {
+   "name": "Sheila",
+   "role": "The burglar",
+   "story": "",
+   "body": "agile and fit",
+   "color": "#4fb84a",
+   "coopOnly": false,
+   "perk": {
+    "name": "Stealth",
+    "text": "Hides behind small cover, and walks hidden inside cabins.",
+    "icon": "stealth"
+   },
+   "trait": "stealth",
+   "portrait": "bust-small.webp",
+   "art": "art.webp",
+   "model": "sheila.glb",
+   "steps": {
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done"
+   },
+   "voice": [
+    {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[whispers] [teasing] Eles nem vão saber que eu tava aqui.",
+     "file": "voice/sheila-s1-450fa549.mp3",
+     "gain": 1,
+     "line": "eles-nem-vao-saber"
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[shushes] [whispers] Ninguém me viu.",
+     "file": "voice/sheila-s2-02562c98.mp3",
+     "gain": 1,
+     "line": "ninguem-me-viu"
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[smug] Entrei sem bater. [light laugh]",
+     "file": "voice/sheila-s3-d714b3a1.mp3",
+     "gain": 1,
+     "line": "entrei-sem-bater"
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[calm] Silêncio é a melhor arma.",
+     "file": "voice/sheila-s4-b262e352.mp3",
+     "gain": 1,
+     "line": "silencio-e-a-melhor"
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[softly] [smug] Pode trancar a porta. Não faz diferença.",
+     "file": "voice/sheila-s5-2e338da7.mp3",
+     "gain": 1,
+     "line": "pode-trancar-a-porta"
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[smug] [softly] Fiquei melhor nisso.",
+     "line": "fiquei-melhor-nisso"
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[light laugh] [teasing] Mais uma fechadura aberta.",
+     "line": "mais-uma-fechadura-aberta"
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[calm] [confident] Agora sim.",
+     "line": "agora-sim"
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[pained] [nervous] Fui vista... preciso de ajuda!",
+     "file": "voice/sheila-w1-8eb550ff.mp3",
+     "gain": 1,
+     "line": "fui-vista-preciso-de"
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[breathing heavily] [strained] Preciso sumir. Agora.",
+     "file": "voice/sheila-w2-7fd47e8d.mp3",
+     "gain": 1,
+     "line": "preciso-sumir-agora"
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[groans] [softly] Isso... não tava no plano.",
+     "file": "voice/sheila-w3-69d544cd.mp3",
+     "gain": 1,
+     "line": "isso-nao-tava-no"
+    },
+    {
+     "id": "w4",
+     "cat": "wounded",
+     "text": "[pained] [panicking] Socorro! Socorro! Socooorroooo!",
+     "file": "voice/sheila-w4-86b7ffbd.mp3",
+     "gain": 1,
+     "line": "socorro-socorro-socooorroooo"
+    }
+   ],
+   "skills": [
+    {
+     "id": "infiltration",
+     "name": "Infiltration",
+     "text": "Walks through barricaded doors and windows.",
+     "group": "speed"
+    },
+    {
+     "id": "silent",
+     "name": "Silent",
+     "text": "Inside a cabin, far zombies do not hear her.",
+     "group": "defense"
+    },
+    {
+     "id": "surprise",
+     "name": "Surprise attack",
+     "text": "Double damage on zombies chasing someone else.",
+     "group": "attack"
+    },
+    {
+     "id": "senses",
+     "name": "Sharp senses",
+     "text": "Sees farther and wider at night.",
+     "group": "attack"
+    }
+   ],
+   "meleeWeapon": "crowbar",
+   "build": {
+    "id": "caltrops",
+    "name": "Steel caltrops",
+    "text": "Like spikes, but they never wear out."
+   }
+  },
+  "roberto": {
+   "name": "Roberto",
+   "role": "The woodsman",
+   "story": "",
+   "body": "broad shouldered and thick, not overly muscular, heavy forearms and calves",
+   "color": "#f08a24",
+   "coopOnly": false,
+   "perk": {
+    "name": "Axe time",
+    "text": "Strong shoves; his axe swings by itself at close zombies.",
+    "icon": "axeTime"
+   },
+   "trait": "axeTime",
+   "portrait": "bust-small.webp",
+   "art": "art.webp",
+   "model": "roberto.glb",
+   "steps": {
+    "2": "done",
+    "6": "doing",
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.4": "doing",
+    "5.5": "done"
+   },
+   "voice": [
+    {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[grunts] [low voice] Fala menos. Corta mais.",
+     "file": "voice/roberto-s1-b0f29475.mp3",
+     "gain": 1,
+     "line": "fala-menos-corta-mais"
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[sighs] [gruff] Tá. Eu ajudo. [short pause] Mas não enche.",
+     "file": "voice/roberto-s2-ffc8f72c.mp3",
+     "gain": 1,
+     "line": "ta-eu-ajudo-mas"
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[dry] Os óculos? [short pause] É pra ver melhor onde o machado cai.",
+     "file": "voice/roberto-s3-640d7ffd.mp3",
+     "gain": 1,
+     "line": "os-oculos-e-pra"
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[grunts] [grumpy] Bom dia já é demais. [short pause] Só dia.",
+     "file": "voice/roberto-s4-65902b7f.mp3",
+     "gain": 1,
+     "line": "bom-dia-ja-e"
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[calm] [low voice] Árvore ou zumbi... [short pause] o machado não liga.",
+     "file": "voice/roberto-s5-04f0c371.mp3",
+     "gain": 1,
+     "line": "arvore-ou-zumbi-o"
+    },
+    {
+     "id": "s6",
+     "cat": "signature",
+     "text": "[gruff] Ninguém fica pra trás. [short pause] Nem quem reclama.",
+     "line": "ninguem-fica-pra-tras"
+    },
+    {
+     "id": "s7",
+     "cat": "signature",
+     "text": "[unimpressed] Hm. [short pause] Já derrubei coisa maior.",
+     "line": "hm-ja-derrubei-coisa"
+    },
+    {
+     "id": "s8",
+     "cat": "signature",
+     "text": "[low voice] Chegou perto? [short pause] Problema seu.",
+     "line": "chegou-perto-problema-seu"
+    },
+    {
+     "id": "s9",
+     "cat": "signature",
+     "text": "[exhales] [stoic] Machado afiado, cabeça fria.",
+     "line": "machado-afiado-cabeca-fria"
+    },
+    {
+     "id": "s10",
+     "cat": "signature",
+     "text": "[calm] [dry] Fica atrás de mim. [short pause] E não pergunta.",
+     "line": "fica-atras-de-mim"
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[grunts] [dry] Hm. Melhorou.",
+     "line": "hm-melhorou"
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[grumbling] [short pause] Ainda não é motivo pra festa.",
+     "line": "ainda-nao-e-motivo"
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[groans] [strained] Já levei farpa pior que isso.",
+     "file": "voice/roberto-w1-58b89c67.mp3",
+     "gain": 1,
+     "line": "ja-levei-farpa-pior"
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[breathing heavily] [gruff] Alguém... segura eles um pouco.",
+     "file": "voice/roberto-w2-632799c4.mp3",
+     "gain": 1,
+     "line": "alguem-segura-eles-um"
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[pained] [mutters] Meus óculos... cadê meus óculos?",
+     "line": "meus-oculos-cade-meus"
+    }
+   ],
+   "skills": [
+    {
+     "id": "wildswing",
+     "name": "Wild swing",
+     "text": "Every melee swing hits all around him.",
+     "group": "attack"
+    },
+    {
+     "id": "latework",
+     "name": "Late to work",
+     "text": "Pushes through zombies as he walks; each one touching him slows him down.",
+     "group": "speed"
+    },
+    {
+     "id": "oak",
+     "name": "As an oak",
+     "text": "The first hit does nothing; it comes back 10 s after it breaks.",
+     "group": "defense"
+    },
+    {
+     "id": "feller",
+     "name": "Professional tree feller",
+     "text": "Near a tree he chops it by himself: 5 scrap a chop.",
+     "group": "engineering"
+    }
+   ],
+   "voiceDirection": "Deep, low and slow; neutral Brazilian Portuguese with no regional accent; as few words as possible.",
+   "meleeWeapon": "axe",
+   "build": {
+    "id": "bear",
+    "name": "Bear trap",
+    "text": "5 damage, and holds one zombie for good. Not bosses."
+   }
+  },
+  "paul": {
+   "name": "Paul",
+   "role": "The engineer",
+   "story": "",
+   "body": "compact and wiry, a bit shorter than the others",
+   "color": "#f2c21a",
+   "coopOnly": false,
+   "perk": {
+    "name": "Born amidst machines",
+    "text": "Builds twice as fast.",
+    "icon": "machines"
+   },
+   "trait": "machines",
+   "portrait": "bust-small.webp",
+   "art": "art.webp",
+   "model": "paul.glb",
+   "steps": {
+    "2": "done",
+    "5.1": "done",
+    "5.2": "done",
+    "5.3": "done",
+    "5.5": "done",
+    "5.4": "doing",
+    "6": "doing"
+   },
+   "voice": [
+    {
+     "id": "s1",
+     "cat": "signature",
+     "text": "[smug] Eu não conserto. [short pause] Eu melhoro.",
+     "line": "eu-nao-conserto-eu"
+    },
+    {
+     "id": "s2",
+     "cat": "signature",
+     "text": "[mischievously] Se é seguro? [chuckles] Quase sempre.",
+     "line": "se-e-seguro-quase"
+    },
+    {
+     "id": "s3",
+     "cat": "signature",
+     "text": "[confident] Pode vir mil. [short pause] Eu fiz pra aguentar dois mil.",
+     "line": "pode-vir-mil-eu",
+     "file": "voice/pt-br_paul_signature_pode-vir-mil-eu_01.mp3",
+     "gain": 1
+    },
+    {
+     "id": "s4",
+     "cat": "signature",
+     "text": "[sarcastic] Diploma? [snorts] Zumbi nenhum pediu pra ver.",
+     "line": "diploma-zumbi-nenhum-pediu"
+    },
+    {
+     "id": "s5",
+     "cat": "signature",
+     "text": "[teasing] Minha turma não acerta um tiro. [warmly] Mas é a minha turma.",
+     "line": "minha-turma-nao-acerta"
+    },
+    {
+     "id": "s6",
+     "cat": "signature",
+     "text": "[proud] Arame farpado e birra. Isso segura até o fim do mundo.",
+     "line": "arame-farpado-e-birra"
+    },
+    {
+     "id": "s7",
+     "cat": "signature",
+     "text": "[dry] Sobrou uns parafuso. [short pause] Normal.",
+     "line": "sobrou-uns-parafuso-normal"
+    },
+    {
+     "id": "s8",
+     "cat": "signature",
+     "text": "[witty] Zumbi não tem cérebro. [short pause] Por isso quer o meu.",
+     "line": "zumbi-nao-tem-cerebro"
+    },
+    {
+     "id": "s9",
+     "cat": "signature",
+     "text": "[cheerful] Durmam bem, pessoal. A cerca fui eu que fiz.",
+     "line": "durmam-bem-pessoal-a"
+    },
+    {
+     "id": "s10",
+     "cat": "signature",
+     "text": "[scoffs] Cabelo? [playful] Troquei por ideia.",
+     "line": "cabelo-troquei-por-ideia"
+    },
+    {
+     "id": "l1",
+     "cat": "levelup",
+     "text": "[mock surprise] Mais esperto ainda? [chuckles] Achei que não cabia mais.",
+     "line": "mais-esperto-ainda-achei"
+    },
+    {
+     "id": "l2",
+     "cat": "levelup",
+     "text": "[pleased] Apertei mais um parafuso na cachola.",
+     "line": "apertei-mais-um-parafuso"
+    },
+    {
+     "id": "l3",
+     "cat": "levelup",
+     "text": "[excited] Iiihaa! Agora tô quase com pena deles!",
+     "line": "iiihaa-agora-to-quase"
+    },
+    {
+     "id": "w1",
+     "cat": "wounded",
+     "text": "[groans] [strained] Calma lá... isso eu também conserto.",
+     "line": "calma-la-isso-eu"
+    },
+    {
+     "id": "w2",
+     "cat": "wounded",
+     "text": "[pained] [indignant] Ah, o macacão não!",
+     "line": "ah-o-macacao-nao"
+    },
+    {
+     "id": "w3",
+     "cat": "wounded",
+     "text": "[breathing heavily] [weak chuckle] Alguém aí lê manual? Tô quebrando.",
+     "line": "alguem-ai-le-manual"
+    },
+    {
+     "id": "e1",
+     "cat": "effort",
+     "text": "[short effort grunt] Hup!",
+     "line": "hup"
+    },
+    {
+     "id": "e2",
+     "cat": "effort",
+     "text": "[quick, cheeky grunt] Toma!",
+     "line": "toma"
+    },
+    {
+     "id": "e3",
+     "cat": "effort",
+     "text": "[big swing, straining] Hnnngh!",
+     "line": "hnnngh"
+    }
+   ],
+   "skills": [
+    {
+     "id": "sentry",
+     "name": "Sentry gun",
+     "text": "Builds a gun that fires by itself, even in the dark, and never reloads. 100 health. Hold the Barrier button.",
+     "group": "attack"
+    },
+    {
+     "id": "trench",
+     "name": "Trench warfare",
+     "text": "Walks through barricades. If he is in one when a zombie hits it, he gets hurt too.",
+     "group": "speed"
+    },
+    {
+     "id": "eyes",
+     "name": "Eyes on the sky",
+     "text": "A drone lights the ground around him, shows hidden enemies there and shoots at zombies, without reloading. Tap its icon to send it to another survivor. When he is wounded, it flies with his camera.",
+     "group": "defense"
+    },
+    {
+     "id": "spikedbar",
+     "name": "Spiked barriers",
+     "text": "All his barricades have spikes: 2 damage to a zombie each time it hits one.",
+     "group": "engineering"
+    }
+   ],
+   "meleeWeapon": "wrench",
+   "build": {
+    "id": "vanguard",
+    "of": "sentry",
+    "name": "Vanguard sentinels",
+    "text": "His sentry guns get three times the health and shoot much faster and harder."
+   },
+   "voiceDirection": "A Brazilian voice actor dubbing an American Appalachian hillbilly: lines in Portuguese, American attitude and twang, only tiny touches of countryside accent. Quick, dry and playful, a bit nasal; always about to laugh; warm when he talks about his crew. A true, bluegrass playing hillbilly who plays the harmonica."
+  }
+ }
+}
