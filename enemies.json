@@ -189,7 +189,7 @@
    "kind": 3,
    "name": "Abomination",
    "group": "boss",
-   "brief": "A giant mound of fused bodies. Sheds zombies as it is hurt, throws Tunnelers, and grabs and swallows survivors who get close.",
+   "brief": "A giant mound of fused bodies. Sheds zombies as it is hurt, throws Tunnelers, and grabs and swallows survivors who get close. A tentacle fetches those on high places.",
    "tuning": "boss",
    "sounds": [],
    "color": "#b05a48",
@@ -209,7 +209,7 @@
    "kind": 5,
    "name": "Scarecrow",
    "group": "boss",
-   "brief": "Hunts in the dark with a sickle, unseen until he attacks. Calls crows, and defends the wooden scarecrows that protect him.",
+   "brief": "Hunts in the dark with a sickle, unseen until he attacks. Calls crows, defends the wooden scarecrows that protect him, and flies up to high places as a crow.",
    "tuning": "scarecrow",
    "sounds": [
     "scarecrow-shriek",

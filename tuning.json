@@ -246,6 +246,11 @@
    "reach": 1.5,
    "warn": 1.3,
    "field": 6,
+   "tentReach": 9,
+   "tentField": 2.2,
+   "tentWarn": 1.1,
+   "tentPull": 2,
+   "tentEvery": 6,
    "hold": 1.5,
    "free": 0.03,
    "spit": 0.1,
@@ -408,7 +413,10 @@
    "darkBurstAt": 14,
    "darkAfter": 1.5,
    "darkCrowEvery": 4,
-   "lightCharge": 12
+   "lightCharge": 12,
+   "fly": 9,
+   "flySpeed": 9,
+   "flyWait": 0.45
   },
   "car": {
    "hp": 400,
