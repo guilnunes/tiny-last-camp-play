@@ -156,6 +156,11 @@
    "rise": 1.2,
    "deep": 1.6,
    "away": 0,
+   "together": 2,
+   "digFar": 14,
+   "digEvery": 30,
+   "digTime": 3,
+   "digNear": 6,
    "pushable": 1
   },
   "night": {
