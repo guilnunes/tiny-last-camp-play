@@ -178,7 +178,8 @@
     "crateTime": 1,
     "melee": 1,
     "buildTime": 1,
-    "swim": 1.5
+    "swim": 1.5,
+    "swimFast": 1
    },
    "guile": {
     "health": 1,
@@ -187,7 +188,8 @@
     "crateTime": 1,
     "melee": 1,
     "buildTime": 1,
-    "swim": 0.8
+    "swim": 0.8,
+    "swimFast": 0
    },
    "sheila": {
     "health": 1,
@@ -196,7 +198,8 @@
     "crateTime": 1,
     "melee": 1,
     "buildTime": 1,
-    "swim": 1
+    "swim": 1,
+    "swimFast": 1
    },
    "roberto": {
     "health": 1,
@@ -205,7 +208,8 @@
     "crateTime": 1,
     "melee": 3,
     "buildTime": 1,
-    "swim": 1
+    "swim": 1,
+    "swimFast": 1
    },
    "paul": {
     "health": 1,
@@ -214,7 +218,8 @@
     "crateTime": 1,
     "melee": 1,
     "buildTime": 0.5,
-    "swim": 1
+    "swim": 1,
+    "swimFast": 1
    }
   },
   "traits": {
@@ -561,6 +566,8 @@
    "pillar": 5,
    "pillarShare": 0.6,
    "swim": 0.5,
+   "swimFast": 1.6,
+   "out": 0.7,
    "fire": 3,
    "reload": 3,
    "eat": 2,
