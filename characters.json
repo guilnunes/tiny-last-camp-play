@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-29T09:08:41.000Z",
- "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) , effort (a grunt on each melee attack; chance.effort is how often it plays, in percent, not listed: 100) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats live in tuning.json, under survivor (multipliers of the base survivor numbers), so Player Select and the Game Genie edit the same numbers. Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters).",
+ "about": "The playable survivors. Voice lines: cat signature (the character screen plays one at random when the survivor comes into focus) levelup (when the level goes up), wounded (when health first drops below voice.wounded on the tuning sheet) , effort (a grunt on each melee attack; chance.effort is how often it plays, in percent, not listed: 100) or combat (for later); text is the ElevenLabs text with its audio tags; a line plays only once it has a file. Stats live in tuning.json, under survivor (multipliers of the base survivor numbers), so Player Select and the Game Genie edit the same numbers. Art files live in 3-art-ux/characters/<id>/. Edited from the character companion (companions/characters). moves (at the top: for every survivor; inside one: only his, and it wins) say which animator's clip a move plays and how fast, {move: {clip, speed}}; not listed: the move inside the model. swing: how much of the shoulder swing of walk, jog and sprint a survivor keeps, 1 is all of it. Both are set in the Player Select (survivor-moves.js).",
  "pipeline": [
   {
    "id": "1",
@@ -679,6 +679,9 @@
     "id": "bear",
     "name": "Bear trap",
     "text": "5 damage, and holds one zombie for good. Not bosses."
+   },
+   "swing": {
+    "jog": 0.4
    }
   },
   "paul": {
