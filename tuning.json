@@ -610,6 +610,9 @@
    "reach": 1.2,
    "band": 3,
    "most": 9
+  },
+  "alerts": {
+   "battery": 20
   }
  },
  "WEAPONS": {
